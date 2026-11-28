@@ -33,7 +33,7 @@ function permalink(id, label) {
 }
 
 function shareMetadata(share) {
-  const { title, description, url, image } = share;
+  const { title, description, url, image, twitterImage } = share;
   return `<link rel="canonical" href="${escape(url)}">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="${escape(site.name)}">
@@ -48,8 +48,8 @@ function shareMetadata(share) {
   <meta property="og:image:width" content="${imageWidth}">
   <meta property="og:image:height" content="${imageHeight}">
   <meta property="og:image:alt" content="${escape(image.alt)}">
-  <meta name="twitter:image" content="${escape(image.url)}">
-  <meta name="twitter:image:alt" content="${escape(image.alt)}">` : ''}`;
+  <meta name="twitter:image" content="${escape(twitterImage.url)}">
+  <meta name="twitter:image:alt" content="${escape(twitterImage.alt)}">` : ''}`;
 }
 
 function page({ title, description, prefix, body, guideId, share }) {
@@ -592,12 +592,12 @@ const shares = await Promise.all(topics.map(topic => prepareTopicShare(topic, sh
 const topicPages = await Promise.all(topics.map((topic, index) => renderTopic(topic, topicsById, shares[index])));
 
 await rm(dist, { recursive: true, force: true });
-await mkdir(new URL('assets/share/', dist), { recursive: true });
+await mkdir(new URL('assets/share/og/', dist), { recursive: true });
 await copyFile(new URL('src/site.css', root), new URL('assets/site.css', dist));
 await copyFile(new URL('src/topic-search.js', root), new URL('assets/topic-search.js', dist));
 await copyFile(new URL('src/share.js', root), new URL('assets/share.js', dist));
-await Promise.all(shares.filter(share => share.image).map(({ image }) =>
-  writeFile(new URL(`assets/share/${image.filename}`, dist), image.png)));
+const shareImages = shares.filter(share => share.image).flatMap(share => [share.image, share.twitterImage]);
+await Promise.all(shareImages.map(image => writeFile(new URL(`assets/share/${image.filename}`, dist), image.png)));
 await writeFile(new URL('.nojekyll', dist), '');
 await writeFile(new URL('index.html', dist), renderIndex(topics));
 if (correctionsFormId) {
