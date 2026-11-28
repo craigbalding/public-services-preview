@@ -1,8 +1,8 @@
 {
   "name": "Your Public Services",
   "publicBaseUrl": "https://craigbalding.github.io/public-services-preview/",
-  "description": "These guides are for anyone using a public service, helping someone else or asking how well it’s run. They explain what should happen, what people actually experience and who’s responsible for putting things right.",
-  "sharePromise": "Learn how public services work in practice.",
+  "description": "Using your public services, helping someone else or asking how well a service is run? These guides explain what should happen, what people actually experience and who’s responsible for putting things right.",
+  "sharePromise": "Learn how your public services work in practice.",
   "indexable": false,
   "correctionsFormId": "zEYGOR"
 }
