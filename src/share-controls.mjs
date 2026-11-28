@@ -20,8 +20,8 @@ function actionIcon(content) {
     stroke-linecap="round" stroke-linejoin="round">${content}</svg>`;
 }
 
-export function shareControl({ title, description, url }) {
-  const sharing = createShare({ title, text: description, url }, { platforms, utm: false });
+export function shareControl({ title, description, message, url }, subject = 'guide') {
+  const sharing = createShare({ title, text: description, message, url }, { platforms, utm: false });
   const links = networks.map(([id, name, icon]) => {
     const href = sharing.href(id);
     const label = `Share on ${name}`;
@@ -30,7 +30,7 @@ export function shareControl({ title, description, url }) {
   }).join('\n      ');
   // RFC 6068 represents line breaks in mailto message bodies as CRLF.
   const email = sharing.href('email').replace(/(?:%0D)?%0A/g, '%0D%0A');
-  return `<nav class="guide-share" data-guide-share aria-label="Share this guide">
+  return `<nav class="guide-share" data-guide-share aria-label="Share this ${escape(subject)}">
     <span class="share-label">Share</span>
     <div class="share-options">
       <!-- Brand icons from Font Awesome Free by Fonticons, Inc. https://fontawesome.com/license/free (CC BY 4.0). -->
@@ -40,7 +40,7 @@ export function shareControl({ title, description, url }) {
       <button type="button" data-share-copy aria-label="Copy link" title="Copy link" hidden>${actionIcon(
         '<path d="M10 13a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-2 2m3 5a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l2-2"/>')}</button>
     </div>
-    <label data-share-manual hidden>Link to this guide <input type="url" value="${escape(url)}" readonly></label>
+    <label data-share-manual hidden>Link to this ${escape(subject)} <input type="url" value="${escape(url)}" readonly></label>
     <p role="status" class="share-status"></p>
   </nav>`;
 }

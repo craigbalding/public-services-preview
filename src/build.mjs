@@ -3,7 +3,7 @@ import { basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderBars, renderStatus, renderTrend } from './charts.mjs';
 import { dateLabel, escape, number, requireCondition } from './html.mjs';
-import { imageHeight, imageWidth, prepareTopicShare } from './share-cards.mjs';
+import { imageHeight, imageWidth, prepareHomeShare, prepareTopicShare } from './share-cards.mjs';
 import { shareControl } from './share-controls.mjs';
 
 const root = new URL('../', import.meta.url);
@@ -33,9 +33,9 @@ function permalink(id, label) {
 }
 
 function shareMetadata(share) {
-  const { title, description, url, image, twitterImage } = share;
+  const { type = 'article', title, description, url, image, twitterImage = image } = share;
   return `<link rel="canonical" href="${escape(url)}">
-  <meta property="og:type" content="article">
+  <meta property="og:type" content="${escape(type)}">
   <meta property="og:site_name" content="${escape(site.name)}">
   <meta property="og:title" content="${escape(title)}">
   <meta property="og:description" content="${escape(description)}">
@@ -65,7 +65,7 @@ function page({ title, description, prefix, body, guideId, share }) {
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=3">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=4">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -91,7 +91,7 @@ function page({ title, description, prefix, body, guideId, share }) {
 `;
 }
 
-function renderIndex(topics) {
+function renderIndex(topics, share) {
   const cards = topics.map(topic => `<li data-topic-search="${escape([
     topic.title, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
   ].join(' '))}">
@@ -105,10 +105,14 @@ function renderIndex(topics) {
   return page({
     description: site.description,
     prefix: './',
+    share,
     body: `<div class="home-hero">
       <div class="wrap home-hero-inner">
         <h1>How public services <em>work in practice</em></h1>
-        <p>${escape(site.description)}</p>
+        <div>
+          <p class="home-description">${escape(site.description)}</p>
+          ${shareControl(share, 'site')}
+        </div>
       </div>
     </div>
     <section class="wrap topics" id="topics">
@@ -120,7 +124,8 @@ function renderIndex(topics) {
       </div>
       <ul class="topic-list" id="topic-results">${cards}</ul>
     </section>
-    <script src="./assets/topic-search.js" defer></script>`,
+    <script src="./assets/topic-search.js" defer></script>
+    <script type="module" src="./assets/share.js?v=2"></script>`,
   });
 }
 
@@ -571,7 +576,7 @@ async function renderTopic(topic, topicsById, share) {
         ${relatedLinks.length ? `<nav class="article-section related-topics" aria-label="Related topics"><h2>Related topics</h2><ul>${relatedLinks.join('')}</ul></nav>` : ''}
       </article>
     </div>
-    <script src="../../assets/share.js?v=2" defer></script>`,
+    <script type="module" src="../../assets/share.js?v=2"></script>`,
   });
   requireCondition(!share.answerAt || html.includes(` id="${share.answerAt}"`),
     `${topic.id}: share card answer anchor #${share.answerAt} is missing`);
@@ -588,6 +593,7 @@ for (const id of Object.keys(shareCards)) {
   requireCondition(topicsById.has(id), `share-cards.json: unknown topic ${id}`);
 }
 const imageDirectory = new URL('share-images/', content);
+const homeShare = prepareHomeShare(site);
 const shares = await Promise.all(topics.map(topic => prepareTopicShare(topic, shareCards[topic.id], site, imageDirectory)));
 const topicPages = await Promise.all(topics.map((topic, index) => renderTopic(topic, topicsById, shares[index])));
 
@@ -596,10 +602,11 @@ await mkdir(new URL('assets/share/og/', dist), { recursive: true });
 await copyFile(new URL('src/site.css', root), new URL('assets/site.css', dist));
 await copyFile(new URL('src/topic-search.js', root), new URL('assets/topic-search.js', dist));
 await copyFile(new URL('src/share.js', root), new URL('assets/share.js', dist));
-const shareImages = shares.filter(share => share.image).flatMap(share => [share.image, share.twitterImage]);
+const topicShareImages = shares.filter(share => share.image).flatMap(share => [share.image, share.twitterImage]);
+const shareImages = [homeShare.image, ...topicShareImages];
 await Promise.all(shareImages.map(image => writeFile(new URL(`assets/share/${image.filename}`, dist), image.png)));
 await writeFile(new URL('.nojekyll', dist), '');
-await writeFile(new URL('index.html', dist), renderIndex(topics));
+await writeFile(new URL('index.html', dist), renderIndex(topics, homeShare));
 if (correctionsFormId) {
   const directory = new URL('corrections/', dist);
   await mkdir(directory, { recursive: true });

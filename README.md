@@ -4,7 +4,7 @@ Use Node.js 24. Run `npm ci` to install the build dependencies, then `node src/b
 
 For new topics, start with the [editorial playbook](docs/topic-playbook.md) and the [v7 topic format](docs/topic-format.md). The repository includes skills to [draft a topic](.agents/skills/draft-public-service-topic/SKILL.md) and [review a topic](.agents/skills/review-public-service-topic/SKILL.md).
 
-- `site.json` holds the working title, description and indexing preference. Set `publicBaseUrl` to the published site root, including the trailing slash, for share links and previews.
+- `site.json` holds the working title, description and indexing preference. The home page share card uses the title and `sharePromise`. Set `publicBaseUrl` to the published site root, including the trailing slash, for share links and previews.
 - `content/topics/` contains each topic's content and references. Each topic pins a template in `content/templates/`.
 - `content/actors.json` gives actors a shared ID and display name.
 - `content/data/` holds the snapshots used by charts.

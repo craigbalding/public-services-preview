@@ -6,6 +6,11 @@ import { requireCondition } from './html.mjs';
 export const imageWidth = 1200;
 export const imageHeight = 630;
 
+const paper = '#f7f6f2';
+const accent = '#c3dfc8';
+const sans = '"Liberation Sans", sans-serif';
+const serif = '"Liberation Serif", serif';
+
 const wideLayout = {
   x: 64,
   photoWidth: 416,
@@ -57,13 +62,23 @@ function drawLines(context, { text, x, y, width, leading, maxLines, font, colour
   return y + (lines.length - 1) * leading;
 }
 
+function drawBrand(context, { siteName, x, y, width, topicId }) {
+  context.strokeStyle = paper;
+  context.lineWidth = 3;
+  context.beginPath();
+  context.arc(x + 15, y - 10, 14, 0, 2 * Math.PI);
+  context.stroke();
+  context.fillStyle = paper;
+  context.beginPath();
+  context.arc(x + 15, y - 10, 5, 0, 2 * Math.PI);
+  context.fill();
+  drawLines(context, { text: siteName, x: x + 43, y, width: width - 43, leading: 0, maxLines: 1,
+    font: `bold 30px ${sans}`, colour: paper, topicId });
+}
+
 function renderCard(topicId, siteName, card, credit, photo, layout) {
   const canvas = createCanvas(imageWidth, imageHeight);
   const context = canvas.getContext('2d');
-  const paper = '#f7f6f2';
-  const accent = '#c3dfc8';
-  const sans = '"Liberation Sans", sans-serif';
-  const serif = '"Liberation Serif", serif';
   const { x, photoWidth, leftBandWidth = 0, rightBandWidth, fact, label, credit: creditLayout, dividerY, question } = layout;
   const width = layout.width ?? (photo ? 652 : 936);
 
@@ -81,17 +96,7 @@ function renderCard(topicId, siteName, card, credit, photo, layout) {
     context.fillRect(imageWidth - rightBandWidth, 0, rightBandWidth, imageHeight);
   }
 
-  context.strokeStyle = paper;
-  context.lineWidth = 3;
-  context.beginPath();
-  context.arc(x + 15, 67, 14, 0, 2 * Math.PI);
-  context.stroke();
-  context.fillStyle = paper;
-  context.beginPath();
-  context.arc(x + 15, 67, 5, 0, 2 * Math.PI);
-  context.fill();
-  drawLines(context, { text: siteName, x: x + 43, y: 77, width: width - 43, leading: 0, maxLines: 1,
-    font: `bold 30px ${sans}`, colour: paper, topicId });
+  drawBrand(context, { siteName, x, y: 77, width, topicId });
 
   context.font = `bold ${fact.maxSize}px ${serif}`;
   const size = Math.min(fact.maxSize, Math.floor(fact.maxSize * width / context.measureText(card.fact).width));
@@ -120,6 +125,33 @@ function shareImage(png, filename, alt, publicBaseUrl) {
   const url = new URL(`assets/share/${filename}`, publicBaseUrl);
   url.searchParams.set('v', createHash('sha256').update(png).digest('hex').slice(0, 12));
   return { url: url.href, filename, png, alt };
+}
+
+export function prepareHomeShare(site) {
+  const { name, sharePromise, publicBaseUrl } = site;
+  requireCondition(typeof sharePromise === 'string' && sharePromise.trim(), 'site.json: sharePromise must be a non-empty string');
+  const message = `${name}. ${sharePromise}`;
+  const canvas = createCanvas(imageWidth, imageHeight);
+  const context = canvas.getContext('2d');
+  const { x, width } = openGraphLayout;
+
+  context.fillStyle = '#1e493b';
+  context.fillRect(0, 0, imageWidth, imageHeight);
+  context.fillStyle = '#183e32';
+  context.fillRect(squareCropMargin, 0, imageHeight, imageHeight);
+  drawBrand(context, { siteName: name, x, y: 180, width, topicId: 'Home page' });
+  drawLines(context, { text: sharePromise, x, y: 295, width, leading: 68, maxLines: 4,
+    font: `bold 62px ${serif}`, colour: accent, topicId: 'Home page' });
+
+  const png = canvas.toBuffer('image/png');
+  return {
+    type: 'website',
+    title: name,
+    description: sharePromise,
+    message,
+    url: publicBaseUrl,
+    image: shareImage(png, 'og/_home.png', message, publicBaseUrl),
+  };
 }
 
 export async function prepareTopicShare(topic, card, site, imageDirectory) {
