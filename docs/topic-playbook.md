@@ -14,7 +14,7 @@ Use search to find the publisher’s release, then check the release date, the p
 
 ## Choose measures that answer the reader’s question
 
-For a topic card, lead with a finding that adds something to the title. Check any figure’s scope and compare official claims with wider data and relevant independent research or sector evidence where available. A worked example can explain a calculation. Claims about typical outcomes need evidence that covers the affected population.
+Write a topic card to give the reader a reason to open the guide. Lead with a specific finding, puzzle or consequence that adds to the title, and make sure the guide addresses the question it raises. Look for a pressure the guide can trace, such as demand growing faster than capacity, a rule change meant to relieve it, or more work taking place while the underlying problem grows. Say what the figures measure and support any claim that one change drove another. Compare official claims with wider data and relevant independent research or sector evidence where available. A worked example can explain a calculation. Claims about typical outcomes need evidence that covers the affected population.
 
 - **Stage and unit.** Say whether the figure counts requests, people, completed actions or results. In tagging, a visit attempted within the target window, a tag fitted and monitoring started are three events with different meanings.
 - **Population and time.** Give the denominator, geography, observation window and data release where available. A point-in-time backlog answers how many are waiting. An entry cohort followed over time answers how long they wait. Show rates or counts in context, and keep different populations identifiable.

@@ -5,7 +5,7 @@
   "category": "Local infrastructure",
   "scope": "England",
   "summary": "The highway authority inspects a reported pothole and prioritises it according to the risk it poses to road users. A temporary patch can make the road safe while a permanent repair is arranged. Repair counts tell us how much work was done, while condition surveys show what happened to the road network.",
-  "listingSummary": "A crew can fill a pothole and leave it on the repair list. Bad weather can mean a quick patch now and a permanent repair when conditions improve.",
+  "listingSummary": "An asphalt industry survey puts the total at 1.9 million potholes filled in England and Wales in 2025/26. It estimates the cost of clearing the wider road repair backlog rose 11% to £18.6 billion. When does filling a pothole fix the road?",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-27",
   "citations": ["report", "kent", "redbridge", "condition"],
@@ -76,6 +76,13 @@
       "publisher": "National Audit Office",
       "url": "https://www.nao.org.uk/work-in-progress/update-on-local-road-maintenance/",
       "reference": "Scope of follow-up and national grant funding in 2024/25 and 2026/27"
+    },
+    "alarm-2026": {
+      "title": "Annual Local Authority Road Maintenance Survey 2026",
+      "publisher": "Asphalt Industry Alliance",
+      "url": "https://www.asphaltuk.org/wp-content/uploads/ALARM-Survey-2026.pdf",
+      "date": "2026-03-17",
+      "reference": "Survey coverage, maintenance backlog on pages 12–13 and potholes on page 20"
     }
   },
   "actors": {
@@ -315,6 +322,15 @@
       }
     ],
     "outcomes": [
+      {
+        "id": "potholes-and-backlog",
+        "heading": "Potholes filled and the work still to do",
+        "text": "The Asphalt Industry Alliance’s 2026 survey estimated that councils filled 1.9 million potholes in England and Wales. It put the cost of clearing the wider carriageway maintenance backlog at £18.62 billion, up 11% on the previous survey. The asphalt trade body commissioned the survey, and 79% of authorities responsible for local roads responded. Most figures cover 2025/26. The backlog is the estimated one-off cost of bringing roads up to a standard that councils can maintain cost-effectively. To tell whether individual repairs last, we’d need to follow the same locations after the work and see how often crews have to return.",
+        "citations": [
+          "alarm-2026",
+          "audit"
+        ]
+      },
       {
         "heading": "Has the road become safer and more reliable?",
         "text": "The road condition data show what share of road length meets survey criteria for maintenance. A repair service also needs to know whether high-risk defects were made safe in time and whether the repaired sections stayed sound. An increase in reports may reflect easier reporting as well as more defects.",
