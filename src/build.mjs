@@ -108,7 +108,7 @@ function renderIndex(topics, share) {
     share,
     body: `<div class="home-hero">
       <div class="wrap home-hero-inner">
-        <h1>How your public services <em>work in practice</em></h1>
+        <h1>How does it <em>actually work?</em></h1>
         <div>
           <p class="home-description">${escape(site.description)}</p>
           ${shareControl(share, 'site')}

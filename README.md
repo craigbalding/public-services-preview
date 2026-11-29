@@ -1,4 +1,4 @@
-# Public services site
+# Proper State
 
 Use Node.js 24. Run `npm ci` to install the build dependencies, then `node src/build.mjs` to build. The generated site lives in `dist/`. For local review, serve that directory with a static HTTP server, for example `python3 -m http.server 3000 --directory dist`.
 
