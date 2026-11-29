@@ -74,7 +74,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=6">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=7">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

@@ -224,7 +224,7 @@ section[id], li[id], h3[id], .metric[id], .finding[id], figure[id], .article-det
 .corrections-form { max-width: 46rem; padding-block: 2rem 3rem; }
 .corrections-form p + p { margin-top: .6rem; }
 .contact-intro { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 1.25rem; }
-.contact-intro img { display: block; width: clamp(7rem, 18vw, 10rem); height: auto; border-radius: .25rem; }
+.contact-intro img { display: block; width: clamp(7rem, 18vw, 10rem); height: auto; border-radius: 50%; }
 .contact-report { margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
 .contact-report h2 { margin-bottom: .75rem; }
 .corrections-form iframe { display: block; width: 100%; margin-block: 1.25rem; border: 0; }
