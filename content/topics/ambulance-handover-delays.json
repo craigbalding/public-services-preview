@@ -5,6 +5,7 @@
   "category": "Health",
   "scope": "England",
   "summary": "An ambulance waits outside A&E when the hospital cannot take handover promptly. The hospital is responsible for the patient from arrival, but the crew can remain tied up until staff can take over. That can delay care for the person on board and the next caller.",
+  "listingSummary": "One in ten ambulance handovers in England took about 69 minutes or longer in October 2026. A crew stuck at A&E can leave someone else waiting for a 999 response. What has to happen before the crew can take the next call?",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-27",
   "citations": ["initial", "winter", "safety"],
