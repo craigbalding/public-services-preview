@@ -204,7 +204,7 @@ function renderCorrections(formId, topics) {
         <h2>Found something wrong?</h2>
         <p>Send me the page link and tell me what’s wrong. If you have a source, send that too. I’ll correct factual errors I can verify.</p>
         <p>If you’re the first to flag an error I can verify that changes what a reader would take away from the guide, I’ll buy you a coffee. You know those <strong>Buy me a coffee</strong> buttons? This one works the other way round.</p>
-        <p>Use <strong>Correction</strong> for an error or source update. To suggest a topic, use <strong>Question</strong> and enter the proposed topic in <strong>Page or topic</strong>. You can change any prefilled answers.</p>
+        <p>On the form below, use <strong>Correction</strong> for an error or source update. To suggest a topic, use <strong>Question</strong> and enter the proposed topic in <strong>Page or topic</strong>. You can change any prefilled answers.</p>
         <p>This form uses Tally, a third-party service, to email me your message. Please leave out sensitive personal information. <a href="https://tally.so/help/privacy-policy">Read Tally’s privacy policy</a>.</p>
         <p><a id="tally-form-link" href="https://tally.so/r/${escape(formId)}">Open the form on Tally</a></p>
         <iframe id="tally-form" title="Contact form" src="${escape(embed.href)}" height="720" loading="lazy" referrerpolicy="no-referrer"></iframe>
