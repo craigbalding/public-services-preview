@@ -108,6 +108,10 @@ function renderTopicCard(topic, prefix, publishedDate) {
 }
 
 function renderIndex(topics, share) {
+  const nameBreak = site.name.indexOf(' ');
+  const heroTitle = nameBreak > 0
+    ? `<em>${escape(site.name.slice(0, nameBreak))}</em>${escape(site.name.slice(nameBreak))}`
+    : escape(site.name);
   const cards = topics.map(topic => `<li data-topic-search="${escape([
     topic.title, topic.listingSummary, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
   ].join(' '))}">
@@ -119,7 +123,7 @@ function renderIndex(topics, share) {
     share,
     body: `<div class="home-hero">
       <div class="wrap home-hero-inner">
-        <h1>${escape(site.name)}</h1>
+        <h1>${heroTitle}</h1>
         <div>
           <p class="home-description">${escape(site.description)}</p>
           ${shareControl(share, 'site')}
