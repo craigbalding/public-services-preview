@@ -9,6 +9,7 @@ import { shareControl } from './share-controls.mjs';
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
 const dist = new URL('dist/', root);
+const publisherPortrait = 'assets/craig-balding.jpg';
 
 const readJson = async (base, path) => JSON.parse(await readFile(new URL(path, base), 'utf8'));
 const site = await readJson(root, 'site.json');
@@ -55,10 +56,15 @@ function shareMetadata(share) {
   <meta name="twitter:image:alt" content="${escape(twitterImage.alt)}">` : ''}`;
 }
 
+function correctionsPath(prefix, guideId) {
+  return guideId
+    ? `${prefix}corrections/?guide=${encodeURIComponent(guideId)}`
+    : `${prefix}corrections/?enquiry=correction`;
+}
+
 function page({ title, description, prefix, body, guideId, share, isNewTopics = false }) {
   const fullTitle = title ? `${title} | ${site.name}` : site.name;
   const contactPath = `${prefix}corrections/`;
-  const correctionPath = guideId ? `${contactPath}?guide=${encodeURIComponent(guideId)}` : `${contactPath}?enquiry=correction`;
   return `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -68,7 +74,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=5">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=6">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -87,8 +93,9 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
       <a class="brand" href="${prefix}"><span class="brand-mark" aria-hidden="true"></span>${escape(site.name)}</a>
       <p>Independent explainers on how the state works in practice.</p>
       ${correctionsFormId ? `<div class="footer-corrections">
-        <a href="${correctionPath}">Send a correction or update</a> <span aria-hidden="true">·</span>
-        <a href="${contactPath}?enquiry=suggestion">Suggest a topic</a>
+        <a href="${correctionsPath(prefix, guideId)}">Send a correction or update</a> <span aria-hidden="true">·</span>
+        <a href="${contactPath}?enquiry=suggestion">Suggest a topic</a> <span aria-hidden="true">·</span>
+        <a href="${contactPath}">Contact</a>
       </div>` : ''}
     </div>
   </footer>
@@ -132,6 +139,7 @@ function renderIndex(topics, share) {
     </div>
     <section class="wrap topics" id="topics">
       <h2>Explore topics</h2>
+      <p class="ai-disclosure">AI wrote these topic summaries.</p>
       <div class="topic-search" hidden>
         <label for="topic-query">Search topics</label>
         <input id="topic-query" type="search" aria-controls="topic-results" placeholder="For example, potholes or Delay Repay">
@@ -155,7 +163,10 @@ function renderNewTopics(topics) {
     prefix: '../',
     isNewTopics: true,
     body: `<header class="article-hero article-hero--compact">
-      <div class="wrap"><h1>New topics</h1></div>
+      <div class="wrap">
+        <h1>New topics</h1>
+        <p class="ai-disclosure">AI wrote these topic summaries.</p>
+      </div>
     </header>
     <div class="wrap topics">
       <ol class="topic-list">${cards}</ol>
@@ -175,20 +186,31 @@ function renderCorrections(formId, topics) {
   const prompt = 'Send a correction, suggest a topic or share a source that could help update a guide.';
 
   return page({
-    title: 'Contact us',
+    title: 'Contact',
     description: prompt,
     prefix: '../',
     body: `<header class="article-hero article-hero--compact">
       <div class="wrap">
-        <h1>Contact us</h1>
-        <p class="article-summary">${escape(prompt)}</p>
+        <h1>Contact</h1>
       </div>
     </header>
     <div class="wrap corrections-form" data-guide-titles="${escape(JSON.stringify(guideTitles))}">
-      <p>For a topic suggestion, use <strong>Question</strong> and enter the proposed topic in <strong>Page or topic</strong>. For a correction or source update, use <strong>Correction</strong> and give the guide’s title or link. You can change any prefilled answers.</p>
-      <p>This form uses Tally, a third-party service, to email us your message. Please leave out sensitive personal information. <a href="https://tally.so/help/privacy-policy">Read Tally’s privacy policy</a>.</p>
-      <p><a id="tally-form-link" href="https://tally.so/r/${escape(formId)}">Open the form on Tally</a></p>
-      <iframe id="tally-form" title="Contact form" src="${escape(embed.href)}" height="720" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      <div class="contact-intro">
+        <img src="../${publisherPortrait}" width="372" height="372" alt="Craig Balding">
+        <div>
+          <p>I’m Craig Balding. I built Proper State because I wanted something between a news headline and a three-hour select committee hearing. I wanted to understand how the state is meant to work, what happens in practice and what’s being done about it. The aim is to write non-partisan guides with facts you can check for yourself. I publish the site in a personal capacity.</p>
+          <p>I’ve been putting AI to work since the early days, and it’s improved enough to make a project this size possible for me. Keeping <strong>What we’re tracking</strong> up to date with new figures, reports and decisions would be a full-time job on its own, before writing a single guide. I use AI to find sources, write and check the guides, and I review a sample myself.</p>
+        </div>
+      </div>
+      <section class="contact-report" id="report-an-error">
+        <h2>Found something wrong?</h2>
+        <p>Send me the page link and tell me what’s wrong. If you have a source, send that too. I’ll correct factual errors I can verify.</p>
+        <p>If you’re the first to flag an error I can verify that changes what a reader would take away from the guide, I’ll buy you a coffee. You know those <strong>Buy me a coffee</strong> buttons? This one works the other way round.</p>
+        <p>Use <strong>Correction</strong> for an error or source update. To suggest a topic, use <strong>Question</strong> and enter the proposed topic in <strong>Page or topic</strong>. You can change any prefilled answers.</p>
+        <p>This form uses Tally, a third-party service, to email me your message. Please leave out sensitive personal information. <a href="https://tally.so/help/privacy-policy">Read Tally’s privacy policy</a>.</p>
+        <p><a id="tally-form-link" href="https://tally.so/r/${escape(formId)}">Open the form on Tally</a></p>
+        <iframe id="tally-form" title="Contact form" src="${escape(embed.href)}" height="720" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      </section>
     </div>
     <script src="../assets/contact-prefill.js?v=2" defer></script>
     <script src="https://tally.so/widgets/embed.js" defer></script>`,
@@ -605,6 +627,7 @@ async function renderTopic(topic, topicsById, share) {
         <a class="back" href="../../#topics"><span aria-hidden="true">←</span> All topics</a>
         <p class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}</p>
         <h1>${escape(topic.title)}</h1>
+        <p class="ai-disclosure">AI wrote this.${correctionsFormId ? ` <a href="${correctionsPath('../../', topic.id)}#report-an-error">Spot an error that matters</a> and the coffee’s on me.` : ''}</p>
         <p class="article-summary">${escape(topic.summary)} ${citations(topic.citations)}</p>
         <p class="review-date">Reviewed ${dateLabel(topic.reviewed)}</p>
         ${hasTakeaways ? '' : shareLinks}
@@ -656,6 +679,7 @@ await writeFile(new URL('new/index.html', dist), renderNewTopics(topics));
 if (correctionsFormId) {
   const directory = new URL('corrections/', dist);
   await mkdir(directory, { recursive: true });
+  await copyFile(new URL('content/craig-balding.jpg', root), new URL(publisherPortrait, dist));
   await copyFile(new URL('src/contact-prefill.js', root), new URL('assets/contact-prefill.js', dist));
   await writeFile(new URL('index.html', directory), renderCorrections(correctionsFormId, topics));
 }

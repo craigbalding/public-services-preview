@@ -62,6 +62,7 @@ section[id], li[id], h3[id], .metric[id], .finding[id], figure[id], .article-det
 .article-hero--compact { padding-block: 1.25rem 2.5rem; }
 .article-hero--compact .back { margin-bottom: 1.35rem; }
 .article-hero--compact h1 { max-width: 21ch; font-size: clamp(3.1rem, 6vw, 5.1rem); }
+.ai-disclosure { margin-block: .55rem 1rem; color: var(--muted); font-size: .9rem; font-weight: 620; }
 .article-summary { max-width: 42rem; font-size: clamp(1.06rem, 2vw, 1.29rem); }
 .review-date, .chart-date, .source-detail { color: var(--muted); font-size: .86rem; }
 .review-date { margin-top: 1.1rem; }
@@ -222,6 +223,10 @@ section[id], li[id], h3[id], .metric[id], .finding[id], figure[id], .article-det
 .footer-inner p { color: var(--muted); }
 .corrections-form { max-width: 46rem; padding-block: 2rem 3rem; }
 .corrections-form p + p { margin-top: .6rem; }
+.contact-intro { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 1.25rem; }
+.contact-intro img { display: block; width: clamp(7rem, 18vw, 10rem); height: auto; border-radius: .25rem; }
+.contact-report { margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
+.contact-report h2 { margin-bottom: .75rem; }
 .corrections-form iframe { display: block; width: 100%; margin-block: 1.25rem; border: 0; }
 
 @media (max-width: 48rem) {
@@ -241,6 +246,7 @@ section[id], li[id], h3[id], .metric[id], .finding[id], figure[id], .article-det
 @media (max-width: 31rem) {
   .wrap { width: calc(100% - 2rem); }
   .topics { padding-block: 2.8rem 3.3rem; }
+  .contact-intro { grid-template-columns: 1fr; }
   .actors > div { grid-template-columns: 1fr; }
   .metric-grid { grid-template-columns: 1fr; }
   .trend-plot text { font-size: 25px; }
