@@ -14,6 +14,8 @@ Use search to find the publisher’s release, then check the release date, the p
 
 ## Choose measures that answer the reader’s question
 
+For a topic card, lead with a finding that adds something to the title. Check any figure’s scope and compare official claims with wider data and relevant independent research or sector evidence where available. A worked example can explain a calculation. Claims about typical outcomes need evidence that covers the affected population.
+
 - **Stage and unit.** Say whether the figure counts requests, people, completed actions or results. In tagging, a visit attempted within the target window, a tag fitted and monitoring started are three events with different meanings.
 - **Population and time.** Give the denominator, geography, observation window and data release where available. A point-in-time backlog answers how many are waiting. An entry cohort followed over time answers how long they wait. Show rates or counts in context, and keep different populations identifiable.
 - **Change over time.** Compare observations with a consistent definition. Label breaks, revisions, provisional figures and missing observations. Date policy changes separately. Identify whether the latest comparable data cover the period after a change took effect.

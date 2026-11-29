@@ -5,6 +5,7 @@
   "category": "Local tax",
   "scope": "England",
   "summary": "A pub’s rates bill in England can change when the Valuation Office reassesses the property, when the tax multiplier changes or when the council applies different reliefs. The April 2026 revaluation raised many pub valuations. The bill depends on all three steps, so the change in rateable value alone does not tell you how much you will pay.",
+  "listingSummary": "A pub can qualify for a new rates discount and still face a bigger bill. What it pays depends on the new valuation, the multiplier and how much relief it was already getting.",
   "citations": [
     "valuation",
     "relief",
@@ -77,6 +78,20 @@
       "title": "Business rates reductions",
       "url": "https://www.cityoflondon.gov.uk/services/business-rates/business-rate-reductions",
       "reference": "Eligibility and contact for missing pub relief on a bill"
+    },
+    "bbpa-budget-response": {
+      "publisher": "British Beer and Pub Association",
+      "title": "Budget 2026 Reaction",
+      "url": "https://www.beerandpub.com/news-insights-research/news/budget-2026-reaction/",
+      "date": "2026-10-28",
+      "reference": "Trade body response to the Budget and its business rates measures"
+    },
+    "camra-budget-response": {
+      "publisher": "Campaign for Real Ale",
+      "title": "The Budget",
+      "url": "https://camra.org.uk/take-action/budget",
+      "date": "2026-10-28",
+      "reference": "Autumn Budget 2026 outcome and campaign response"
     }
   },
   "actors": {
@@ -363,6 +378,15 @@
         "citations": [
           "example",
           "relief"
+        ]
+      },
+      {
+        "id": "sector-response",
+        "heading": "How pub and consumer groups responded",
+        "text": "The British Beer and Pub Association welcomed lower rates and higher tax-free thresholds for smaller properties in its October 2026 Budget response, and said it would provide a breakdown of costs. CAMRA welcomed targeted help for small pubs and raised concerns about beer tax, VAT and energy costs.",
+        "citations": [
+          "bbpa-budget-response",
+          "camra-budget-response"
         ]
       },
       {

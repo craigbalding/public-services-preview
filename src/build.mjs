@@ -102,14 +102,14 @@ function renderTopicCard(topic, prefix, publishedDate) {
   return `<a class="topic-card" href="${prefix}topics/${topic.id}/">
       <span class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}${published}</span>
       <span class="card-title">${escape(topic.title)}</span>
-      <span class="card-summary">${escape(topic.summary)}</span>
+      <span class="card-summary">${escape(topic.listingSummary ?? topic.summary)}</span>
       <span class="card-arrow" aria-hidden="true">↗</span>
     </a>`;
 }
 
 function renderIndex(topics, share) {
   const cards = topics.map(topic => `<li data-topic-search="${escape([
-    topic.title, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
+    topic.title, topic.listingSummary, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
   ].join(' '))}">
     ${renderTopicCard(topic, '')}
   </li>`).join('');
@@ -197,6 +197,9 @@ async function loadTopic(filename) {
     requireCondition(typeof value === 'string' && slug.test(value), `${filename}: invalid ${kind}`);
   }
   requireCondition(basename(filename, '.json') === topic.id, `${filename}: filename must match topic ID`);
+  requireCondition(topic.listingSummary === undefined ||
+    (typeof topic.listingSummary === 'string' && topic.listingSummary.trim()),
+    `${filename}: listingSummary must be non-empty text when supplied`);
   const publishedAt = typeof topic.published === 'string' ? Date.parse(topic.published) : NaN;
   requireCondition(
     Number.isFinite(publishedAt) && /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?$/.test(topic.published) &&
