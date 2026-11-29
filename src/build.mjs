@@ -625,7 +625,7 @@ async function renderTopic(topic, topicsById, share) {
         <a class="back" href="../../#topics"><span aria-hidden="true">←</span> All topics</a>
         <p class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}</p>
         <h1>${escape(topic.title)}</h1>
-        <p class="ai-disclosure">AI wrote this.${correctionsFormId ? ` <a href="${correctionsPath('../../', topic.id)}#report-an-error">Spot an error that matters</a> and the coffee’s on me.` : ''}</p>
+        <p class="ai-disclosure">AI wrote this.${correctionsFormId ? ` <a href="${correctionsPath('../../', topic.id)}">Spot an error that matters</a> and the coffee’s on me.` : ''}</p>
         <p class="article-summary">${escape(topic.summary)} ${citations(topic.citations)}</p>
         <p class="review-date">Reviewed ${dateLabel(topic.reviewed)}</p>
         ${hasTakeaways ? '' : shareLinks}
