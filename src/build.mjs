@@ -85,7 +85,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   <footer class="footer">
     <div class="wrap footer-inner">
       <a class="brand" href="${prefix}"><span class="brand-mark" aria-hidden="true"></span>${escape(site.name)}</a>
-      <p>Independent explainers on how public systems work in practice.</p>
+      <p>Independent explainers on how the state works in practice.</p>
       ${correctionsFormId ? `<div class="footer-corrections">
         <a href="${correctionPath}">Send a correction or update</a> <span aria-hidden="true">·</span>
         <a href="${contactPath}?enquiry=suggestion">Suggest a topic</a>
