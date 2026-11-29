@@ -139,7 +139,6 @@ function renderIndex(topics, share) {
     </div>
     <section class="wrap topics" id="topics">
       <h2>Explore topics</h2>
-      <p class="ai-disclosure">AI wrote these topic summaries.</p>
       <div class="topic-search" hidden>
         <label for="topic-query">Search topics</label>
         <input id="topic-query" type="search" aria-controls="topic-results" placeholder="For example, potholes or Delay Repay">
@@ -165,7 +164,6 @@ function renderNewTopics(topics) {
     body: `<header class="article-hero article-hero--compact">
       <div class="wrap">
         <h1>New topics</h1>
-        <p class="ai-disclosure">AI wrote these topic summaries.</p>
       </div>
     </header>
     <div class="wrap topics">
