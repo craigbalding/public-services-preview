@@ -74,7 +74,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=7">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -95,7 +95,8 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
       ${correctionsFormId ? `<div class="footer-corrections">
         <a href="${correctionsPath(prefix, guideId)}">Send a correction or update</a> <span aria-hidden="true">·</span>
         <a href="${contactPath}?enquiry=suggestion">Suggest a topic</a> <span aria-hidden="true">·</span>
-        <a href="${contactPath}">Contact</a>
+        <a href="${contactPath}">Contact</a> <span aria-hidden="true">·</span>
+        <a href="${prefix}privacy/">Privacy</a>
       </div>` : ''}
     </div>
   </footer>
@@ -205,13 +206,59 @@ function renderCorrections(formId, topics) {
         <p>Send me the page link and tell me what’s wrong. If you have a source, send that too. I’ll correct factual errors I can verify.</p>
         <p>If you’re the first to flag an error I can verify that changes what a reader would take away from the guide, I’ll buy you a coffee. You know those <strong>Buy me a coffee</strong> buttons? This one works the other way round.</p>
         <p>On the form below, use <strong>Correction</strong> for an error or source update. To suggest a topic, use <strong>Question</strong> and enter the proposed topic in <strong>Page or topic</strong>. You can change any prefilled answers.</p>
-        <p>This form uses Tally, a third-party service, to email me your message. Please leave out sensitive personal information. <a href="https://tally.so/help/privacy-policy">Read Tally’s privacy policy</a>.</p>
+        <p>This form uses Tally to email me your message. Please leave out sensitive personal information. Read the <a href="../privacy/">Proper State privacy notice</a> and <a href="https://tally.so/help/privacy-policy">Tally’s privacy policy</a>.</p>
         <p><a id="tally-form-link" href="https://tally.so/r/${escape(formId)}">Open the form on Tally</a></p>
         <iframe id="tally-form" title="Contact form" src="${escape(embed.href)}" height="720" loading="lazy" referrerpolicy="no-referrer"></iframe>
       </section>
     </div>
     <script src="../assets/contact-prefill.js?v=2" defer></script>
     <script src="https://tally.so/widgets/embed.js" defer></script>`,
+  });
+}
+
+function renderPrivacyNotice() {
+  return page({
+    title: 'Privacy notice',
+    description: 'How Proper State handles personal data when you visit the site, send a message or appear in a guide.',
+    prefix: '../',
+    body: `<header class="article-hero article-hero--compact">
+      <div class="wrap">
+        <h1>Privacy notice</h1>
+        <p class="review-date">Last updated <time datetime="2026-11-29">29 November 2026</time></p>
+      </div>
+    </header>
+    <div class="wrap privacy-notice">
+      <section class="article-section">
+        <h2>Who I am</h2>
+        <p>I’m Craig Balding. I publish Proper State in a personal capacity from Budapest, Hungary, and I’m responsible for how I handle personal data. To contact me about privacy, use the <a href="../corrections/">Contact form</a> and choose <strong>Question</strong>.</p>
+      </section>
+      <section class="article-section">
+        <h2>Visiting the site</h2>
+        <p>GitHub Pages hosts Proper State. GitHub records visitors’ IP addresses for security. When the embedded form on the Contact page loads, Tally and its service providers may receive technical information, such as your IP address and browser details, to display the form and monitor errors. My legitimate interest is in keeping the site and form available and working. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a> · <a href="https://tally.so/help/privacy-policy">Tally privacy policy</a></p>
+      </section>
+      <section class="article-section">
+        <h2>Sending a message</h2>
+        <p>If you submit the form, I receive your enquiry type, page or topic, message and any name and email address you provide. Name and email are optional. Leave an email address if you’d like a reply.</p>
+        <p>I use messages to answer questions, check corrections, consider suggestions and arrange the coffee offer when it applies. My legal basis is my legitimate interest in hearing from readers and keeping the guides accurate.</p>
+        <p>Tally stores submissions on my behalf in Europe and sends a full copy through SendGrid to my Gmail inbox, which is provided by Google. Tally uses Sentry for error monitoring. SendGrid and Sentry are based in the United States. <a href="https://tally.so/help/gdpr">Tally’s list of providers</a> · <a href="https://policies.google.com/privacy">Google privacy policy</a></p>
+        <p>Some providers process data outside the European Economic Area. Tally’s agreement describes the use of standard contractual clauses where applicable. Google and GitHub describe their participation in the EU–US Data Privacy Framework and how they protect international transfers. You can contact me for further details or a copy of the relevant safeguards. <a href="https://tally.so/help/data-processing-agreement">Tally’s data-processing agreement</a> · <a href="https://policies.google.com/privacy/frameworks">Google’s transfer safeguards</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s transfer safeguards</a></p>
+      </section>
+      <section class="article-section">
+        <h2>How long I keep messages</h2>
+        <p>I keep routine messages for six months after I finish dealing with them. Then I delete the original submission in Tally and the email and any replies in Gmail. Deleted items may remain in Tally’s Trash for up to 90 days and in Gmail’s Trash for up to 30 days. <a href="https://tally.so/help/how-to-delete-and-recover-form-data">Tally deletion</a> · <a href="https://support.google.com/mail/answer/7401">Gmail deletion</a></p>
+        <p>I keep messages longer when I need them for an open complaint or a legal claim. I keep the facts and sources needed to explain a published correction while they remain relevant to the guide.</p>
+      </section>
+      <section class="article-section">
+        <h2>Personal information in guides</h2>
+        <p>I sometimes name people in public or official roles and describe what they said or did in those roles. I use public sources such as parliamentary transcripts and official reports. My legitimate interest is in explaining how public services work and how decisions are scrutinised. This information is visible to readers and stays in a guide while it remains relevant.</p>
+      </section>
+      <section class="article-section">
+        <h2>Your rights</h2>
+        <p>You can ask for access to your personal data, correction, deletion or restriction of its use. Where applicable, you can ask for a portable copy.</p>
+        <p><strong>You have the right to object to the use of your personal data based on legitimate interests on grounds relating to your particular situation.</strong></p>
+        <p>You can contact me through the <a href="../corrections/">Contact form</a> or complain to a data protection authority. Hungary’s authority is the National Authority for Data Protection and Freedom of Information (NAIH). <a href="https://www.naih.hu/about-the-authority/how-to-make-a-complaint">How to complain to NAIH</a></p>
+      </section>
+    </div>`,
   });
 }
 
@@ -680,6 +727,9 @@ if (correctionsFormId) {
   await copyFile(new URL('content/craig-balding.jpg', root), new URL(publisherPortrait, dist));
   await copyFile(new URL('src/contact-prefill.js', root), new URL('assets/contact-prefill.js', dist));
   await writeFile(new URL('index.html', directory), renderCorrections(correctionsFormId, topics));
+  const privacyDirectory = new URL('privacy/', dist);
+  await mkdir(privacyDirectory, { recursive: true });
+  await writeFile(new URL('index.html', privacyDirectory), renderPrivacyNotice());
 }
 for (const [index, topic] of topics.entries()) {
   const directory = new URL(`topics/${topic.id}/`, dist);
