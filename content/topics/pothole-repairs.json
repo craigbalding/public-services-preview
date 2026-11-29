@@ -5,7 +5,7 @@
   "category": "Local infrastructure",
   "scope": "England",
   "summary": "The highway authority inspects a reported pothole and prioritises it according to the risk it poses to road users. A temporary patch can make the road safe while a permanent repair is arranged. Repair counts tell us how much work was done, while condition surveys show what happened to the road network.",
-  "listingSummary": "One pothole report can mean two visits. A quick patch can make the road safe until a crew returns for a permanent repair.",
+  "listingSummary": "A crew can fill a pothole and leave it on the repair list. Bad weather can mean a quick patch now and a permanent repair when conditions improve.",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-27",
   "citations": ["report", "kent", "redbridge", "condition"],
