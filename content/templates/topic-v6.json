@@ -1,14 +1,14 @@
 {
   "sections": [
     { "id": "at-a-glance", "title": "At a glance", "requiredBlock": "takeaways" },
-    { "id": "how-it-works", "title": "How it works", "requiredBlock": "visual" },
+    { "id": "how-it-works", "title": "How it’s meant to work", "requiredBlock": "visual" },
     { "id": "what-needs-fixing", "title": "Where it breaks down", "requiredBlock": "issues" },
     { "id": "outcomes", "title": "Does tagging improve outcomes?", "requiredBlock": "text" },
     { "id": "whats-changing", "title": "What we’re tracking", "requiredBlock": "scrutiny" },
     { "id": "sources", "title": "Sources and data", "requiredBlock": "chart" }
   ],
   "mobileLinks": [
-    { "id": "how-it-works", "title": "How it works" },
+    { "id": "how-it-works", "title": "How it’s meant to work" },
     { "id": "what-needs-fixing", "title": "Where it breaks down" },
     { "id": "whats-changing", "title": "What we’re tracking" }
   ],
