@@ -4,8 +4,8 @@
   "title": "How long does it take a child to get an education, health and care plan?",
   "category": "Education",
   "scope": "England",
-  "summary": "In England, a council normally has 20 weeks from an assessment request to issue a final education, health and care plan if one is needed. In 2025, 46.1% of new plans covered by the timeliness measure met that deadline. The start of the child’s support is a separate milestone.",
-  "listingSummary": "A council normally has 20 weeks from an assessment request to issue an education, health and care plan if one is needed. In England in 2025, around one in ten new plans in the published measure took more than a year. Once the paperwork arrives, what has to happen before the child gets support?",
+  "summary": "In England, requesting an education, health and care (EHC) needs assessment means asking the local council to look at a child or young person’s special educational needs, any related health and care needs, and what support would help. If a plan is needed, the council normally has 20 weeks from receiving the request to issue the final plan. In 2025, 46.1% of new plans covered by the timeliness measure met that deadline. The start of the child’s support is a separate milestone.",
+  "listingSummary": "When someone formally asks the local council to assess a child’s special educational needs, the council normally has 20 weeks to issue a plan if one is needed. In England in 2025, around one in ten new plans in the published measure took more than a year. Once the plan arrives, when does support start?",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-27",
   "citations": ["guide", "rules", "stats", "law"],
@@ -27,7 +27,7 @@
       "title": "Children and Families Act 2014, part 3",
       "publisher": "UK legislation",
       "url": "https://www.legislation.gov.uk/ukpga/2014/6/part/3",
-      "reference": "Sections 42 and 44, duty to secure provision and review plans"
+      "reference": "Sections 36, 42, 44 and 83, assessment requests, provision, reviews and age definitions"
     },
     "stats": {
       "title": "Education, health and care plans in England, 2026",
@@ -120,19 +120,20 @@
   },
   "visuals": {
     "process": {
-      "title": "From an assessment request to support",
+      "title": "From asking for an assessment to getting support",
       "steps": [
         {
           "id": "request",
-          "label": "Request an assessment",
+          "label": "Ask the council to assess what support is needed",
           "actors": [
             "families",
             "local-councils"
           ],
-          "text": "A parent, young person or someone acting for a school can ask the council for an education, health and care needs assessment. The council must normally decide whether to assess within six weeks.",
+          "text": "A child’s parent can ask the local council directly. So can a young person past compulsory school age and under 25, or someone acting for a school or post-16 education provider. The council normally has six weeks from receiving the request to decide whether to carry out the assessment.",
           "citations": [
             "guide",
-            "rules"
+            "rules",
+            "law"
           ]
         },
         {
@@ -291,7 +292,7 @@
         "takeaways": [
           {
             "label": "The deadline",
-            "text": "The council normally has 20 weeks from an assessment request to issue a final education, health and care plan if one is needed.",
+          "text": "The 20 weeks normally start when the council receives the request to assess the child’s needs. That’s the deadline for issuing a final plan if one is needed.",
             "citations": [
               "guide",
               "rules"
