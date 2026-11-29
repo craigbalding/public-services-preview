@@ -251,7 +251,7 @@
         "local-slots"
       ],
       "evidenceGap": "The completed-test measure excludes learners who have yet to secure a slot. A comparable record of time from first attempt to book would show the part of the wait that is missing.",
-      "measure": "Track the distribution of booking waits by centre, the share of slots available and the median completed wait. Check whether long waits fall alongside higher test volumes.",
+      "measure": "We’ll follow booking waits by centre, the share of slots available and the median wait for tests taken. We’ll check whether the longest waits fall as test volumes rise.",
       "improvement": {
         "owner": "dvsa",
         "title": "Add examiner capacity where queues are longest",
@@ -280,7 +280,7 @@
         "audit"
       ],
       "evidenceGap": "The pre-change survey does not establish the proportion of all learners paying third parties or what happened to their total costs after the rules changed.",
-      "measure": "Measure the share of learners booking at the official fee, the reported cost of resale and the time it takes to get a suitable slot.",
+      "measure": "We’ll look for evidence on whether more learners are booking a suitable slot at the official fee, how much resold slots cost and how long learners wait for a slot.",
       "improvement": {
         "owner": "dvsa",
         "title": "Put booking and changes in the learner’s hands",
@@ -314,7 +314,7 @@
         "committee",
         "minister"
       ],
-      "watch": "Check whether the longest local queues and the median completed-test wait fall together, with more tests delivered and enough local slots to book.",
+      "watch": "We’ll check whether the longest local queues and the median wait for tests taken fall together, alongside the number of tests delivered and the availability of local slots.",
       "followUp": {
         "title": "Regular updates to the Transport Committee on test waiting times",
         "history": [
@@ -350,8 +350,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Check local availability, delivered tests and time from booking to test together as booking reforms and extra examiner capacity take effect.",
+            "label": "What we’re tracking",
+            "text": "We’ll track local slot availability, the number of tests delivered and time from booking to test as the booking rules change and extra examiners come into post.",
             "citations": [
               "rules",
               "minister",
@@ -448,8 +448,8 @@
     "whats-changing": [
       {
         "id": "next-release",
-        "heading": "Next figures to check",
-        "text": "DVSA’s published schedule lists the November 2026 availability and waiting figures for 9 December. Compare them with the latest centre tables, alongside the next ministerial update.",
+        "heading": "Are the longest waits coming down?",
+        "text": "DVSA has scheduled its November 2026 figures for 9 December. We’ll compare waits for a slot by test centre with how long people waited for tests they actually took. We’ll also check the minister’s promised updates to the Transport Committee for evidence that extra examiner capacity is reaching the centres with the longest waits.",
         "citations": [
           "stats",
           "calendar"

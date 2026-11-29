@@ -372,8 +372,8 @@
             "citations": ["audit", "inspection"]
           },
           {
-            "label": "What to watch",
-            "text": "As prison fitting expands, check whether more people leave with working tags. Officials told MPs they would publish updated fitting figures in January 2027.",
+            "label": "What we’re tracking",
+            "text": "Officials told MPs they would publish updated fitting figures in January 2027. We’ll check whether they show that more people leave prison with working tags as prison fitting expands.",
             "citations": ["rollout", "pac-fitting-figures"]
           }
         ]
@@ -477,7 +477,7 @@
       {
         "id": "scrutiny",
         "heading": "What Parliament is checking",
-        "text": "The Public Accounts Committee questioned Ministry of Justice and prison and probation officials on 26 November 2026. The fitting rollout had already been announced. The House of Lords Justice and Home Affairs Committee also asked the Chief Inspector of Probation about the funding for staff who act on monitoring information.",
+        "text": "The Public Accounts Committee questioned Ministry of Justice and prison and probation officials on 26 November 2026. The fitting rollout had already been announced. The House of Lords Justice and Home Affairs Committee also asked the Chief Inspector of Probation about funding for staff who act on monitoring information. We’ll follow what the committees receive on fittings and staffing.",
         "citations": ["pac-inquiry", "rollout", "lords-funding-evidence"]
       },
       {
@@ -509,7 +509,7 @@
       "recording": "pac-fitting-figures",
       "answer": "Officials said updated fitting figures would be published in January. Permanent Secretary Jo Farrar said the 15% threshold applies to a snapshot of people with an active monitoring order and can include people facing short waits. The audit had found that 45% of adult tag requests in 2025 and 62% in January to April 2026 led to a fitting within two attempts.",
       "citations": ["pac-fitting-figures", "audit-fitting-performance"],
-      "watch": "Compare the January figures with the audit using the same definition. Alongside the share unmonitored at a point in time, check how long each release cohort waits for monitoring to start.",
+      "watch": "We’ll check whether the January figures show how many people had a working tag when they left prison. Where the definitions match, we’ll compare the share unmonitored at a point in time with the audit, and look at how long each group of prison leavers waited for monitoring to start.",
       "charts": ["status-by-stage"],
       "followUp": {
         "title": "Updated figures on successful fittings within two attempts",
@@ -529,7 +529,7 @@
       "recording": "pac-payments",
       "answer": "Jim Barton corrected his earlier evidence. Serco receives no payment for the first two unsuccessful visits, and is paid for further visits if prison and probation officials commission them. The audit found that Serco met its 95% visit timeliness target in February 2026 and fitted tags within those two attempts for 62% of the people it visited.",
       "citations": ["pac-payments", "pac-payments-correction", "audit-fitting-performance"],
-      "watch": "Check which payments depend on fitting a tag, and whether the contract measures successful fittings as well as timely attempts.",
+      "watch": "We’ll check which payments depend on fitting a tag and whether the contract measures successful fittings alongside timely attempts.",
       "followUp": {
         "title": "Written explanation of Serco’s payment rules and target",
         "history": [
@@ -548,7 +548,7 @@
       "record": "lords-funding-evidence",
       "answer": "Baroness Hughes asked what would be left for probation after payments to the contractor. Chief Inspector of Probation Martin Jones said the inspectorate had not analysed the breakdown and offered to write with an analysis. The committee welcomed a prompt follow-up.",
       "citations": ["lords-funding-evidence"],
-      "watch": "Look for the breakdown of contractor costs and front-line staffing at probation and the police. Check whether local teams then have time to assess and act on alerts.",
+      "watch": "We’ll look for a breakdown of contractor costs and front-line staffing at probation and the police, and for evidence that local teams have time to assess and act on alerts.",
       "followUp": {
         "title": "Analysis of how tagging expansion funding supports probation staff",
         "history": [
@@ -567,7 +567,7 @@
       "recording": "pac-fittings-at-release",
       "answer": "Barton said the old model combined fitting the tag and setting up the monitoring unit in one home visit. The pilot tested the cost of fitting in prison and then visiting the address. The Ministry had announced an expansion to 83 prisons by the end of March 2027 the day before the hearing.",
       "citations": ["pac-fittings-at-release", "rollout"],
-      "watch": "As new prisons join, compare the share of eligible leavers with working monitoring at release and how long the rest wait. Count prisons for rollout coverage and follow release cohorts to see whether the change closes the gap.",
+      "watch": "As new prisons join, we’ll compare the share of eligible leavers with working monitoring at release and how long the rest wait. We’ll follow both the number of prisons covered and the results for each group of leavers.",
       "charts": ["status-by-stage"]
     },
     "out-of-hours": {
@@ -576,7 +576,7 @@
       "recording": "pac-out-of-hours",
       "answer": "Sarah Olney asked whether a victim could be left waiting overnight. Barton said a small group on enhanced monitoring gets near-instant notifications while most cases follow the ordinary timetable. A notification still needs someone to assess the risk and act.",
       "citations": ["pac-out-of-hours", "inspection"],
-      "watch": "Look for elapsed time from breach to protective action, including how often police or probation acted and whether responses differ overnight or at weekends. Track enhanced and ordinary monitoring separately."
+      "watch": "We’ll look for time from breach to protective action, how often police or probation acted, and differences overnight or at weekends. We’ll follow enhanced and ordinary monitoring separately."
     }
   },
   "metrics": {
@@ -614,7 +614,7 @@
         "title": "Fit tags before eligible prison leavers leave custody",
         "owner": "ministry-of-justice",
         "status": "Six-prison pilot. On 25 November 2026 the Ministry announced expansion to 16 prisons in December, 50 in January 2027 and 83 by the end of March 2027.",
-        "measure": "For each month’s prison leavers with a monitoring requirement, track the share with working equipment at release and by 24 hours, 48 hours and seven days. Link fitting dates to the dates of confirmed breaches, recalls and proven new offences to see what happened during the wait.",
+        "measure": "For each month’s prison leavers with a monitoring requirement, we’ll follow the share with working equipment at release and by 24 hours, 48 hours and seven days. We’ll look for evidence linking fitting dates with confirmed breaches, recalls and proven new offences during the wait.",
         "evidenceGap": "The national tables give month-end equipment status and cannot tell us how many breaches or proven new offences happened during the wait. Follow comparable groups from release and date incidents to when they occurred. Monitoring also makes some breaches easier to detect, so recorded breaches alone can mislead.",
         "citations": ["rollout", "statistics", "reoffending-tag-status-question"]
       },
@@ -644,7 +644,7 @@
         "title": "Improve records of what happens after a court bail alert",
         "owner": "ministry-of-justice",
         "status": "The Ministry partly accepted the recommendation to publish more detail. Its October action plan targets March 2027 for completing a data quality review.",
-        "measure": "Track the share of notifications with a recorded risk assessment and enforcement decision, and how long those decisions take.",
+        "measure": "We’ll follow the share of notifications with a recorded risk assessment and enforcement decision, and how long those decisions take.",
         "evidenceGap": "The inspection sample provides a starting point. A consistent national series would make it possible to track progress across forces.",
         "citations": ["action-plan", "inspection"]
       },

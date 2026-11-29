@@ -218,7 +218,7 @@
           ]
         }
       ],
-      "measure": "Check supplier files for evidence of tailored contact, a completed welfare visit and a recorded decision. Publish the share of switches reversed or found unsuitable and time to restoration.",
+      "measure": "We’ll look for supplier records of tailored contact, a completed welfare visit and the decision, and for figures on switches reversed or found unsuitable and the time to restore supply.",
       "evidenceGap": "The published settlements describe specific failings and remedies. They do not show how often current installations miss a vulnerable household."
     },
     "no-credit": {
@@ -243,7 +243,7 @@
           ]
         }
       ],
-      "measure": "Track households after switching, including length and frequency of losses of supply, support credit offered, affordability and any debt paid down.",
+      "measure": "We’ll look for evidence on how often households lose supply after switching, how long it lasts, what support credit is offered and whether debt falls on terms people can afford.",
       "evidenceGap": "The evaluation includes smart prepayment meters. Households using traditional meters and those who reduce energy use to avoid running out need other evidence."
     }
   },
@@ -261,7 +261,7 @@
         "discussion",
         "permitted"
       ],
-      "watch": "Check whether any rule change has a baseline for duration of disconnection, debt recovery and safety, and a timetable for reporting each outcome.",
+      "watch": "We’ll look for a baseline and reporting timetable for duration of disconnection, debt recovery and safety in any rule changes.",
       "followUp": {
         "title": "Evidence on the operation of the rules",
         "history": [
@@ -298,8 +298,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Check whether safeguards reduce long losses of supply, and whether households repay debt on terms they can afford.",
+            "label": "What we’re tracking",
+            "text": "We’ll follow whether safeguards reduce long losses of supply and whether households repay debt on terms they can afford.",
             "citations": [
               "evaluation",
               "debt",
@@ -378,8 +378,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "The evidence Ofgem is gathering this winter",
-        "text": "The discussion paper asks who should be protected and how the rules should operate. It closes on 23 December 2026. Look for any later proposals and for data on households that lost supply, including those using traditional meters.",
+        "heading": "Will Ofgem change the protections?",
+        "text": "Ofgem’s discussion paper asks who should be protected and how the rules should operate. It closes on 23 December 2026. We’ll follow any proposals and look for figures on households that lost supply, including those using traditional meters.",
         "citations": [
           "discussion",
           "evaluation",

@@ -1,12 +1,12 @@
 # Editorial playbook for public-service topics
 
-Follow a public promise through delivery and show what evidence would establish progress. A reader should learn how the service works, where it falls short, what that means for people and what to check next. Use the [tagging guide](https://craigbalding.github.io/public-services-preview/topics/prisoner-tagging/) as a worked example.
+Follow a public promise through delivery and show what evidence would establish progress. A reader should learn how the service works, where it falls short, what that means for people and what Proper State is following up. Use the [tagging guide](https://craigbalding.github.io/public-services-preview/topics/prisoner-tagging/) as a worked example.
 
 ## Build the account around the service
 
 Define the population and jurisdiction first. Draw the shortest useful path from the trigger to the result. At each handoff, capture who owns it, what they receive and what has to happen before the next step. Show why the service was designed that way where a decision, report or accountable official supplies the reason. Attribute retrospective explanations as such.
 
-Answer the title question in the opening summary and put the scope and key qualification within reach of that answer. Augment it with three sourced takeaways on the purpose, the main weakness and what to watch. Put the finding, its figure or evidence gap, the consequence and the progress measure together. Use a sentence that can be quoted with its population, dates and source intact. Keep the full process history, datasets, methods and scrutiny exchanges within reach from the main account.
+Answer the title question in the opening summary and put the scope and key qualification within reach of that answer. Use three sourced takeaways. Where one previews follow-up, say what we’re tracking. Put the finding, its figure or evidence gap, the consequence and the progress measure together. Use a sentence that can be quoted with its population, dates and source intact. Keep the full process history, datasets, methods and scrutiny exchanges within reach from the main account.
 
 ## Verify the publisher’s release
 
@@ -21,6 +21,8 @@ Use search to find the publisher’s release, then check the release date, the p
 - **Cost and funding.** Follow the costs through the same handoffs as delivery. Identify who pays for the direct service and who absorbs follow-up work. Label actual spending, funded plans, forecasts and unit costs by year and scope. Check whether figures overlap or use different populations, periods or cost bases before comparing or adding them. Say which costs the public record leaves out and connect spending to a useful result, such as the share of people who receive a working service on time. [Cost and funding references](cost-references.md)
 
 ## Track follow-up and delivery
+
+In “What we’re tracking”, start with what the evidence establishes and use a specific question or heading for each open point. Say what Proper State will check and what the result would tell readers. Give dates for confirmed releases or commitments at the precision of the source. Where evidence is missing or no release is scheduled, name the evidence we’ll look for. When new evidence arrives, lead with what it shows and say what’s still open.
 
 Use records from committees, auditors, inspectors or regulators when they test a specific claim about delivery. Cite the hearing at the relevant timestamp, or identify the written record and question, paragraph or page where possible. Explain the challenge, the response and the check that would settle the point. Preserve any subsequent correction.
 

@@ -217,7 +217,7 @@
           "citations": ["sayce-review"]
         }
       ],
-      "measure": "Track time from the first relevant earnings alert to a decision and notification to the carer. Check the number and size of new debts alongside the share of alerts that were acted on.",
+      "measure": "We’ll follow time from the first relevant earnings alert to a decision and notification to the carer, the number and size of new debts, and the share of alerts acted on.",
       "improvement": {
         "title": "Act sooner on earnings alerts",
         "owner": "dwp",
@@ -238,7 +238,7 @@
           "citations": ["recovery-question", "reassessment-progress"]
         }
       ],
-      "measure": "Follow cases from review to a notified decision and any debt adjustment or refund. Publish the backlog by age, time to payment, and how many people still have active recovery while waiting."
+      "measure": "We’ll look for figures that follow cases from review to a notified decision and any debt adjustment or refund. We’ll look for the backlog by age, time to payment and how many people still face active recovery while waiting."
     }
   },
   "scrutiny": {
@@ -248,7 +248,7 @@
       "record": "committee-report",
       "answer": "In February 2026 the Public Accounts Committee asked DWP to write within six months on identifying and resolving cases affected by the inaccurate guidance. The first public ministerial update was dated 14 October, addressed to the Work and Pensions Committee and copied to the Public Accounts Committee. It gives the first figures and says the next written update will come in spring 2027.",
       "citations": ["committee-report", "minister-progress-letter", "reassessment-progress"],
-      "watch": "Compare spring figures with the September baseline. Check the pace of clearance and whether decisions reach carers as reduced debts or refunds, as well as the number of staff deployed.",
+      "watch": "We’ll compare the spring figures with the September baseline. We’ll follow the pace of clearance and how many carers see debts reduced or receive refunds, alongside the number of staff deployed.",
       "followUp": {
         "title": "Progress updates on the reassessment",
         "history": [
@@ -289,8 +289,8 @@
             "citations": ["sayce-review", "government-response"]
           },
           {
-            "label": "What to watch",
-            "text": "DWP is reviewing past earnings cases. Its first release showed 2,400 cleared by mid-September 2026 and 230,900 still awaiting review or clearance.",
+            "label": "What we’re tracking",
+            "text": "DWP is reviewing past earnings cases. Its first release showed 2,400 cleared by mid-September 2026 and 230,900 still awaiting review or clearance. We’ll follow how many carers receive reduced debts or refunds.",
             "citations": ["reassessment-progress"]
           }
         ]
@@ -339,13 +339,13 @@
     "whats-changing": [
       { "improvements": ["debt-build-up"] },
       {
-        "heading": "The next audit and hearing",
-        "text": "The National Audit Office expects to publish its follow-up in winter 2026/27. The Public Accounts Committee has opened a new inquiry and plans to hear from senior DWP officials after the audit. The next DWP figures are due in spring 2027.",
+        "heading": "Will the review reach carers still waiting?",
+        "text": "The National Audit Office expects to publish its follow-up in winter 2026/27. The Public Accounts Committee has opened an inquiry and plans to hear from senior DWP officials after the audit. We’ll follow both and compare the DWP figures due in spring 2027 with the September baseline.",
         "citations": ["audit-update", "committee-inquiry", "reassessment-progress"]
       },
       {
         "heading": "Replacing the cliff edge",
-        "text": "The October 2026 Budget plans to introduce a taper in England and Wales in 2030/31. Under the plan, each £1 earned above the limit would cut the allowance by £1. Until the change takes effect, the current earnings rule applies.",
+        "text": "The October 2026 Budget plans to introduce a taper in England and Wales in 2030/31. Under the plan, each £1 earned above the limit would cut the allowance by £1. The current earnings rule applies until the change takes effect. We’ll follow the timetable and how the taper is put into effect.",
         "citations": ["budget-2026", "eligibility"]
       },
       { "scrutiny": ["reassessment-updates"], "collapseExchanges": "Read the committee’s challenge and DWP’s response" }

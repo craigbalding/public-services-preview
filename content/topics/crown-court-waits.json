@@ -221,7 +221,7 @@
           ]
         }
       ],
-      "measure": "Publish the age distribution of the cases still open as well as time to resolution. Follow the oldest cohorts through trial or another outcome and keep offence and remand status visible.",
+      "measure": "We’ll look at the age of cases still open and the time cases take to resolve. We’ll look for figures following the oldest cases to trial or another outcome, with offence and remand status visible.",
       "charts": [
         "year-old-cases"
       ]
@@ -247,7 +247,7 @@
           ]
         }
       ],
-      "measure": "Follow the trial from the first booked date to the date it actually starts. Record reasons for relisting, repeat relistings and days on remand.",
+      "measure": "We’ll look for figures that follow trials from the first booked date to the date they start, including reasons for relisting, repeat relistings and days on remand.",
       "charts": [
         "trial-outcomes"
       ]
@@ -267,7 +267,7 @@
         "letter",
         "projections"
       ],
-      "watch": "Ask for a comparison with published outcomes, including open cases a year or more old and repeated relistings. Check separately which reforms have come into force."
+      "watch": "We’ll track which reforms come into force and look for changes in the published outcomes, including cases open for a year or more and trials that are relisted repeatedly."
     }
   },
   "sections": {
@@ -290,8 +290,8 @@
             ]
           },
           {
-            "label": "What progress looks like",
-            "text": "Look for fewer long-waiting cases and fewer rescheduled trials, alongside the numbers coming into and leaving the court.",
+            "label": "What we’re tracking",
+            "text": "We’ll follow long-waiting cases and rescheduled trials alongside the numbers coming into and leaving the court.",
             "citations": [
               "statistics",
               "audit"
@@ -370,8 +370,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "Use the reform baselines when the next figures arrive",
-        "text": "The government’s October response to the Leveson review sets out proposals to keep more cases in the magistrates’ courts and to permit judge-alone trials for certain technical and lengthy fraud and financial cases. Its projections depend on court capacity and estimated efficiencies. Check the age of the queue and trial effectiveness in both courts against those assumptions.",
+        "heading": "Will court reforms shorten waits and reduce relistings?",
+        "text": "In its October response to the Leveson review, the government proposed keeping more cases in the magistrates’ courts and permitting judge-alone trials for certain technical and lengthy fraud and financial cases. Its projections depend on court capacity and estimated efficiencies. We’ll compare the age of the queue and trial effectiveness in both courts with those assumptions as the proposals develop.",
         "citations": [
           "reforms",
           "projections",

@@ -211,7 +211,7 @@
           ]
         }
       ],
-      "measure": "Measure time from the first missed payment to identification, transfer to collection and the first payment the receiving parent can use.",
+      "measure": "We’ll look for time from the first missed payment to identification, transfer to collection and the first payment the receiving parent can use.",
       "evidenceGap": "Amounts arranged through Direct Pay are published. The share of those payments that are actually made on time and in full remains unmeasured in routine statistics."
     },
     "partial-payment": {
@@ -233,7 +233,7 @@
           ]
         }
       ],
-      "measure": "Publish on-time and full payment by arrangement alongside money recovered from older arrears. Follow households from the first missed payment and measure the size and duration of the shortfall.",
+      "measure": "We’ll follow on-time and full payment by arrangement alongside money recovered from older arrears. We’ll look for evidence following households from the first missed payment, including the size and duration of the shortfall.",
       "charts": [
         "payment-coverage"
       ]
@@ -252,7 +252,7 @@
         "timetable",
         "latest"
       ],
-      "watch": "Look for the bill, commencement and the timetable for transferring existing arrangements. Follow how officials will monitor payment and protect families experiencing domestic abuse.",
+      "watch": "We’ll follow the bill, when any changes take effect and the timetable for transferring existing arrangements. We’ll look for how officials plan to monitor payments and protect families experiencing domestic abuse.",
       "followUp": {
         "title": "Timetable for replacing Direct Pay",
         "history": [
@@ -384,8 +384,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "Measure what the single service changes",
-        "text": "Set a baseline for how often payments arrive on time, how quickly CMS detects missed payments and how long recovery takes. Keep the effects of any change in fees visible to parents.",
+        "heading": "Will a single service catch missed payments sooner?",
+        "text": "We’ll look for a baseline on how often payments arrive on time, how quickly the Child Maintenance Service detects missed payments and how long recovery takes. We’ll also follow what any changes to fees mean for parents.",
         "citations": [
           "reform",
           "statistics",

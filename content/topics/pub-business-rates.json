@@ -217,7 +217,7 @@
         "valuation-comparison"
       ],
       "evidenceGap": "The published valuation distribution does not show how many operators paid a higher net bill after relief, or how those changes were distributed by type of pub.",
-      "measure": "Publish the distribution of net bill changes for pubs by area and valuation band, and the time taken to resolve checks and challenges.",
+      "measure": "We’ll look for net bill changes for pubs by area and valuation band, and the time taken to resolve checks and challenges.",
       "improvement": {
         "owner": "valuation-office",
         "title": "Review the way pubs are valued",
@@ -251,7 +251,7 @@
       "charts": [
         "bill-example"
       ],
-      "measure": "Check the share of eligible properties receiving the discount, corrected bills and how quickly ratepayers receive them.",
+      "measure": "We’ll look for the share of eligible properties receiving the discount, the number of corrected bills and how quickly ratepayers receive them.",
       "improvement": {
         "owner": "hm-treasury",
         "title": "Increase the pub relief from April 2027",
@@ -284,7 +284,7 @@
       "citations": [
         "review"
       ],
-      "watch": "Follow the published conclusions, any decision to change the method, and what that would do to valuations and bills after relief."
+      "watch": "We’ll follow the conclusions of the review, any decision to change the method and what a change would mean for valuations and bills after relief."
     }
   },
   "sections": {
@@ -388,8 +388,8 @@
     "whats-changing": [
       {
         "id": "next-bills",
-        "heading": "What to check in April 2027",
-        "text": "Check for the outcome of the valuation review and the guidance councils use to apply the 2027–28 package. After bills are issued, look for actual net changes across a spread of pubs and councils.",
+        "heading": "What will pubs actually pay from April 2027?",
+        "text": "We’ll follow the outcome of the valuation review and the guidance councils use for the 2027–28 package. Once bills are issued, we’ll look for the net changes across a range of pubs and councils.",
         "citations": [
           "review",
           "implementing"

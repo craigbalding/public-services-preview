@@ -264,7 +264,7 @@
         "postponed"
       ],
       "evidenceGap": "Published figures capture disruptions at the two main trusts. They do not provide a reconciled count of affected people across the whole system.",
-      "measure": "Measure time from sample to usable result by clinical urgency throughout an outage, including samples diverted to other labs.",
+      "measure": "We’ll look for time from sample to usable result by clinical urgency throughout an outage, including samples diverted to other labs.",
       "improvement": {
         "owner": "nhs-england",
         "title": "Coordinate mutual aid and restore core testing",
@@ -302,7 +302,7 @@
         "recovery"
       ],
       "evidenceGap": "The published totals do not follow the postponed cohort through to completed treatment, quantify the extra waiting time for each patient or establish a rate of lasting harm.",
-      "measure": "Track time from postponement to completed care or changed clinical plan, with harm reviews by clinical priority and affected service.",
+      "measure": "We’ll look for time from postponement to completed care or a changed clinical plan, alongside harm reviews by clinical priority and affected service.",
       "consequences": [
         {
           "text": "In the weekly updates a number of postponed elective procedures were cancer treatments. For those patients the time to rebook and deliver treatment matters as well as the number of tests the laboratory can run.",
@@ -326,7 +326,7 @@
       "citations": [
         "assurance"
       ],
-      "watch": "Look for evidence of supplier coverage and successful continuity exercises, including access to spare laboratory capacity and realistic time to restore critical tests."
+      "watch": "We’ll look for evidence of which suppliers are covered and how continuity exercises went, including whether spare laboratory capacity was available and how long it took to restore critical tests."
     }
   },
   "sections": {
@@ -350,8 +350,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Ask whether suppliers and trusts can show that urgent testing would keep running if a shared service went down again.",
+            "label": "What we’re tracking",
+            "text": "We’ll look for evidence from suppliers and trusts on whether urgent testing would keep running if a shared service went down again.",
             "citations": [
               "assurance",
               "bill"
@@ -442,8 +442,8 @@
       },
       {
         "id": "new-rules",
-        "heading": "What to look for after the Bill",
-        "text": "Parliament continued considering the Cyber Security and Resilience Bill in November 2026. Track the final requirements and then the results of practical exercises showing whether critical services and their suppliers can maintain care during disruption.",
+        "heading": "Will the new requirements help keep critical services running?",
+        "text": "Parliament continued considering the Cyber Security and Resilience Bill in November 2026. We’ll follow the final requirements and look for practical exercises that show whether critical services and their suppliers can maintain care during disruption.",
         "citations": [
           "bill",
           "assurance"

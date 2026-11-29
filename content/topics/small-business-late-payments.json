@@ -234,7 +234,7 @@
         "response"
       ],
       "evidenceGap": "A selected success story shows what can happen in one case. It cannot establish how often assistance leads to payment or how long other suppliers wait.",
-      "measure": "Track days from due date to payment, unpaid invoices and sums recovered, including cases that cannot use the scheme.",
+      "measure": "We’ll follow days from due date to payment, unpaid invoices and sums recovered, including cases that cannot use the scheme.",
       "consequences": [
         {
           "text": "In a case published by the Commissioner, a self-employed trauma nurse went unpaid for five months on care provided under a private insurance claim. The office contacted the insurer and reported recovery of £8,500.79. The case shows how a wait can build up debt for a supplier.",
@@ -259,7 +259,7 @@
         "recovered"
       ],
       "evidenceGap": "Published annual totals do not follow the same enquiry cohort to payment in full, partial payment, referral or closure without payment.",
-      "measure": "Show what proportion of eligible cases are paid, amounts, time to resolution and repeat late payment by the same customer.",
+      "measure": "We’ll look for the share of eligible cases paid, amounts recovered, time to resolution and repeat late payment by the same customer.",
       "improvement": {
         "owner": "dbt",
         "title": "Propose stronger investigatory and enforcement powers",
@@ -294,7 +294,7 @@
         "response",
         "bill"
       ],
-      "watch": "Track statutory commencement, investigations started, outcomes delivered and whether suppliers actually get paid sooner."
+      "watch": "We’ll follow when the powers take effect, which investigations begin, what they achieve and whether suppliers get paid sooner."
     }
   },
   "sections": {
@@ -319,8 +319,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Compare how many suppliers get paid and how long it takes, alongside legislation proposing stronger powers and tighter payment rules.",
+            "label": "What we’re tracking",
+            "text": "As legislation proposes stronger powers and tighter payment rules, we’ll follow how many suppliers get paid and how long it takes.",
             "citations": [
               "accounts",
               "response",
@@ -413,8 +413,8 @@
     "whats-changing": [
       {
         "id": "law-change",
-        "heading": "What to watch as the Bill progresses",
-        "text": "Follow the Bill through Parliament and check when any new powers and duties begin. Compare later payment performance with the current rules using like-for-like periods and company sizes.",
+        "heading": "Will the Bill help suppliers get paid sooner?",
+        "text": "We’ll follow the Bill through Parliament and check when any new powers and duties begin. We’ll compare payment performance with the baseline under the current rules, using like-for-like periods and company sizes.",
         "citations": [
           "bill",
           "research",

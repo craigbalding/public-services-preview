@@ -216,7 +216,7 @@
           ]
         }
       ],
-      "measure": "Compare the same outlets before and after completed work, with rainfall, monitor availability and downstream water quality alongside spill frequency and duration.",
+      "measure": "We’ll look for comparisons of the same outlets before and after completed work, with rainfall, monitor availability and downstream water quality alongside spill frequency and duration.",
       "charts": [
         "spill-events"
       ]
@@ -241,7 +241,7 @@
           ]
         }
       ],
-      "measure": "Publish cases by inspection, verified breach, remedy and completed follow-up. Show the elapsed time and subsequent compliance, including for repeat breaches and lower-severity incidents with cumulative effects.",
+      "measure": "We’ll look for figures linking inspection, verified breach, remedy and completed follow-up. We’ll look at elapsed time and later compliance, including repeat breaches and lower-severity incidents with cumulative effects.",
       "evidenceGap": "The national spill totals do not show which individual events were investigated, found unlawful or resolved."
     }
   },
@@ -257,7 +257,7 @@
       "citations": [
         "committee"
       ],
-      "watch": "Check the inquiry for the government’s response and a timetable. Look for published inspection standards, independent checks and evidence that agreed fixes are verified.",
+      "watch": "We’ll check the inquiry for the government’s response and timetable, and look for published inspection standards, independent checks and evidence that agreed fixes are verified.",
       "followUp": {
         "title": "Monitoring and enforcement after the November report",
         "history": [
@@ -295,8 +295,8 @@
             ]
           },
           {
-            "label": "What action achieved",
-            "text": "Follow the outlet from a recorded event to any confirmed breach, corrective work and later checks on the same stretch of water.",
+            "label": "What we’re tracking",
+            "text": "We’ll follow what happens after a spill is recorded, from any confirmed breach to corrective work and later checks on the same stretch of water.",
             "citations": [
               "rules",
               "committee",
@@ -373,8 +373,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "Check whether more monitoring leads to action",
-        "text": "Compare the next annual data on the same basis. Where numbers fall, look for the outlets where improvements are complete and for evidence that the change persists in comparable weather.",
+        "heading": "Does more monitoring lead to lasting fixes?",
+        "text": "We’ll compare the next annual figures on the same basis. Where spill counts fall, we’ll look for completed work at the same outlets and evidence that the change persists in comparable weather.",
         "citations": [
           "performance",
           "rules",

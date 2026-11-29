@@ -375,7 +375,7 @@ async function renderTopic(topic, topicsById, share) {
       );
       const inline = inlineIssues.includes(id);
       const fix = hasResponse
-        ? `<p class="finding-next"><a href="#improvement-${id}">${inline ? 'See the response and timeline' : 'Response and what to track'}</a></p>`
+        ? `<p class="finding-next"><a href="#improvement-${id}">${inline ? 'See the response and timeline' : 'Response and progress measures'}</a></p>`
         : '';
       requireCondition(issue.title?.trim() && issue.text?.trim(), `${topic.id}: issue ${id} needs a title and finding`);
       const consequences = issue.consequences ?? [];
@@ -421,8 +421,8 @@ async function renderTopic(topic, topicsById, share) {
         <h3>${escape(improvement.title)} ${permalink(`improvement-${id}`, improvement.title)}</h3>
         <p><strong>${escape(actors[improvement.owner])}.</strong> ${escape(improvement.status)} ${citations(improvement.citations)}</p>
         ${inlineIssues.includes(id)
-          ? `<p class="finding-next"><a href="#finding-${id}">See how to measure progress</a></p>`
-          : `<p><strong>What to track.</strong> ${escape(measure)}</p>`}
+          ? `<p class="finding-next"><a href="#finding-${id}">How we’ll assess progress</a></p>`
+          : `<p><strong>Progress measures.</strong> ${escape(measure)}</p>`}
         ${improvement.evidenceGap ? `<p class="evidence-gap">${escape(improvement.evidenceGap)}</p>` : ''}
       </div>`;
     }).join('');
@@ -472,13 +472,13 @@ async function renderTopic(topic, topicsById, share) {
         <h3>${escape(exchange.question)} ${permalink(`scrutiny-${id}`, exchange.question)}</h3>
         <p class="finding-step">${step} <span aria-hidden="true">·</span> <a href="${escape(record.url)}">${escape(recordLabel)}</a></p>
         <p>${escape(exchange.answer)} ${citations(exchange.citations)}</p>
-        <p><strong>What to watch for.</strong> ${escape(exchange.watch)}</p>
+        <p><strong>Our follow-up.</strong> ${escape(exchange.watch)}</p>
         ${evidenceLinks(exchange)}
-        ${followUp ? `<p class="finding-next"><a href="#follow-up-${id}">Track the follow-up</a></p>` : ''}
+        ${followUp ? `<p class="finding-next"><a href="#follow-up-${id}">View the follow-up record</a></p>` : ''}
       </div>`;
     });
     const tracker = followUps.length ? `<div class="figure follow-ups" id="scrutiny-follow-up">
-      <h3>Evidence to follow up</h3><ul>${followUps.join('')}</ul></div>` : '';
+      <h3>Follow-up record</h3><ul>${followUps.join('')}</ul></div>` : '';
     const summary = typeof collapseExchanges === 'string' ? collapseExchanges : 'Questions and answers from the hearing';
     return tracker + (collapseExchanges ? disclosure(summary, exchanges.join('')) : exchanges.join(''));
   }

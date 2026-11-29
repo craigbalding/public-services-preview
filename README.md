@@ -37,6 +37,6 @@ For each request for evidence or explicit commitment, give `followUp` a title an
 
 ## Topic template v6
 
-Open with three sourced `takeaways` on purpose, what can go wrong and what to watch. Explain the reason for a design choice beside the relevant process step using its `note`. Use `details` blocks with a title and nested content for supporting history, data or methods. A block ID on a disclosure gives readers a link to its contents.
+Open with three sourced `takeaways` on purpose, what can go wrong and what we’re tracking. Explain the reason for a design choice beside the relevant process step using its `note`. Use `details` blocks with a title and nested content for supporting history, data or methods. A block ID on a disclosure gives readers a link to its contents.
 
-Set `inlineEvidence` on an `issues` block to show each finding’s charts, metrics, consequences and measure of progress together. Define those chart and metric references on the finding itself. Use the response and scrutiny blocks together under “What to watch next” to show what has been announced and what still needs evidence. `collapseExchanges` keeps the committee tracker visible with the full hearing exchanges available to open. The template lists the three jumps shown on smaller screens.
+Set `inlineEvidence` on an `issues` block to show each finding’s charts, metrics, consequences and measure of progress together. Define those chart and metric references on the finding itself. Use the response and scrutiny blocks together under “What we’re tracking” to show what has been announced and what we’ll follow up. `collapseExchanges` keeps the committee tracker visible with the full hearing exchanges available to open. The template lists the three jumps shown on smaller screens.

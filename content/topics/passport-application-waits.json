@@ -250,7 +250,7 @@
         "current"
       ],
       "evidenceGap": "The figures shown here do not give the share of all applicants who needed additional checks or how long they waited from sending the application to delivery.",
-      "measure": "Publish waiting-time bands for straightforward and complex cases, with times to ask for evidence, make a decision and deliver the document.",
+      "measure": "We’ll look for waiting-time bands for straightforward and complex cases, including time to ask for evidence, to reach a decision and to deliver the passport.",
       "consequences": [
         {
           "text": "Someone waiting to demonstrate identity or travel may be affected even when the overall straightforward performance is high. The Passport Office’s published complaint process gives applicants a route to seek a response.",
@@ -276,7 +276,7 @@
         "historic"
       ],
       "evidenceGap": "The published 2022 experience shows what can happen under stress. The recent headline rate alone gives limited evidence on how well the service would handle a new surge.",
-      "measure": "Follow the oldest applications, follow-up contact and delivery through peak weeks. Keep the original receipt date when a case transfers.",
+      "measure": "We’ll follow the oldest applications, follow-up contact and delivery through peak weeks. For transferred cases, we’ll look for measures that count from the original receipt date.",
       "improvement": {
         "owner": "hmpo",
         "title": "Keep transferred cases in the correct queue",
@@ -311,7 +311,7 @@
         "response",
         "update"
       ],
-      "watch": "Check how far the published service measures cover long-running cases and how performance holds during peak demand.",
+      "watch": "We’ll check how far the published measures cover long-running cases and how the service performs during peak demand.",
       "followUp": {
         "title": "Evidence on the effect of the Passport Office’s recovery actions",
         "history": [
@@ -451,8 +451,8 @@
     "whats-changing": [
       {
         "id": "next-measures",
-        "heading": "What to watch through the next travel peak",
-        "text": "Use the next like-for-like annual performance release alongside any detail on cases that need more evidence. During peak travel periods the clearest check is whether long waits and failed deliveries stay low across the whole service.",
+        "heading": "Do applicants face longer waits at peak times?",
+        "text": "We’ll compare the next annual performance release on a like-for-like basis and look for separate figures on cases that need more evidence. Through the next travel peak, we’ll look for evidence on long waits and failed deliveries across the service.",
         "citations": [
           "standard",
           "performance",

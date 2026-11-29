@@ -215,7 +215,7 @@
           ]
         }
       ],
-      "measure": "Compare the age of requests still open and the time taken at each stage. Include the waits beyond a year and record the reason when a statutory exception applies.",
+      "measure": "We’ll compare the age of open requests and the time taken at each stage, including waits of more than a year and the reasons for any statutory exceptions.",
       "charts": [
         "long-waits"
       ]
@@ -241,7 +241,7 @@
           ]
         }
       ],
-      "measure": "Record the start date and missed hours of each specified service, and track how promptly an annual review or a complaint puts missing provision right.",
+      "measure": "We’ll look for evidence on when each specified service started, how many hours were missed and how quickly an annual review or complaint restored the missing support.",
       "evidenceGap": "The DfE timeliness return does not measure delivery of the provision in each child’s plan."
     }
   },
@@ -258,7 +258,7 @@
         "response",
         "debate"
       ],
-      "watch": "Read the debate and any subsequent bill for the scope of the duty, how existing plans are handled and the remedy when a school or council fails to secure support."
+      "watch": "We’ll follow the debate and any subsequent bill for the scope of the duty, how existing plans are handled and what remedy is available if a school or council fails to secure support."
     },
     "warwickshire-remedy": {
       "step": {
@@ -269,7 +269,7 @@
       "record": "case",
       "answer": "The Ombudsman asked Warwickshire County Council to provide evidence of an apology, a £2,700 payment and an action plan on alternative education within two months of its decision. The council agreed the actions.",
       "citations": ["case", "case-copy"],
-      "watch": "Look for evidence of compliance and of a change to how the council decides whether to arrange alternative education.",
+      "watch": "We’ll look for evidence that the council complies with the remedy and changes how it decides whether to arrange alternative education.",
       "followUp": {
         "title": "Warwickshire’s agreed remedy",
         "history": [
@@ -383,8 +383,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "Check the deadline and the support it is meant to unlock",
-        "text": "Compare the next DfE data with 2025, including the share waiting more than a year. For reform proposals, check which legal duties and appeal routes continue and how delivery at school will be verified.",
+        "heading": "Are plans issued on time, and does support start?",
+        "text": "We’ll compare the next Department for Education figures with 2025, including the share waiting more than a year. We’ll follow which legal duties and appeal routes reform proposals would preserve and how delivery at school would be verified.",
         "citations": [
           "stats",
           "response",

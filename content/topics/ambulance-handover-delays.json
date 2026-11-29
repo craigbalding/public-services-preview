@@ -199,7 +199,7 @@
           ]
         }
       ],
-      "measure": "Follow the median, 90th percentile and the share beyond 45 minutes at each receiving hospital. Check whether people received initial assessment and treatment while waiting.",
+      "measure": "We’ll follow the median, the 90th percentile and the share beyond 45 minutes at each receiving hospital. We’ll look for evidence that patients received initial assessment and treatment while waiting.",
       "charts": [
         "within-45"
       ]
@@ -225,7 +225,7 @@
           ]
         }
       ],
-      "measure": "Track crew hours lost, time from handover to availability and 999 response times by urgency and time of day alongside the improvements made at the hospital.",
+      "measure": "We’ll compare crew hours lost, time from handover to availability and 999 response times by urgency and time of day as hospitals make changes.",
       "evidenceGap": "Published handover and response series cannot identify every extra minute of 999 waiting attributable to hospital delays."
     }
   },
@@ -243,7 +243,7 @@
         "winter",
         "data"
       ],
-      "watch": "Compare the share over 45 minutes and the slowest handovers with the stated expectation. Check which trusts account for the remaining delays."
+      "watch": "We’ll compare the share of handovers over 45 minutes and the longest handovers with the winter expectation, and look at which trusts account for the remaining delays."
     }
   },
   "sections": {
@@ -347,8 +347,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "Check the winter standard against the local distribution",
-        "text": "Compare monthly handovers and 999 response times through winter with the same months a year earlier. Track hospitals with persistently long waits and check where patients receive timely care during escalation.",
+        "heading": "Are winter handovers getting quicker?",
+        "text": "We’ll compare monthly handovers and 999 response times through winter with the same months a year earlier. We’ll look at which hospitals still have long waits and whether patients receive timely care during escalation.",
         "citations": [
           "winter",
           "monthly",

@@ -199,7 +199,7 @@
         "quarter"
       ],
       "evidenceGap": "The quarterly release does not follow all people who report a concern, including people redirected elsewhere, through to a resolution.",
-      "measure": "Track time to triage, the reasons for signposting elsewhere and whether the person can reach the right service.",
+      "measure": "We’ll look for time to triage, why people were directed elsewhere and whether they reached the right service.",
       "improvement": {
         "owner": "charity-commission",
         "title": "Make reporting routes clearer",
@@ -236,7 +236,7 @@
         "throughput"
       ],
       "evidenceGap": "The casework release does not show duration by risk group or pair each closure with a measure of whether the identified harm stopped.",
-      "measure": "Track age of active cases by risk, time to protective action and whether the charity follows through on action required.",
+      "measure": "We’ll follow the age of active cases by risk, time to protective action and evidence that the charity carried out the required changes.",
       "consequences": [
         {
           "text": "If a case involves risk to beneficiaries or assets, time to protective action matters. The Commission can use formal powers in an inquiry, as the Captain Tom Foundation report documents. A closure count cannot show how long any particular risk lasted.",
@@ -260,7 +260,7 @@
       "citations": [
         "case"
       ],
-      "watch": "Check published decisions for the action taken and, where reported, what happened to the charity and its beneficiaries afterwards."
+      "watch": "We’ll check published decisions for the action taken and, where reported, what happened to the charity and its beneficiaries afterwards."
     }
   },
   "sections": {
@@ -283,8 +283,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Check whether intervention protects beneficiaries or assets and whether trustees act on findings. A closed case or a published inquiry report is one milestone.",
+            "label": "What we’re tracking",
+            "text": "We’ll look for evidence that intervention protects beneficiaries or assets and that trustees act on findings. A closed case or a published inquiry report is one milestone.",
             "citations": [
               "framework",
               "annual",
@@ -365,8 +365,8 @@
     "whats-changing": [
       {
         "id": "next-data",
-        "heading": "What to look for in the next releases",
-        "text": "Read quarterly activity alongside the published inquiry findings and the regulator’s risk assessment. Look for time to act in higher-risk cases, and for evidence that corrective action was carried out.",
+        "heading": "Does intervention lead to corrective action?",
+        "text": "We’ll read quarterly activity alongside published inquiry findings and the regulator’s risk assessment. We’ll look for how quickly the Commission acts in higher-risk cases and whether charities carry out corrective action.",
         "citations": [
           "quarter",
           "annual",

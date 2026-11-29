@@ -189,7 +189,7 @@
           ]
         }
       ],
-      "measure": "Measure take-up among eligible passengers by ticket source and operator. Check separately who is prompted, who makes a claim and who actually receives payment.",
+      "measure": "We’ll follow take-up among eligible passengers by ticket source and operator, including who gets a prompt, who makes a claim and who receives a payment.",
       "charts": [
         "take-up"
       ]
@@ -213,7 +213,7 @@
           ]
         }
       ],
-      "measure": "Track rejected claims by reason, outcomes after appeal and days from approval to cleared payment. Compare the take-up denominator with eligible disrupted journeys.",
+      "measure": "We’ll look at rejected claims by reason, appeal outcomes and days from approval to cleared payment. We’ll check how the take-up figures count eligible disrupted journeys.",
       "evidenceGap": "The claim closure series does not establish the share of all eligible passengers paid or how long a payment takes to reach each passenger."
     }
   },
@@ -231,7 +231,7 @@
         "claims",
         "survey"
       ],
-      "watch": "Look for operator-specific action and whether it improves the share of eligible journeys paid, not just the rate of decisions made on time."
+      "watch": "We’ll follow what individual operators do and whether the share of eligible journeys paid increases alongside any change in the rate of decisions made on time."
     }
   },
   "sections": {
@@ -254,8 +254,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Compare take-up among eligible passengers with how quickly claims are decided and paid. A fast response benefits the passengers whose claims reach the operator.",
+            "label": "What we’re tracking",
+            "text": "We’ll follow how many eligible passengers actually receive compensation, alongside how quickly claims are decided and paid.",
             "citations": [
               "claims",
               "survey",
@@ -332,7 +332,7 @@
     "whats-changing": [
       {
         "heading": "Will the new retailer route change who gets paid?",
-        "text": "In March 2026 DfT announced plans for a consolidated Delay Repay service under Great British Railways and claims through third-party retailers. Watch for operator and retailer go-live dates, accessible routes, and a published eligible-passenger take-up measure.",
+        "text": "In March 2026 DfT announced plans for a consolidated Delay Repay service under Great British Railways and claims through third-party retailers. We’ll follow when operators and retailers introduce it, which routes are accessible and whether published figures show that more eligible passengers receive compensation.",
         "citations": [
           "rail_plan",
           "survey",

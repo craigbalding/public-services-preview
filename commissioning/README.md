@@ -7,7 +7,7 @@ Commissioning turns public evidence and reader questions into briefs that can be
 | Run | Work |
 | --- | --- |
 | Nightly new topics | Check timely leads and under-covered services across UK jurisdictions. Develop the strongest ready briefs up to available drafting and independent review capacity. Carry other ready briefs forward. |
-| Weekly refresh | Check existing guides against new data, revisions, rule and fee changes, and promises due. Create or update a brief only where the change would affect what a reader does, expects or concludes. |
+| Weekly refresh | Start with “What we’re tracking” and due follow-ups in existing guides. Check for new evidence, revisions, rule and fee changes, and responses. Create or update a brief only where the change would affect what a reader does, expects or concludes. |
 
 The [source register](sources-v1.json) gives starting points and what to look for. Follow the actual publisher links to validate dates, definitions and cited tables. Record where a live copy was unavailable. For local services, choose councils or providers with comparable records and explain why they were picked. For search, distinguish observed search data from terminology found in public questions or reporting. Google Trends measures relative interest. After launch, site search performance or AI citation reporting can add evidence about this site’s visibility on those services. Demand signals can support commissioning. A service rule or performance claim still needs its own evidence.
 

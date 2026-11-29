@@ -217,7 +217,7 @@
         "five-day"
       ],
       "evidenceGap": "The decision-time dataset leaves out claims still open at the end of the reporting period. It does not report the date the customer could actually use a refund.",
-      "measure": "Publish time from report to money returned by outcome, alongside open claims and time spent waiting for evidence.",
+      "measure": "We’ll look for time from report to money returned by outcome, alongside open claims and time spent waiting for evidence.",
       "consequences": [
         {
           "text": "If a decision arrives quickly but a refund is refused or limited, the customer can remain without the money while pursuing a complaint. The Ombudsman can examine whether the firm’s treatment was fair in the circumstances.",
@@ -245,7 +245,7 @@
         "reimbursement"
       ],
       "evidenceGap": "The claims dataset cannot count people who never reported a scam or compare all losses across payment channels.",
-      "measure": "Track refusals by reason, Ombudsman outcomes, amounts returned and whether losses change in payment channels outside the dashboard.",
+      "measure": "We’ll look at refusals by reason, Ombudsman outcomes, amounts returned and whether losses change in payment channels outside the dashboard.",
       "improvement": {
         "owner": "psr",
         "title": "Monitor outcomes and commission an independent review",
@@ -281,7 +281,7 @@
         "review-programme",
         "review"
       ],
-      "watch": "Check whether the estimated change persists in later years and whether losses shift to other payment types or channels."
+      "watch": "We’ll follow later figures to see whether the changes estimated by the evaluation persist and whether scam losses shift to other payment types or channels."
     }
   },
   "sections": {
@@ -304,8 +304,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "Check how quickly refunds actually reach victims, how often refusals are overturned and whether losses fall as the rules bed in.",
+            "label": "What we’re tracking",
+            "text": "We’ll follow how quickly refunds reach victims, how often refusals are overturned and whether losses fall as the rules bed in.",
             "citations": [
               "dashboard",
               "review",
@@ -395,8 +395,8 @@
     "whats-changing": [
       {
         "id": "next-data",
-        "heading": "The next evidence to look for",
-        "text": "As new dashboard periods appear, compare closed claims with amounts returned and look for published evidence on firm-level refusals and delays. Check whether the independent review is followed by changes to how firms report or handle claims.",
+        "heading": "How quickly do people get their money back?",
+        "text": "As the regulator publishes more figures, we’ll compare how quickly firms close claims with how much they reimburse. A claim can close with a refund or a refusal. We’ll look for firm-level evidence on delays and refusals and for any changes to how firms report or handle claims following the independent review.",
         "citations": [
           "dashboard",
           "review-programme"

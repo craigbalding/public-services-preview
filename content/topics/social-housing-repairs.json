@@ -216,7 +216,7 @@
           "citations": ["magna-decision", "phase-one"]
         }
       ],
-      "measure": "For all hazard reports, publish time from the landlord first becoming aware to investigation and safety work, split by urgency. Include open cases, the length of overdue waits, and whether the household was offered suitable accommodation when due."
+      "measure": "We’ll look for time from the landlord first becoming aware to investigation and safety work, split by urgency. Useful figures would include open cases, the length of overdue waits and whether households were offered suitable accommodation when due."
     },
     "repeat-repairs": {
       "title": "A completed job can leave the underlying problem in place",
@@ -230,7 +230,7 @@
           "citations": ["peabody-decision"]
         }
       ],
-      "measure": "Link jobs to the original hazard report. Track the share of homes where the cause was fixed and checked, repeat reports for the same hazard within three and six months, and time in temporary accommodation."
+      "measure": "We’ll look for data linking jobs to the original hazard report, including whether the cause was fixed and checked, repeat reports within three and six months, and time in temporary accommodation."
     }
   },
   "scrutiny": {
@@ -240,7 +240,7 @@
       "record": "peabody-decision",
       "answer": "The Housing Ombudsman found maladministration in Peabody’s response to the window repairs, damp and mould. It ordered Peabody to take steps to renew the child’s bedroom window sash by 28 April 2026, or explain with evidence if it could not and give a revised timescale. It also ordered a written decision by 12 May on whether the windows needed replacing.",
       "citations": ["peabody-decision"],
-      "watch": "The decision sets out the order. Look for confirmation of the repair, the decision on replacement and evidence that damp and mould stopped returning.",
+      "watch": "We’ll look for confirmation of the sash work or a revised timetable, the written decision on replacement and evidence that damp and mould stopped returning.",
       "followUp": {
         "title": "Bedroom window repair and evidence of compliance",
         "history": [
@@ -269,8 +269,8 @@
             "citations": ["magna-decision", "peabody-decision", "repair-performance"]
           },
           {
-            "label": "What to watch",
-            "text": "From 30 November 2026 the rules extend to more significant hazards. Look for evidence on whether homes were made safe in time and stayed safe after the work.",
+            "label": "What we’re tracking",
+            "text": "From 30 November 2026 Awaab’s Law extends to more significant hazards. We’ll follow whether landlords make homes safe on time and whether the repairs hold.",
             "citations": ["amendment", "phase-two", "audit-planned"]
           }
         ]
@@ -326,18 +326,18 @@
     ],
     "whats-changing": [
       {
-        "heading": "What the next figures need to show",
-        "text": "Phase 2 starts on 30 November 2026. Look for landlords to publish how many hazards they investigated on time, how quickly homes were made safe, and whether the repair held. The impact assessment says the existing repairs data cannot provide a Phase 2 baseline for repair timelines.",
+        "heading": "Are homes being made safe sooner?",
+        "text": "Phase 2 of Awaab’s Law starts on 30 November 2026. We’ll look for figures on how quickly landlords investigate, when homes are made safe and whether repairs hold. The impact assessment says existing repairs data cannot provide a Phase 2 baseline for repair timelines.",
         "citations": ["amendment", "phase-two-impact"]
       },
       {
-        "heading": "What Parliament and the auditors are checking",
-        "text": "The National Audit Office expects to report in winter 2026/27 on whether government understands the quality of existing social housing in England and whether the reforms are financially sustainable. The Public Accounts Committee plans to question senior housing ministry officials after the report. The inquiry page lists no hearing date as of this review.",
+        "heading": "What will the audit establish?",
+        "text": "The National Audit Office expects to report in winter 2026/27 on what government knows about the condition of existing social housing in England and whether the reforms are financially sustainable. We’ll follow its findings and the Public Accounts Committee’s planned questioning of senior housing ministry officials. The inquiry page listed no hearing date at this page’s last review.",
         "citations": ["audit-planned", "committee-inquiry"]
       },
       {
-        "heading": "What the Housing Ombudsman can require",
-        "text": "Damp, mould and condensation accounted for 34% of repair complaints the Ombudsman investigated in 2025/26. The Peabody decision shows what the Ombudsman can require in an individual case.",
+        "heading": "Did the ordered repair happen?",
+        "text": "Damp, mould and condensation accounted for 34% of repair complaints the Ombudsman investigated in 2025/26. In the Peabody case, the Ombudsman set April and May 2026 deadlines for action on a bedroom window. At the last review, we couldn’t confirm the repair or the written decision on replacement in the public record. We’ll look for a published update.",
         "citations": ["complaints-review", "peabody-decision"]
       },
       { "scrutiny": ["peabody-window-order"], "collapseExchanges": "Read the Ombudsman’s findings" }

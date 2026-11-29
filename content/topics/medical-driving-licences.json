@@ -262,7 +262,7 @@
         "wait"
       ],
       "evidenceGap": "The published average does not split waiting time between DVLA queues, obtaining appointments and waiting for evidence.",
-      "measure": "Publish time at each evidence handoff, alongside distributions by route and case complexity.",
+      "measure": "We’ll look for time spent at each evidence handoff, with waiting times broken down by route and case complexity.",
       "improvement": {
         "owner": "dvla",
         "title": "Move to a new casework system and expand online reporting",
@@ -297,7 +297,7 @@
         "ageing"
       ],
       "evidenceGap": "The answer does not show how many people in each age band could legally drive, or how long people unable to drive ultimately waited.",
-      "measure": "Track time to decision and the open caseload by age, with separate information on people unable to drive while awaiting a decision.",
+      "measure": "We’ll follow time to decision and the age of open applications, and look for separate information on people unable to drive while waiting.",
       "consequences": [
         {
           "text": "A driver unable to continue can face a longer period without their usual transport or a licence needed for work. In one published case, a complaints assessor identified incorrect advice suggesting Section 88 might apply after a previous medical revocation.",
@@ -321,7 +321,7 @@
       "citations": [
         "october-age"
       ],
-      "watch": "Check whether later figures show fewer very old cases as well as a falling mean."
+      "watch": "We’ll look at whether the number of very old cases falls alongside the average decision time."
     },
     "march-objective": {
       "step": {
@@ -334,7 +334,7 @@
       "citations": [
         "new-target"
       ],
-      "watch": "Check the result in the next annual performance report, alongside decision times by case type and the age of applications still open."
+      "watch": "We’ll check the next annual performance report for the result against the target, decision times by case type and the age of open applications."
     }
   },
   "sections": {
@@ -358,8 +358,8 @@
             ]
           },
           {
-            "label": "What to watch",
-            "text": "The average target for March 2027 is 45 working days. Track older cases and time spent gathering evidence as well as the average.",
+            "label": "What we’re tracking",
+            "text": "The average target for March 2027 is 45 working days. We’ll follow older cases and time spent gathering evidence alongside the average.",
             "citations": [
               "new-target",
               "october-age",
@@ -453,8 +453,8 @@
     "whats-changing": [
       {
         "id": "march-target",
-        "heading": "What to look for by March 2027",
-        "text": "Compare the next performance report with the 45-working-day average target for March 2027. Use the age of open cases and the time people spend off the road to check whether faster decisions reach people with the longest waits.",
+        "heading": "Will faster decisions reach people with the longest waits?",
+        "text": "We’ll compare the next performance report with the 45-working-day average target for March 2027. We’ll also look at the age of open cases and how long people spend off the road.",
         "citations": [
           "new-target",
           "october-age",

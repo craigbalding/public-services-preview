@@ -208,7 +208,7 @@
           ]
         }
       ],
-      "measure": "Measure report-to-inspection, inspection-to-make-safe, time to permanent repair and subsequent repeat defects on that road section. Keep emergency repairs visible by risk band.",
+      "measure": "We’ll look for time from report to inspection, time to make the road safe, time to permanent repair and repeat defects on the same section. We’ll look at emergency repairs by risk band.",
       "evidenceGap": "National condition surveys do not track the full journey of each reported pothole or how often the same defect recurs."
     },
     "condition": {
@@ -229,7 +229,7 @@
           ]
         }
       ],
-      "measure": "Check condition for the same road class and follow comparable road sections after each type of work. Show the data bridge when the condition categories change.",
+      "measure": "We’ll compare condition within the same road class and look for comparable sections followed after each type of work. We’ll look for data linking the old and new condition categories.",
       "charts": [
         "road-condition"
       ]
@@ -249,7 +249,7 @@
         "follow",
         "audit"
       ],
-      "watch": "Check whether the follow-up measures repair durability and condition by road type and explains which authorities improved after the funding changed."
+      "watch": "We’ll look for follow-up on repair durability and road condition by road type, including which authorities improved after the funding changed."
     }
   },
   "sections": {
@@ -352,8 +352,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "Watch the condition series as its definition changes",
-        "text": "DfT says that from 2027 the new standard will use five categories in place of red, amber and green. Look for a comparison using both standards before drawing a trend across that change.",
+        "heading": "Will the new road condition figures be comparable?",
+        "text": "DfT says that from 2027 the new standard will use five categories in place of red, amber and green. We’ll look for a comparison using both standards to see which trends can be carried across the change.",
         "citations": [
           "condition",
           "method"

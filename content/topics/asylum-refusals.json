@@ -354,7 +354,7 @@
         }
       ],
       "evidenceGap": "The public record reviewed through 27 November 2026 leaves the current number confirmed present, the number out of contact and the typical time from final refusal to departure unresolved.",
-      "measure": "Publish a dated count that includes dependants and distinguishes confirmed presence, a verified departure, permission on another basis and unknown status. For each quarter in which appeal rights end, publish outcomes at 3, 6 and 12 months and the age of unresolved cases.",
+      "measure": "We’ll look for a dated count that includes dependants and identifies people confirmed to be present, verified departures, permission on another basis and unknown status. We’ll look for outcomes at 3, 6 and 12 months from the quarter when appeal rights end, and the age of unresolved cases.",
       "improvement": {
         "title": "Restore the count and improve contact records",
         "owner": "home-office",
@@ -374,7 +374,7 @@
         }
       ],
       "charts": ["appeal-queue"],
-      "measure": "Follow time from first refusal to final decision alongside new appeals, appeals closed and the age of open cases. Check the share of appeals allowed and decision-quality findings as well as speed."
+      "measure": "We’ll follow time from first refusal to final decision alongside new appeals, appeals closed and the age of open cases. We’ll also look at the share of appeals allowed and findings on decision quality."
     },
     "departure-barriers": {
       "title": "A final refusal can still leave a case unresolved",
@@ -388,7 +388,7 @@
         }
       ],
       "evidenceGap": "There is no published breakdown of the time lost to each barrier for the people waiting after final refusal.",
-      "measure": "Report how many cases are held up by travel documents, receiving-country agreement, a legal barrier or loss of contact, and how long cases stay at each stage."
+      "measure": "We’ll look for counts by reason for delay, including travel documents, receiving-country agreement, legal barriers and loss of contact, and how long cases stay at each stage."
     },
     "work-and-housing": {
       "title": "Unresolved cases can leave people without lawful work or stable housing",
@@ -406,7 +406,7 @@
         }
       ],
       "evidenceGap": "Published figures leave the prevalence of unauthorised work, unpaid tax and homelessness after final refusal uncertain. Service and enforcement counts capture the people encountered.",
-      "measure": "Track outcomes after enforcement or support withdrawal, including confirmed departures, employer penalties collected, repeat breaches, homelessness referrals and costs to councils."
+      "measure": "We’ll look for outcomes after enforcement or support withdrawal, including confirmed departures, employer penalties collected, repeat breaches, homelessness referrals and costs to councils."
     }
   },
   "scrutiny": {
@@ -416,7 +416,7 @@
       "record": "hearing",
       "answer": "In questions 59–72, Clive Betts MP pressed Home Office Second Permanent Secretary Simon Ridley on what happened when someone stopped reporting, how the department knew who had left, and what he meant by “the vast majority” being in contact. Ridley described reporting, tracing and passenger data and acknowledged incomplete departure coverage. In June the Committee asked for a current estimate, the proportion actively engaged with and a timetable for returning most of those still here. The October letter gave an old count, described the department’s operations and said case-by-case barriers made a set timetable impossible. It gave no current count or proportion.",
       "citations": ["hearing", "committee-report", "october-letter"],
-      "watch": "Check the inquiry correspondence and the next asylum release. Ask for the dated denominator behind any claim about the share in contact, including how the department verified that someone was here.",
+      "watch": "We’ll check the inquiry correspondence and the next asylum release for a dated count. For any figure on the share in contact, we’ll look for the denominator and how the department verified that people were still here.",
       "followUp": {
         "title": "Current count, contact rate and timetable",
         "history": [
@@ -453,7 +453,7 @@
       "record": "committee-report",
       "answer": "The Public Accounts Committee asked for a system-wide data plan including milestones, costs and what information departments and councils require. The government agreed. Its response says an initial review is due by December 2026, with delivery continuing beyond that date.",
       "citations": ["committee-report", "treasury-minutes"],
-      "watch": "Look for owners, dates and a baseline that links the stages. Check whether the plan measures the time from final refusal to verified departure and tracks the effects of delays on councils.",
+      "watch": "We’ll look for named owners, dates and a baseline that links the stages. We’ll check whether the plan measures the time from final refusal to verified departure and the effects of delays on councils.",
       "followUp": {
         "title": "Data improvement plan and initial review",
         "history": [
@@ -478,7 +478,7 @@
       "record": "lord-scrutiny",
       "answer": "The Lords Secondary Legislation Scrutiny Committee warned that someone losing both their income and their accommodation could face destitution, homelessness or a return to illegal work. The Home Office said people who became destitute could reapply for support. The November guidance sets out how officials should investigate cases and consider safeguards.",
       "citations": ["lord-scrutiny", "support-policy"],
-      "watch": "Ask how many section 4 cases were investigated, how often support ended and how many of those people subsequently left the UK, regained support or needed help from councils or charities."
+      "watch": "We’ll look for figures on how many section 4 cases were investigated, how often support ended and how many of those people then left the UK, regained support or needed help from councils or charities."
     }
   },
   "sections": {
@@ -496,8 +496,8 @@
             "citations": ["asylum-guide", "appeal-rights", "audit", "october-letter"]
           },
           {
-            "label": "What to watch",
-            "text": "MPs asked how many remain, how many are in touch with officials and when most will be returned. Watch for a current count and follow each group from final refusal to verified departure or another recorded outcome.",
+            "label": "What we’re tracking",
+            "text": "MPs asked how many people remain after final refusal, how many are in touch with officials and when most will be returned. We’ll look for a current count and evidence of what happens to each group after final refusal.",
             "citations": ["committee-report", "october-letter"]
           }
         ]
@@ -557,8 +557,8 @@
     ],
     "whats-changing": [
       {
-        "heading": "The appeals proposal and the current baseline",
-        "text": "The Immigration and Asylum Bill reached the House of Lords on 18 November 2026. It proposes a new independent appeals authority intended to speed up decisions. The bill is still before Parliament. Check eventual waiting times against the current appeal queue and follow through to decisions overturned, departures and the age of unresolved cases.",
+        "heading": "Will the appeals proposal shorten waits?",
+        "text": "The Immigration and Asylum Bill reached the House of Lords on 18 November 2026 and is still before Parliament. It proposes a new independent appeals authority intended to speed up decisions. We’ll compare any new figures with the current appeal queue and follow what happens to overturned decisions, verified departures and cases that remain unresolved.",
         "citations": ["bill-stages", "appeals-proposal", "tribunals"]
       },
       { "improvements": ["presence-unknown"] },
