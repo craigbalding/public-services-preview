@@ -23,6 +23,9 @@ const correctionsFormId = site.correctionsFormId ?? null;
 requireCondition(correctionsFormId === null ||
   (typeof correctionsFormId === 'string' && /^[a-z0-9]+$/i.test(correctionsFormId)),
   'site.json: correctionsFormId must be a published Tally form ID or null');
+const newTopicLimit = site.newTopicLimit ?? 10;
+requireCondition(Number.isSafeInteger(newTopicLimit) && newTopicLimit > 0,
+  'site.json: newTopicLimit must be a positive integer');
 
 function contentBlocks(blocks) {
   return blocks.flatMap(block => block.details ? [block, ...contentBlocks(block.details.blocks)] : [block]);
@@ -52,7 +55,7 @@ function shareMetadata(share) {
   <meta name="twitter:image:alt" content="${escape(twitterImage.alt)}">` : ''}`;
 }
 
-function page({ title, description, prefix, body, guideId, share }) {
+function page({ title, description, prefix, body, guideId, share, isNewTopics = false }) {
   const fullTitle = title ? `${title} | ${site.name}` : site.name;
   const contactPath = `${prefix}corrections/`;
   const correctionPath = guideId ? `${contactPath}?guide=${encodeURIComponent(guideId)}` : `${contactPath}?enquiry=correction`;
@@ -65,14 +68,17 @@ function page({ title, description, prefix, body, guideId, share }) {
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=4">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="brand" href="${prefix}"><span class="brand-mark" aria-hidden="true"></span>${escape(site.name)}</a>
-      <nav aria-label="Main navigation"><a href="${prefix}#topics">Topics</a></nav>
+      <nav aria-label="Main navigation">
+        <a href="${prefix}#topics">All topics</a>
+        <a href="${prefix}new/"${isNewTopics ? ' aria-current="page"' : ''}>New topics</a>
+      </nav>
     </div>
   </header>
   <main id="main">${body}</main>
@@ -91,16 +97,21 @@ function page({ title, description, prefix, body, guideId, share }) {
 `;
 }
 
+function renderTopicCard(topic, prefix, publishedDate) {
+  const published = publishedDate ? ` <span aria-hidden="true">·</span> ${dateLabel(publishedDate)}` : '';
+  return `<a class="topic-card" href="${prefix}topics/${topic.id}/">
+      <span class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}${published}</span>
+      <span class="card-title">${escape(topic.title)}</span>
+      <span class="card-summary">${escape(topic.summary)}</span>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>`;
+}
+
 function renderIndex(topics, share) {
   const cards = topics.map(topic => `<li data-topic-search="${escape([
     topic.title, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
   ].join(' '))}">
-    <a class="topic-card" href="topics/${topic.id}/">
-      <span class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}</span>
-      <span class="card-title">${escape(topic.title)}</span>
-      <span class="card-summary">${escape(topic.summary)}</span>
-      <span class="card-arrow" aria-hidden="true">↗</span>
-    </a>
+    ${renderTopicCard(topic, '')}
   </li>`).join('');
   return page({
     description: site.description,
@@ -126,6 +137,25 @@ function renderIndex(topics, share) {
     </section>
     <script src="./assets/topic-search.js" defer></script>
     <script type="module" src="./assets/share.js?v=2"></script>`,
+  });
+}
+
+function renderNewTopics(topics) {
+  const cards = topics.toSorted((a, b) => b.publishedAt - a.publishedAt || a.id.localeCompare(b.id))
+    .slice(0, newTopicLimit)
+    .map(topic => `<li>${renderTopicCard(topic, '../', topic.published.slice(0, 10))}</li>`)
+    .join('');
+  return page({
+    title: 'New topics',
+    description: `The latest topics published by ${site.name}.`,
+    prefix: '../',
+    isNewTopics: true,
+    body: `<header class="article-hero article-hero--compact">
+      <div class="wrap"><h1>New topics</h1></div>
+    </header>
+    <div class="wrap topics">
+      <ol class="topic-list">${cards}</ol>
+    </div>`,
   });
 }
 
@@ -167,6 +197,12 @@ async function loadTopic(filename) {
     requireCondition(typeof value === 'string' && slug.test(value), `${filename}: invalid ${kind}`);
   }
   requireCondition(basename(filename, '.json') === topic.id, `${filename}: filename must match topic ID`);
+  const publishedAt = typeof topic.published === 'string' ? Date.parse(topic.published) : NaN;
+  requireCondition(
+    Number.isFinite(publishedAt) && /^\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}:\d{2}Z)?$/.test(topic.published) &&
+      new Date(publishedAt).toISOString().startsWith(topic.published.replace(/Z$/, '')),
+    `${filename}: published must be an ISO date or a UTC timestamp`,
+  );
   const template = await readJson(content, `templates/${topic.template}.json`);
   for (const field of ['searchTerms', 'related']) {
     requireCondition(topic[field] === undefined || (Array.isArray(topic[field]) &&
@@ -194,6 +230,7 @@ async function loadTopic(filename) {
   }
   return {
     ...topic,
+    publishedAt,
     sectionOrder,
     mobileLinks: template.mobileLinks ?? [],
     requiredMetricFields: template.requiredMetricFields ?? [],
@@ -607,6 +644,8 @@ const shareImages = [homeShare.image, ...topicShareImages];
 await Promise.all(shareImages.map(image => writeFile(new URL(`assets/share/${image.filename}`, dist), image.png)));
 await writeFile(new URL('.nojekyll', dist), '');
 await writeFile(new URL('index.html', dist), renderIndex(topics, homeShare));
+await mkdir(new URL('new/', dist), { recursive: true });
+await writeFile(new URL('new/index.html', dist), renderNewTopics(topics));
 if (correctionsFormId) {
   const directory = new URL('corrections/', dist);
   await mkdir(directory, { recursive: true });

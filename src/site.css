@@ -30,7 +30,10 @@ section[id], li[id], h3[id], .metric[id], .finding[id], figure[id], .article-det
 .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--ink); font-weight: 660; text-decoration: none; }
 .brand-mark { width: 1.12rem; height: 1.12rem; border: 2px solid currentColor; border-radius: 50%; position: relative; }
 .brand-mark::after { content: ''; position: absolute; inset: .19rem; background: currentColor; border-radius: inherit; }
+.masthead nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1rem; }
+.masthead nav a { white-space: nowrap; }
 .masthead nav a, .back { font-weight: 640; font-size: .9rem; }
+.masthead nav a[aria-current] { color: var(--ink); text-decoration-thickness: 2px; }
 
 .home-hero { background: var(--dark-green); color: #f7faf3; }
 .home-hero-inner { min-height: 25rem; display: grid; grid-template-columns: 1.7fr 1fr; align-items: end; gap: 2rem 4rem; padding-block: 4.7rem 5.1rem; }
