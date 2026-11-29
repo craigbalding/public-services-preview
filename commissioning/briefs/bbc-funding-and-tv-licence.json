@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "bbc-funding-and-tv-licence",
+  "topic": "bbc-funding-and-tv-licence",
+  "kind": "new",
+  "status": "complete",
+  "commissionedOn": "2026-11-29",
+  "checkedOn": "2026-11-29",
+  "title": "Who pays for the BBC as viewing moves online?",
+  "category": "Public broadcasting",
+  "scope": "United Kingdom, TV licensing and BBC public-service funding, with a separate World Service example",
+  "reader": "A viewer who wants to understand the licence rule, the pressures on BBC services and who could pay under the next Charter.",
+  "primaryAngle": "Follow the viewing rule through collection, Treasury funding and BBC service budgets. Explain how fee income rose while the number of licences fell.",
+  "secondaryAngle": "Compare what households and other income sources pay with the cost of public services. Identify delivered service reductions, digital replacements and evidence about audiences.",
+  "lastingValue": "Explains the ongoing relationship between viewing habits, who contributes, what can be funded and how the settlement can change.",
+  "signals": [
+    {
+      "kind": "news",
+      "observedOn": "2026-11-29",
+      "detail": "On 29 November the Independent reported a possible extension to on-demand streaming households. This is reporting about proposals, with no change to the current rule established by the report.",
+      "sources": [
+        "streaming-report",
+        "licence-rules"
+      ]
+    },
+    {
+      "kind": "scrutiny",
+      "observedOn": "2026-11-29",
+      "detail": "On 1 October the Commons committee asked the government to broaden who pays and reduce the individual fee if finances allow.",
+      "sources": [
+        "charter-committee"
+      ]
+    },
+    {
+      "kind": "release",
+      "observedOn": "2026-11-29",
+      "detail": "The 2025/26 accounts report £36 million more licence fee income and 539,000 fewer licences in force than a year earlier.",
+      "sources": [
+        "bbc-accounts"
+      ]
+    },
+    {
+      "kind": "recurring-need",
+      "observedOn": "2026-11-29",
+      "detail": "The licensing guidance gives different answers for live TV, BBC iPlayer and other on-demand viewing.",
+      "sources": [
+        "licence-rules"
+      ]
+    }
+  ],
+  "sources": {
+    "licence-rules": {
+      "title": "TV Licence",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/find-licences/tv-licence",
+      "role": "process",
+      "locator": "Who needs a licence, price, concessions and shared households.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "bbc-accounts": {
+      "title": "BBC Group annual report and accounts for 2025 to 2026",
+      "publisher": "BBC",
+      "url": "https://www.gov.uk/government/publications/bbc-group-annual-report-and-accounts-for-2025-to-2026",
+      "role": "delivery",
+      "locator": "Operations and finance report pp. 58–63 and Note B. Check total income, public-service costs, licence count and accounting boundaries.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "world-service-audit": {
+      "title": "The BBC World Service’s savings programme",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/the-bbc-world-services-savings-programme/",
+      "role": "delivery",
+      "locator": "Report summary and part three. Extract specific closures, audience estimates and limits of attribution.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "charter-review": {
+      "title": "BBC Charter Review Green Paper and consultation",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation/britains-story-the-next-chapter-bbc-royal-charter-review-green-paper-and-public-consultation",
+      "role": "process",
+      "locator": "Chapter on funding and question 27. Check scope, concessions and the latest official next step.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "charter-committee": {
+      "title": "BBC Royal Charter Review",
+      "publisher": "House of Commons Culture, Media and Sport Committee",
+      "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmcumeds/140/report.html",
+      "role": "scrutiny",
+      "locator": "Paragraph 61, recommendation to broaden the scope in the White Paper.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "streaming-report": {
+      "title": "Netflix users to pay BBC licence fee as ministers seek to shore up broadcaster’s long-term finances",
+      "publisher": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/netflix-bbc-licence-fee-disney-b3093415.html",
+      "role": "signal",
+      "locator": "29 November report, used as a news signal and to distinguish reporting about options from published rules.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "ofcom-performance": {
+      "title": "Ofcom’s annual report on the BBC 2025/26",
+      "publisher": "Ofcom",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/bbc/bbc-annual-report/2026/bbc-annual-report-2025-26.pdf?v=428114",
+      "role": "delivery",
+      "locator": "Pages 38–39, including changes to first-run non-network news and current affairs in Scotland.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    }
+  },
+  "ratings": {
+    "usefulness": {
+      "level": "high",
+      "reason": "Answers a recurring practical licensing question and what changes in contributions mean for services."
+    },
+    "urgency": {
+      "level": "high",
+      "reason": "Current reports and a formal Charter review make the distinction between proposals and rules timely."
+    },
+    "coverage": {
+      "level": "high",
+      "reason": "Adds UK public-service broadcasting, a funding and delivery system absent from the catalogue."
+    },
+    "evidence": {
+      "level": "high",
+      "reason": "Current government guidance, detailed accounts, an audit of delivered changes and a dated committee report are available."
+    }
+  },
+  "evidenceGap": "The 2025/26 Ofcom report and World Service audit establish specific service changes. The next Charter’s design is open, and the World Service audit cannot establish audience migration by language or attribute all changes in reach to cuts.",
+  "draftingChecks": [
+    "Check the publisher’s most recent rule, fee notice, Charter review update and committee response before describing a change as decided.",
+    "Recompute the fee share and compare licence counts at like year-end dates. Separate public-service operating costs and the commercial return from commercial sales.",
+    "Use dated examples of existing service reductions and online alternatives. Check regulator or audit evidence about the consequences, and distinguish announced plans from changes audiences have experienced."
+  ],
+  "nextCheck": {
+    "when": "2026-12-07",
+    "what": "Look for the official Charter White Paper and a response to the committee recommendation. Check who would pay, at what price, and with what concessions."
+  },
+  "decisionReason": "The publisher reviewed and approved the guide. The brief, reviewed guide, World Service reach chart and verified share card are in the 29 November 2026 release."
+}

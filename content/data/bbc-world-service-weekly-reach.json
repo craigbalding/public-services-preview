@@ -1,0 +1,28 @@
+{
+  "dateHeading": "Financial year ending",
+  "valueHeading": "Average weekly reach (millions)",
+  "segments": [
+    {
+      "label": "World Service global weekly reach",
+      "definition": "Reported audience across radio, TV and digital. The programme audit covers the first two selected years. The third is the BBC figure in its 2025/26 accounts.",
+      "citations": [
+        "world-audit",
+        "bbc-accounts"
+      ],
+      "points": [
+        [
+          "2022-03-31",
+          365
+        ],
+        [
+          "2025-03-31",
+          313
+        ],
+        [
+          "2026-03-31",
+          355
+        ]
+      ]
+    }
+  ]
+}

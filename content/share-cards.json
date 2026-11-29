@@ -26,6 +26,16 @@
     "question": "How does a payment firm decide whether to refund you?",
     "answerAt": "how-it-works"
   },
+  "bbc-funding-and-tv-licence": {
+    "fact": "539,000 fewer",
+    "label": "TV licences in force than a year earlier",
+    "scope": "UK",
+    "period": "31 March 2026",
+    "source": "bbc-accounts",
+    "credit": "BBC annual accounts",
+    "question": "Why did licence fee income rise?",
+    "answerAt": "finding-fewer-licences"
+  },
   "carers-allowance-overpayments": {
     "fact": "About 200",
     "label": "original Carer’s Allowance decisions changed out of 2,400 reassessments cleared",

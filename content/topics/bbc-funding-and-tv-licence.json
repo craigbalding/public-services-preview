@@ -1,0 +1,512 @@
+{
+  "id": "bbc-funding-and-tv-licence",
+  "template": "topic-v7",
+  "title": "Who pays for the BBC as viewing moves online?",
+  "category": "Public broadcasting",
+  "scope": "United Kingdom · TV licensing and BBC public services",
+  "summary": "The TV licence costs £180 a year from April 2026. It is required to watch or record live TV on any channel or service, and to use BBC iPlayer. A household that only watches Netflix on demand is outside that rule. The fee brought in £3.88 billion in 2025/26, about 65% of BBC Group income, even as the number of licences fell. What households may have to pay under the next BBC Charter is still under review.",
+  "listingSummary": "The BBC collected £36 million more in licence fees in 2025/26 even though there were 539,000 fewer licences in force at year end. A higher fee drove most of the increase. Who pays for the BBC as more viewing shifts to on-demand?",
+  "published": "2026-11-29",
+  "reviewed": "2026-11-29",
+  "citations": [
+    "licence-rules",
+    "licence-price",
+    "bbc-accounts",
+    "charter-review"
+  ],
+  "searchTerms": [
+    "BBC funding",
+    "TV licence fee",
+    "Netflix",
+    "streaming",
+    "BBC iPlayer",
+    "World Service",
+    "BBC Charter Review",
+    "TV licensing"
+  ],
+  "sources": {
+    "licence-rules": {
+      "title": "TV Licence",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/find-licences/tv-licence",
+      "reference": "Who needs a licence, current fee, concessions and shared households. Checked 29 November 2026."
+    },
+    "bbc-accounts": {
+      "title": "BBC Group annual report and accounts for 2025 to 2026",
+      "publisher": "BBC",
+      "url": "https://www.gov.uk/government/publications/bbc-group-annual-report-and-accounts-for-2025-to-2026",
+      "date": "2026-07-14",
+      "reference": "Operations and finance report pp. 58–63, Commercial Operations pp. 74–77, Notes B3.2 and B5, and the Global Audience Measure data pack."
+    },
+    "licence-price": {
+      "title": "Cost of TV Licence fee set for 2026/27",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627",
+      "date": "2026-02-06",
+      "reference": "£180 standard annual television licence from 1 April 2026."
+    },
+    "charter": {
+      "title": "BBC Royal Charter",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/publications/bbc-charter-and-framework-agreement/bbc-charter",
+      "reference": "Articles 5–6 on mission and public purposes, and article 44 on Ofcom and the operating licence."
+    },
+    "world-audit": {
+      "title": "The BBC World Service’s savings programme",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/the-bbc-world-services-savings-programme/",
+      "date": "2025-11-19",
+      "reference": "Report summary paragraphs 9 and 13–15 and part three, on output closures, changes in reach and limitations."
+    },
+    "ofcom-performance": {
+      "title": "Ofcom’s annual report on the BBC 2025/26",
+      "publisher": "Ofcom",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/bbc/bbc-annual-report/2026/bbc-annual-report-2025-26.pdf?v=428114",
+      "date": "2026-11-19",
+      "reference": "Pages 38–39, including changes to first-run non-network news and current affairs in Scotland."
+    },
+    "ofcom-local": {
+      "title": "Review of local media in the UK: Part 2",
+      "publisher": "Ofcom",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/tv-radio-and-on-demand/bbc/bbc-annual-report/2024/review-of-local-media-in-the-uk-part-2-report.pdf?v=386116",
+      "reference": "Paragraphs 5.7–5.9 on English local radio programme sharing, news bulletins and online investment."
+    },
+    "charter-review": {
+      "title": "BBC Royal Charter Review Green Paper and public consultation",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation/britains-story-the-next-chapter-bbc-royal-charter-review-green-paper-and-public-consultation",
+      "date": "2025-12-16",
+      "reference": "Funding chapter and question 27. The paper sets out options and says a White Paper will follow in 2026."
+    },
+    "committee": {
+      "title": "BBC Royal Charter Review",
+      "publisher": "House of Commons Culture, Media and Sport Committee",
+      "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmcumeds/140/report.html",
+      "date": "2026-10-01",
+      "reference": "Funding chapter, especially paragraph 44 on a streaming-company revenue levy and the recommendation at paragraph 61."
+    },
+    "streaming-report": {
+      "title": "Netflix users to pay BBC licence fee as ministers seek to shore up broadcaster’s long-term finances",
+      "publisher": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/netflix-bbc-licence-fee-disney-b3093415.html",
+      "date": "2026-11-29",
+      "reference": "Reports on potential extension to on-demand streaming households and quotes the government party chair on the search for a sustainable funding model."
+    },
+    "ofcom-media": {
+      "title": "Media Nations 2026: UK report",
+      "publisher": "Ofcom",
+      "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/media-nations/2026/media-nations-2026-uk-report.pdf?v=423157",
+      "date": "2026-07-29",
+      "reference": "In-home video viewing and definitions of linear and broadcaster on-demand viewing."
+    },
+    "fcdo-world-service": {
+      "title": "Written evidence to the Foreign Affairs Committee on disinformation diplomacy",
+      "publisher": "Foreign, Commonwealth and Development Office",
+      "url": "https://committees.parliament.uk/writtenevidence/138112/pdf/",
+      "reference": "DIS0029, paragraph 25 on the £137 million grant, independent reporting and the agreed objectives and languages."
+    },
+    "world-service-funding-debate": {
+      "title": "BBC World Service Funding",
+      "publisher": "House of Commons Hansard",
+      "url": "https://hansard.parliament.uk/Commons/2025-06-26/debates/3C6192CC-2F95-4C0C-B204-D6ED5BEA46F1/BBCWorldServiceFunding",
+      "date": "2025-06-26",
+      "reference": "FCDO Minister Catherine West’s response, columns 394WH–396WH, on the grant, crisis information and the UK’s international influence."
+    }
+  },
+  "actors": {
+    "tv-viewers": {
+      "role": "Check whether the way they watch TV requires a licence and pay when one is required.",
+      "citations": [
+        "licence-rules"
+      ]
+    },
+    "bbc": {
+      "role": "Collects TV licence fees through TV Licensing and runs the public services set out in its Charter.",
+      "citations": [
+        "charter",
+        "bbc-accounts"
+      ]
+    },
+    "hm-treasury": {
+      "role": "Receives licence fee proceeds through government and is part of the funding settlement process.",
+      "citations": [
+        "bbc-accounts",
+        "charter-review"
+      ]
+    },
+    "dcms": {
+      "role": "Leads the Charter review and announces decisions on the licence fee.",
+      "citations": [
+        "charter-review",
+        "licence-price"
+      ]
+    },
+    "ofcom": {
+      "role": "Sets operating licence conditions and assesses the BBC’s delivery for audiences.",
+      "citations": [
+        "charter",
+        "ofcom-performance"
+      ]
+    }
+  },
+  "visuals": {
+    "journey": {
+      "title": "From the viewing rule to the services audiences get",
+      "steps": [
+        {
+          "id": "check",
+          "label": "Check what you watch",
+          "actors": [
+            "tv-viewers"
+          ],
+          "text": "Watching or recording live TV on any channel or service requires a licence. BBC iPlayer also requires a licence for on-demand viewing. Watching only on-demand programmes on another service such as Netflix is outside that requirement.",
+          "citations": [
+            "licence-rules"
+          ]
+        },
+        {
+          "id": "collect",
+          "label": "Pay the licence fee",
+          "actors": [
+            "tv-viewers",
+            "bbc"
+          ],
+          "text": "The standard annual colour licence is £180 in 2026/27. Concessions include free licences for qualifying over-75s receiving Pension Credit and a discount for registered blind viewers. Shared households with separate tenancy agreements may need separate licences.",
+          "citations": [
+            "licence-rules",
+            "licence-price"
+          ]
+        },
+        {
+          "id": "fund",
+          "label": "Move the money into the BBC’s budget",
+          "actors": [
+            "bbc",
+            "hm-treasury",
+            "dcms"
+          ],
+          "text": "Licence receipts are collected on behalf of government and paid over to it. The BBC records licence fee income under its public funding arrangements. Other income includes commercial activity and grants. The current Charter sets the public purposes that the BBC must deliver.",
+          "citations": [
+            "bbc-accounts",
+            "charter",
+            "charter-review"
+          ]
+        },
+        {
+          "id": "deliver",
+          "label": "Allocate budgets and deliver services",
+          "actors": [
+            "bbc",
+            "ofcom"
+          ],
+          "text": "The BBC allocates budgets across television, radio, online and other public services. Ofcom sets and monitors operating licence conditions. The World Service also has separate grant terms with the Foreign, Commonwealth and Development Office.",
+          "citations": [
+            "charter",
+            "bbc-accounts",
+            "ofcom-performance",
+            "world-audit"
+          ]
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "fee-share": {
+      "label": "Licence fees as a share of BBC Group income",
+      "percentage": 65.1,
+      "population": "BBC Group consolidated income",
+      "period": "2025/26",
+      "type": "Calculated from BBC accounts",
+      "basis": "£3.879 billion licence fee income divided by £5.962 billion total income.",
+      "citations": [
+        "bbc-accounts"
+      ]
+    },
+    "scottish-news-hours": {
+      "label": "Fall in first-run non-network news hours in Scotland",
+      "percentage": 21,
+      "population": "BBC non-network first-run originated news hours in Scotland",
+      "period": "2025 compared with 2024",
+      "type": "Ofcom assessment",
+      "basis": "Ofcom reported 494 hours in 2025. Its separate current affairs measure rose from 59 to 133 hours.",
+      "citations": [
+        "ofcom-performance"
+      ]
+    }
+  },
+  "charts": {
+    "world-service-reach": {
+      "title": "World Service weekly reach fell during the savings period and rose in 2025/26",
+      "type": "trend",
+      "data": "bbc-world-service-weekly-reach.json",
+      "description": "Reported global reach across platforms in an average week, in millions. These are selected financial years.",
+      "citations": [
+        "world-audit",
+        "bbc-accounts"
+      ]
+    }
+  },
+  "issues": {
+    "fewer-licences": {
+      "step": {
+        "visual": "journey",
+        "id": "collect"
+      },
+      "title": "Licence revenue rose while the number of licences fell",
+      "text": "The BBC reported £3.879 billion of licence fee income in 2025/26, up £36 million, mainly because the licence price rose to £174.50 in April 2025. At the end of March 2026 there were 23.3 million licences in force, 539,000 fewer than a year earlier.",
+      "citations": [
+        "bbc-accounts"
+      ],
+      "metrics": [
+        "fee-share"
+      ],
+      "consequences": [
+        {
+          "text": "A household that switches to watching only on-demand services other than iPlayer can fall outside the licence rules. The BBC has set a £500 million savings task by 2028 in response to financial pressures including fewer licence sales and higher costs.",
+          "citations": [
+            "licence-rules",
+            "bbc-accounts"
+          ]
+        }
+      ],
+      "evidenceGap": "The total drop in licences includes different reasons. A count of licences alone cannot show how many households changed how they watch or how many still needed a licence.",
+      "measure": "We’ll compare the number of licences at the same point each year and track how fee changes, take-up and enforcement estimates affect revenue."
+    },
+    "local-output": {
+      "step": {
+        "visual": "journey",
+        "id": "deliver"
+      },
+      "title": "Some local broadcast output has been reduced or shared",
+      "text": "Ofcom found more programme sharing between BBC local radio stations in England during lower-listening parts of the day as the BBC shifted spending towards online local news. Ofcom also approved a change to BBC Scotland’s licence in 2024. In 2025 its first-run non-network news hours fell to 494 and its separate current affairs output rose to 133 hours.",
+      "citations": [
+        "ofcom-local",
+        "ofcom-performance"
+      ],
+      "metrics": [
+        "scottish-news-hours"
+      ],
+      "consequences": [
+        {
+          "text": "An English local radio listener can hear programmes shared by several stations during part of the week. Ofcom found local news bulletins and live sports programming were protected in the change. Some respondents raised concerns about localness and reliance on radio.",
+          "citations": [
+            "ofcom-local"
+          ]
+        }
+      ],
+      "evidenceGap": "Hours and schedules describe what was available. An audience measure by area and platform is needed to test who has lost access or found a useful online replacement.",
+      "measure": "We’ll check Ofcom’s next account of regional and local output, weekly reach by platform and what audiences report about local coverage."
+    },
+    "world-service": {
+      "step": {
+        "visual": "journey",
+        "id": "deliver"
+      },
+      "title": "The World Service dropped some broadcasts while retaining language services",
+      "text": "In 2022/23 the World Service closed radio output in 13 languages including Arabic and Indonesian, and TV output in six including Urdu and Somali. Under the Foreign Office grant terms, closing an entire language service requires agreement. The service could retain coverage through another platform.",
+      "citations": [
+        "world-audit"
+      ],
+      "charts": [
+        "world-service-reach"
+      ],
+      "consequences": [
+        {
+          "text": "Listeners or viewers who used a discontinued broadcast needed another way to reach the output. The NAO found the BBC had not adequately tracked how the shift from broadcast to digital affected audiences by language service.",
+          "citations": [
+            "world-audit"
+          ]
+        }
+      ],
+      "evidenceGap": "The audit identified wider influences on audience reach, including the fall from pandemic-era news demand. Aggregate reach can also rise while an individual language or platform loses listeners.",
+      "measure": "We’ll follow broadcast and digital reach by language, and look for evidence that users of discontinued broadcasts could access the replacement."
+    }
+  },
+  "scrutiny": {
+    "wider-licence": {
+      "step": {
+        "visual": "journey",
+        "id": "check"
+      },
+      "question": "Who would pay under a wider TV licence?",
+      "answer": "In its October 2026 report the Commons Culture, Media and Sport Committee asked the government to set out steps in the White Paper to broaden the scope in time for the next Charter in January 2028. It recommended lowering the individual fee if the BBC could still fund its public purposes.",
+      "citations": [
+        "committee"
+      ],
+      "record": "committee",
+      "watch": "We’ll check the White Paper and the response to Parliament for the payment trigger, exemptions, price, how collection would work and the expected effect on service budgets.",
+      "followUp": {
+        "title": "White Paper on who would pay",
+        "history": [
+          {
+            "date": "2026-10-01",
+            "status": "requested",
+            "text": "The committee asked for steps to widen the licence base in time for January 2028, and a lower individual fee if sustainable.",
+            "citations": [
+              "committee"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sections": {
+    "at-a-glance": [
+      {
+        "takeaways": [
+          {
+            "label": "What the fee pays for",
+            "text": "The licence helps fund public services including BBC television, radio and online output. Commercial activity and government grants also bring in money.",
+            "citations": [
+              "bbc-accounts",
+              "charter"
+            ]
+          },
+          {
+            "label": "What has changed",
+            "text": "The number of licences fell in 2025/26, and audiences have already seen changes to some local output and World Service broadcasts.",
+            "citations": [
+              "bbc-accounts",
+              "ofcom-local",
+              "world-audit"
+            ]
+          },
+          {
+            "label": "What we’re tracking",
+            "text": "We’re following who would pay under the next Charter and whether changes to service budgets carry through to what audiences receive.",
+            "citations": [
+              "charter-review",
+              "committee",
+              "ofcom-performance"
+            ]
+          }
+        ]
+      }
+    ],
+    "how-it-works": [
+      {
+        "visual": "journey"
+      },
+      {
+        "details": {
+          "title": "Who is accountable for funding and delivery",
+          "blocks": [
+            {
+              "actors": [
+                "tv-viewers",
+                "bbc",
+                "hm-treasury",
+                "dcms",
+                "ofcom"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "what-needs-fixing": [
+      {
+        "issues": [
+          "fewer-licences",
+          "local-output",
+          "world-service"
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "text": "Ofcom estimated that in-home linear viewing, which includes live and recorded playback, averaged 1 hour 51 minutes per person per day in 2025, down 14 minutes on 2024. Broadcasters’ on-demand viewing rose by 3 minutes to 28 minutes. Some of the annual fall reflects a stronger year for sport in 2024. These figures describe viewing time across the market. The licence rules apply to individual households based on what and how they watch.",
+        "citations": [
+          "ofcom-media"
+        ],
+        "heading": "How viewing is shifting",
+        "id": "viewing-trends"
+      },
+      {
+        "text": "The World Service’s estimated global weekly audience fell from 365 million in 2021/22 to 313 million in 2024/25. The BBC’s 2025/26 accounts report 355 million. The earlier audit found several causes for the decline and insufficient evidence on whether audiences migrated from broadcasts to digital. The latest total leaves that question open for particular services.",
+        "citations": [
+          "world-audit",
+          "bbc-accounts"
+        ],
+        "heading": "Can audiences still reach the service?",
+        "id": "world-audience"
+      },
+      {
+        "text": "In Scotland, Ofcom found a shift from non-network news hours towards current affairs after a change to the operating licence. The count tells us about the mix of programmes. Whether the new mix works better for audiences needs separate reach and satisfaction evidence.",
+        "citations": [
+          "ofcom-performance"
+        ]
+      }
+    ],
+    "cost-and-funding": [
+      {
+        "text": "In 2025/26 BBC Group reported £5.962 billion of income. Licence fees contributed £3.879 billion and combined commercial and grant income contributed £2.083 billion, after removing transactions within the group. Group operating costs were £6.046 billion. Within the same reporting year, the public-service broadcasting operating expenditure line was £4.469 billion.",
+        "citations": [
+          "bbc-accounts"
+        ],
+        "heading": "What the BBC costs to run",
+        "id": "group-and-public-costs"
+      },
+      {
+        "text": "BBC Group reported £344 million in revenue from programme and format sales in 2025/26 after removing sales between its own companies. That is the worldwide figure before costs. It includes licensing finished programmes to show elsewhere and selling rights to make local versions. The accounts report income from making programmes for customers and royalties separately.",
+        "citations": [
+          "bbc-accounts"
+        ],
+        "heading": "What commercial activity contributes",
+        "id": "commercial-contribution"
+      },
+      {
+        "text": "Across all its activities, BBC Commercial reported £377 million in returns to the BBC in 2025/26. That comprised £197 million in cash dividends, £154 million in investment in programmes and £26 million in other returns.",
+        "citations": [
+          "bbc-accounts"
+        ]
+      },
+      {
+        "text": "The Foreign, Commonwealth and Development Office (FCDO) provided £137 million in World Service grant funding in 2025/26. It told Parliament the service provides accurate, impartial news internationally and helps counter disinformation. FCDO Minister Catherine West cited emergency information in places such as Gaza and Sudan and described the service as part of the UK’s soft power, building trust abroad through independent journalism. The government and BBC agree the service’s objectives and language coverage. The BBC retains editorial independence.",
+        "citations": [
+          "bbc-accounts",
+          "fcdo-world-service",
+          "world-service-funding-debate"
+        ],
+        "heading": "Why the Foreign Office funds the World Service",
+        "id": "grants-and-obligations"
+      },
+      {
+        "text": "The World Service also receives licence fee funding. The BBC’s public-service expenditure table separately identifies £190 million of licence fee collection costs and £98 million for its S4C obligation in 2025/26.",
+        "citations": [
+          "bbc-accounts",
+          "world-audit"
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "text": "The current Charter runs to the end of 2027. The Green Paper considered changing the scope of the licence and said a White Paper would follow in 2026. On 29 November, The Independent reported that ministers were looking at extending the licence to users of on-demand streaming services. The Green Paper separately ruled out replacing the licence fee with a levy on streaming-company revenues. GOV.UK still sets out the existing live-TV and iPlayer rules.",
+        "citations": [
+          "charter-review",
+          "streaming-report",
+          "licence-rules"
+        ],
+        "heading": "Which households could be brought in?",
+        "id": "streaming-proposal"
+      },
+      {
+        "scrutiny": [
+          "wider-licence"
+        ],
+        "collapseExchanges": "Read the Commons committee’s recommendation"
+      },
+      {
+        "text": "The BBC reported a savings task of £500 million by 2028. We’ll check which changes are announced, which are made and whether changes to hours, reach or availability show up in the regulator’s evidence. We’ll look for the World Service’s evidence about what happens to audiences when a broadcast ends.",
+        "citations": [
+          "bbc-accounts",
+          "ofcom-performance",
+          "world-audit"
+        ],
+        "heading": "Which services will change next?",
+        "id": "savings-follow-up"
+      }
+    ],
+    "sources": []
+  }
+}
