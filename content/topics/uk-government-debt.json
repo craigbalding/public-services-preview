@@ -1,0 +1,630 @@
+{
+  "id": "uk-government-debt",
+  "template": "topic-v7",
+  "title": "What does the UK owe, and what does it cost to carry?",
+  "category": "Public finances",
+  "scope": "United Kingdom · Public-sector debt and central-government financing",
+  "summary": "UK public-sector net debt was £3.06 trillion, or 95.8% of GDP, at the end of October 2026. That measure covers selected debts after deducting liquid assets. The Treasury’s wider accounts also value public-sector pensions, provisions and PFI liabilities, and include assets such as land and buildings. The cost of carrying the debt reaches the budget as bonds are issued, old debt is refinanced and inflation changes payments on index-linked gilts.",
+  "listingSummary": "UK public-sector debt was 95.8% of GDP in October 2026, and estimated ten-year gilt yields were above 5% in late November. What sits outside the headline debt figure, and when do higher borrowing costs reach the budget?",
+  "published": "2026-11-29",
+  "reviewed": "2026-11-29",
+  "citations": [
+    "ons-finances",
+    "wga",
+    "gilts",
+    "yield-curves"
+  ],
+  "searchTerms": [
+    "national debt",
+    "gilt yield",
+    "GDP",
+    "1976 IMF",
+    "off balance sheet",
+    "public sector pensions",
+    "PFI",
+    "public sector net financial liabilities"
+  ],
+  "sources": {
+    "ons-finances": {
+      "title": "Public sector finances, UK: October 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
+      "date": "2026-11-20",
+      "reference": "Main points, figures 3 and 6, balance-sheet comparison and release calendar. October estimates are provisional. The historical series is figure 6."
+    },
+    "wga": {
+      "title": "Whole of Government Accounts 2024–25",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/whole-of-government-accounts-2024-25/whole-of-government-accounts-2024-25",
+      "date": "2026-06-18",
+      "reference": "Sections 3.1 and 8.7, the reconciliation to net debt, Note 25 on pensions, Note 28 on PFI and the auditor’s certificate."
+    },
+    "dmr": {
+      "title": "Debt Management Report 2026–27",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/debt-management-report-2026-27/debt-management-report-2026-27",
+      "date": "2026-03-03",
+      "reference": "Sections 1 and 2 on objectives and financing policy, plus section 3 on financing arithmetic and gross and net funding."
+    },
+    "gilts": {
+      "title": "About gilts",
+      "publisher": "UK Debt Management Office",
+      "url": "https://www.dmo.gov.uk/responsibilities/gilt-market/about-gilts/",
+      "reference": "Conventional and index-linked gilts, coupons, maturities and payments linked to RPI. Checked 29 November 2026."
+    },
+    "yield-curves": {
+      "title": "UK government liability yield curves",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/statistics/yield-curves",
+      "reference": "UK nominal spot curve, GLC Nominal daily data workbook, maturities of 10 and 30 years on 26 November 2026. Historical monthly nominal spot curves support comparisons."
+    },
+    "auction-results": {
+      "title": "Results of gilt operations",
+      "publisher": "UK Debt Management Office",
+      "url": "https://www.dmo.gov.uk/data/gilt-market/results-of-gilt-operations/",
+      "reference": "Published results for auctions and other gilt operations. Use maturity, yield and bids relative to the amount offered."
+    },
+    "gdp-series": {
+      "title": "Gross Domestic Product: chained volume measures, seasonally adjusted (ABMI)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/abmi/pn2",
+      "reference": "Quarterly £ million values for 1996 Q3, 2000 Q3, 2022 Q3 and 2026 Q3. The comparison annualises the change across two equal four-year intervals."
+    },
+    "gdp-release": {
+      "title": "GDP first quarterly estimate, UK: July to September 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/julytoseptember2026",
+      "date": "2026-11-12",
+      "reference": "First estimate of 2026 Q3 GDP and revision information."
+    },
+    "wga-audit": {
+      "title": "Whole of Government Accounts 2024–25 audit",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/whole-of-government-accounts-2024-25/",
+      "date": "2026-06-18",
+      "reference": "Disclaimer of opinion and the effect of missing or unaudited component evidence."
+    },
+    "pfi-audit": {
+      "title": "PFI and PF2",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/pfi-and-pf2/",
+      "date": "2018-01-18",
+      "reference": "Part one, on the history of PFI and the different National Accounts and IFRS treatment, especially paragraphs 1.14–1.16 and footnotes 14–16."
+    },
+    "pfi-budget": {
+      "title": "Budget 2018",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/budget-2018-documents/budget-2018",
+      "date": "2018-10-29",
+      "reference": "Budget policy decisions, Private Finance II passage on ending new PF2 projects and managing existing contracts."
+    },
+    "imf-statement": {
+      "title": "International Monetary Fund",
+      "publisher": "House of Commons Hansard",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1976/dec/15/international-monetary-fund",
+      "date": "1976-12-15",
+      "reference": "Chancellor’s statement on the requested IMF standby arrangement and replenishing reserves."
+    },
+    "sterling-balances": {
+      "title": "Sterling Balances",
+      "publisher": "House of Commons Hansard",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1976/dec/15/sterling-balances",
+      "date": "1976-12-15",
+      "reference": "Chancellor’s statement on pressure on sterling and foreign support for reserves."
+    },
+    "obr-outlook": {
+      "title": "Economic and fiscal outlook, October 2026",
+      "publisher": "Office for Budget Responsibility",
+      "url": "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026",
+      "date": "2026-10-30",
+      "reference": "Summary risk on debt interest, spending table debt interest net of the Asset Purchase Facility, and paragraph 7.32 on rate sensitivity."
+    },
+    "initial-wga": {
+      "title": "Whole of Government Accounts, 2009 to 2010",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/whole-of-government-accounts-2009-to-2010",
+      "reference": "Full account, paragraph 2.5 and Note 31 on the first consolidated accounts and IFRIC 12 treatment of PFI assets and obligations."
+    },
+    "wga-audit-2021-22": {
+      "title": "Whole of Government Accounts 2021–22 audit",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/whole-of-government-accounts-2021-22/",
+      "date": "2024-03-27",
+      "reference": "Auditor’s certificate, qualified opinion on the financial statements."
+    },
+    "wga-audit-2022-23": {
+      "title": "Spending watchdog disclaims government’s accounts for the first time",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/press-releases/spending-watchdog-disclaims-governments-accounts-for-the-first-time/",
+      "date": "2024-11-26",
+      "reference": "First disclaimer of opinion, on the accounts for 2022/23."
+    },
+    "halligan-2025-calculation": {
+      "title": "February 2025 calculation of debt including wider liabilities",
+      "publisher": "Liam Halligan, X",
+      "url": "https://x.com/LiamHalligan/status/1889322089280143811",
+      "date": "2025-02-11",
+      "reference": "Halligan’s own summary of his 161% estimate, including the starting net debt and the three additions. Checked through X’s embedded post."
+    },
+    "halligan-2025-method": {
+      "title": "Halligan’s explanation of the three additions",
+      "publisher": "Liam Halligan, X",
+      "url": "https://x.com/LiamHalligan/status/1889322086750953865",
+      "date": "2025-02-11",
+      "reference": "The post starting ‘Yet, as tough as the fiscal outlook appears’. The full text identifies the 2023/24 starting point and credits Bob Lyddon for the APF estimate. Full text checked in a Thread Reader archive, with the post and the numerical summary cross-checked against X’s embeds."
+    },
+    "lyddon-apf": {
+      "title": "Bob Lyddon’s January 2025 paper on the Bank of England and net debt",
+      "publisher": "Lyddon Consulting Services",
+      "url": "https://www.lyddonconsulting.com/wp-content/uploads/2025/01/ONS-should-add-BoE-to-national-debt-final-26jan25.pdf",
+      "date": "2025-01-26",
+      "reference": "Section 12, pages 28–30. A gilt valuation model gives £179.1 billion for October 2024 under its initial assumptions. The paper discusses alternative assumptions and reports the APF’s 2024 indemnity balance."
+    },
+    "ons-debt-tables": {
+      "title": "Public sector finances tables 1 to 10 (Appendix A)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/publicsectorfinancesappendixatables110",
+      "date": "2026-11-20",
+      "reference": "November 2026 workbook. PSA1 gives net debt and its 93.0% ratio at March 2026. PSA9A gives the £84.990 billion contribution of APF gilt holdings to headline net debt at the same date. Note 2 describes the 12-month centred GDP denominator."
+    },
+    "ons-wider-liabilities": {
+      "title": "Government Finance Statistics framework in the public sector finances (Appendix E)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/internationalmonetaryfundsgovernmentfinancestatisticsframeworkinthepublicsectorfinancesappendixe",
+      "date": "2026-11-20",
+      "reference": "November 2026 workbook, Apr 2025 to Mar 2026 row. PSND ex Rec gives £2,916.811 billion for headline net debt and £17.486 billion for extra public-private partnerships. PSNFL ex REC gives £1,364.357 billion for unfunded pensions."
+    },
+    "apf-accounts": {
+      "title": "Asset Purchase Facility Annual Report 2025/26",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/asset-purchase-facility/2026/2025-26",
+      "date": "2026-06-25",
+      "reference": "Pages 11–12 and note 5. At 28 February 2026 the gilts still held had an initial purchase price of £529.1 billion and a market value of £382.080 billion. The difference was about £147 billion."
+    }
+  },
+  "actors": {
+    "hm-treasury": {
+      "role": "Sets the financing remit and publishes the consolidated Whole of Government Accounts.",
+      "citations": [
+        "dmr",
+        "wga"
+      ]
+    },
+    "debt-management-office": {
+      "role": "Issues gilts and Treasury bills and manages central government’s financing and cash needs.",
+      "citations": [
+        "dmr",
+        "gilts"
+      ]
+    },
+    "gilt-investors": {
+      "role": "Buy government bonds and receive the payments specified for each gilt.",
+      "citations": [
+        "gilts"
+      ]
+    },
+    "office-for-national-statistics": {
+      "role": "Publishes monthly borrowing, debt, interest and wider balance-sheet measures.",
+      "citations": [
+        "ons-finances"
+      ]
+    },
+    "national-audit-office": {
+      "role": "Audits the Whole of Government Accounts on behalf of the Comptroller and Auditor General.",
+      "citations": [
+        "wga-audit"
+      ]
+    }
+  },
+  "visuals": {
+    "journey": {
+      "title": "From the funding requirement to the debt and interest figures",
+      "steps": [
+        {
+          "id": "set-remit",
+          "label": "Work out how much cash government needs",
+          "actors": [
+            "hm-treasury"
+          ],
+          "text": "Start with the expected cash requirement and add debt that matures and needs paying off. The Treasury uses the Office for Budget Responsibility’s cash forecasts to set a financing remit. The monthly borrowing figure covers the gap between public sector income and spending on a different accounting basis.",
+          "citations": [
+            "dmr",
+            "ons-finances"
+          ]
+        },
+        {
+          "id": "issue",
+          "label": "Issue and refinance debt",
+          "actors": [
+            "debt-management-office",
+            "gilt-investors"
+          ],
+          "text": "A gilt is a UK government bond. The Debt Management Office sells gilts at different maturities and also uses Treasury bills. Investors bid at auctions or buy through other issuance methods. The mix of maturities spreads decisions about when to refinance.",
+          "citations": [
+            "dmr",
+            "gilts",
+            "auction-results"
+          ]
+        },
+        {
+          "id": "service",
+          "label": "Pay interest and repay maturing gilts",
+          "actors": [
+            "hm-treasury",
+            "gilt-investors"
+          ],
+          "text": "Conventional gilts pay a fixed coupon and repay the face value at maturity. Payments on index-linked gilts move with the Retail Prices Index. New borrowing and replacement debt are priced in current market conditions.",
+          "citations": [
+            "gilts",
+            "dmr",
+            "ons-finances"
+          ]
+        },
+        {
+          "id": "count",
+          "label": "Publish different accounts of what is owed",
+          "actors": [
+            "office-for-national-statistics",
+            "hm-treasury",
+            "national-audit-office"
+          ],
+          "text": "The ONS monthly net debt measure deducts liquid assets from selected liabilities. The Treasury’s annual Whole of Government Accounts cover more of what government owns and owes. The different coverage and valuation rules mean the measures answer different questions.",
+          "citations": [
+            "ons-finances",
+            "wga",
+            "wga-audit"
+          ]
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "headline-debt": {
+      "label": "Public-sector net debt relative to GDP",
+      "percentage": 95.8,
+      "population": "United Kingdom public sector, excluding public sector banks",
+      "period": "End of October 2026",
+      "type": "ONS provisional estimate",
+      "basis": "£3.058 trillion net debt on the ONS headline measure in the November release.",
+      "citations": [
+        "ons-finances"
+      ]
+    },
+    "ten-year-yield": {
+      "label": "Ten-year nominal gilt spot rate",
+      "percentage": 5.14,
+      "population": "UK government nominal spot curve, ten-year maturity",
+      "period": "26 November 2026",
+      "type": "Bank of England curve estimate",
+      "basis": "Annualised estimate for that maturity. The same day’s thirty-year estimate was 5.64%.",
+      "citations": [
+        "yield-curves"
+      ]
+    }
+  },
+  "charts": {
+    "debt-history": {
+      "title": "UK net debt relative to GDP rose sharply after 2007 and in the pandemic",
+      "type": "trend",
+      "data": "uk-public-sector-debt-history.json",
+      "description": "March year-ends from 1976 and a separate provisional October 2026 observation in the same ONS release. Values are percentages of GDP.",
+      "citations": [
+        "ons-finances"
+      ]
+    },
+    "accounts-comparison": {
+      "title": "Halligan’s debt calculation with newer figures",
+      "type": "debt-bridge",
+      "data": "uk-debt-halligan-comparison.json",
+      "description": "Halligan used 2023/24 headline debt in his February 2025 calculation. The update uses March 2026 ONS figures for debt, private finance and pensions, and February 2026 Bank of England figures for the APF. Bar lengths show each total as a share of GDP.",
+      "note": "The updated total may count some APF exposure twice. It adds £147bn for the gap between the Bank’s purchase cost and the gilts’ market value. March headline debt already includes £85bn based on purchase cost and repayment value. The £17.5bn covers public-private partnerships outside headline debt, as measured by the ONS. Halligan’s post gives no basis for his £94bn figure. The updated ratio is approximate and totals use the underlying figures.",
+      "citations": [
+        "halligan-2025-calculation",
+        "lyddon-apf",
+        "ons-debt-tables",
+        "ons-wider-liabilities",
+        "apf-accounts"
+      ]
+    },
+    "ten-year-rate": {
+      "title": "Estimated ten-year nominal gilt rates rose from below 1% to above 5%",
+      "type": "trend",
+      "data": "uk-ten-year-gilt-spot-rate.json",
+      "description": "Bank of England ten-year nominal spot curve estimates, selected quarter-end dates and the latest daily observation. Rates are shown in percent.",
+      "note": "Month-end snapshots miss daily peaks. The last point is a daily reading on 26 November 2026.",
+      "citations": [
+        "yield-curves"
+      ]
+    }
+  },
+  "issues": {
+    "debt-and-growth": {
+      "step": {
+        "visual": "journey",
+        "id": "set-remit"
+      },
+      "title": "Persistent borrowing adds debt, and the growth of the economy matters",
+      "text": "Net debt rose from 35.1% of GDP in March 2007 to 64.4% in March 2010 and 95.2% in March 2021. The ONS estimates that borrowing was between 4% and 5% of GDP in completed financial years since the pandemic period. A smaller borrowing gap can still add to the amount outstanding.",
+      "citations": [
+        "ons-finances"
+      ],
+      "metrics": [
+        "headline-debt"
+      ],
+      "charts": [
+        "debt-history"
+      ],
+      "consequences": [
+        {
+          "text": "Nominal GDP is the denominator. If debt grows faster than the cash value of the economy, the ratio rises. Persistent borrowing also adds to what government needs to finance alongside debt coming due.",
+          "citations": [
+            "ons-finances",
+            "dmr"
+          ]
+        }
+      ],
+      "measure": "We’ll track the annual deficit, the stock of net debt and nominal GDP together, and check whether changes persist after revisions."
+    },
+    "financing-cost": {
+      "step": {
+        "visual": "journey",
+        "id": "service"
+      },
+      "title": "Higher market yields reach the budget as debt is issued and refinanced",
+      "text": "On 26 November 2026 the Bank of England’s ten-year nominal spot estimate was 5.14% and its thirty-year estimate was 5.64%. The ten-year estimate was 5.40% at the end of September. These are market estimates for particular maturities. The price of newly issued debt and interest payable on debt issued in earlier years are separate measures.",
+      "citations": [
+        "yield-curves",
+        "gilts",
+        "dmr",
+        "obr-outlook"
+      ],
+      "metrics": [
+        "ten-year-yield"
+      ],
+      "consequences": [
+        {
+          "text": "The ONS provisionally recorded £11.2 billion in central government debt interest payable in October 2026. The inflation-related uplift on index-linked gilts accounted for £4.2 billion of that month’s total. Annual interest gives a better view of what is competing with other spending in the budget.",
+          "citations": [
+            "ons-finances"
+          ]
+        }
+      ],
+      "evidenceGap": "The yield curve shows estimates at different terms. An auction shows the terms and demand at one sale. The OBR’s October outlook linked changes in the forecast to higher energy prices, inflation and interest rates. Interpreting a UK announcement’s effect also takes evidence on what happened to comparable yields abroad.",
+      "measure": "We’ll check same-maturity yields, auctions, what matures and the interest bill over a full year as a share of revenue.",
+      "charts": [
+        "ten-year-rate"
+      ]
+    },
+    "outside-headline": {
+      "step": {
+        "visual": "journey",
+        "id": "count"
+      },
+      "title": "Some future obligations sit elsewhere in the accounts",
+      "text": "In February 2025, economics journalist Liam Halligan argued that the headline figure left out ‘additional liabilities under three headings’. He used Bob Lyddon’s estimate of losses on gilts held by the Bank of England’s Asset Purchase Facility (APF). He also added obligations under the Private Finance Initiative (PFI) and the estimated cost of unfunded public-sector pensions. The chart puts his calculation alongside an update using published official figures.",
+      "citations": [
+        "halligan-2025-method",
+        "lyddon-apf"
+      ],
+      "charts": [
+        "accounts-comparison"
+      ],
+      "consequences": [
+        {
+          "text": "Pension benefits and payments on long-term contracts can still come due even when the obligation sits outside the headline measure. Assets such as land and buildings also enter the wider accounts. Some assets deliver services and would be difficult to realise as cash for those payments.",
+          "citations": [
+            "wga",
+            "pfi-audit"
+          ]
+        }
+      ],
+      "measure": "We’ll track how changes in reported assets and liabilities affect the annual reconciliation."
+    }
+  },
+  "scrutiny": {
+    "audit-coverage": {
+      "step": {
+        "visual": "journey",
+        "id": "count"
+      },
+      "question": "Is the audit evidence improving?",
+      "answer": "Across the Whole of Government Accounts, the number of bodies missing from the accounts fell from 201 in 2023/24 to 145 in 2024/25. Over the same period, the number included using unaudited figures rose from 280 to 338.",
+      "record": "wga-audit",
+      "citations": [
+        "wga-audit",
+        "wga"
+      ],
+      "watch": "We’ll check how many bodies submit audited figures for the next set of accounts and whether the auditor can give an opinion."
+    }
+  },
+  "sections": {
+    "at-a-glance": [
+      {
+        "takeaways": [
+          {
+            "label": "What the headline measures",
+            "text": "The UK owed £3.06 trillion on the public-sector net debt measure at the end of October 2026. This offsets selected debts with liquid assets.",
+            "citations": [
+              "ons-finances"
+            ]
+          },
+          {
+            "label": "What the wider accounts show",
+            "text": "The Treasury separately records public-sector pension liabilities, provisions and private finance contracts, alongside a wider set of assets. The accounting boundary matters to any comparison.",
+            "citations": [
+              "wga"
+            ]
+          },
+          {
+            "label": "What we’re tracking",
+            "text": "We’re following the growth of debt relative to GDP, the cost of new borrowing and how much interest the government ultimately pays.",
+            "citations": [
+              "ons-finances",
+              "dmr",
+              "yield-curves"
+            ]
+          }
+        ]
+      }
+    ],
+    "how-it-works": [
+      {
+        "visual": "journey"
+      },
+      {
+        "details": {
+          "title": "Who sets, finances and checks the figures",
+          "blocks": [
+            {
+              "actors": [
+                "hm-treasury",
+                "debt-management-office",
+                "gilt-investors",
+                "office-for-national-statistics",
+                "national-audit-office"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "what-needs-fixing": [
+      {
+        "issues": [
+          "debt-and-growth",
+          "financing-cost",
+          "outside-headline"
+        ]
+      },
+      {
+        "heading": "Is an audit disclaimer normal?",
+        "id": "audit-history",
+        "text": "The 2024/25 Whole of Government Accounts received the third disclaimer of opinion in their 16-year history. All three came in succession, starting in 2022/23. A disclaimer means the auditor could not obtain enough evidence to give an opinion on the accounts as a whole. In 2021/22, the auditor gave a qualified opinion, meaning they were able to give an opinion subject to specific exceptions.",
+        "citations": [
+          "wga",
+          "wga-audit-2022-23",
+          "wga-audit-2021-22"
+        ]
+      },
+      {
+        "text": "The backlog in English council audits was the main reason. Of the 408 English local authorities expected to provide audited figures for 2024/25, only 21 were included on that basis. Another 280 supplied figures that were still unaudited when the Treasury compiled the accounts, and 107 supplied no figures. Parliament therefore lacks audit assurance on the wider accounts as a whole. The 95.8% headline debt figure comes from the separate ONS monthly series.",
+        "citations": [
+          "wga-audit",
+          "wga",
+          "ons-finances"
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "text": "Using the same ONS real GDP series, the economy grew at an annualised 3.9% over the four years to the third quarter of 2000 and 1.2% over the four years to the third quarter of 2026. These are compound rates between the endpoints of two selected periods. The latest quarter is a first estimate. Real growth measures output after allowing for inflation. The denominator for the debt ratio is GDP in current prices.",
+        "citations": [
+          "gdp-series",
+          "gdp-release",
+          "ons-finances"
+        ],
+        "heading": "How the pace of growth changed",
+        "id": "growth-comparison"
+      },
+      {
+        "text": "The ONS has another monthly measure called public sector net financial liabilities. It includes more financial assets and liabilities than net debt. In October 2026 it was 84.5% of GDP because the additional assets more than offset the additional liabilities. The Treasury’s annual accounts use a different basis again and include non-financial assets such as land and buildings. At March 2025 they recorded about £2.55 trillion in net liabilities, or 87% of GDP using the Treasury’s GDP figure for that year.",
+        "citations": [
+          "ons-finances",
+          "wga"
+        ],
+        "heading": "Why a wider measure can give a lower number",
+        "id": "wider-measures"
+      },
+      {
+        "text": "ONS historical data put March 1976 net debt at 49.4% of GDP. That December the Chancellor told Parliament the government had sought an IMF standby arrangement and described action to replenish foreign-exchange reserves and ease pressure on sterling. That episode points to evidence about the ability to raise finance and the currency as well as the level of debt. Today’s yield curve is one part of that evidence.",
+        "citations": [
+          "ons-finances",
+          "imf-statement",
+          "sterling-balances",
+          "yield-curves"
+        ],
+        "heading": "What the 1976 IMF comparison can tell us",
+        "id": "imf-comparison"
+      }
+    ],
+    "cost-and-funding": [
+      {
+        "text": "Interest is an expenditure of government. The ONS figures for central government interest payable add up to about £102 billion in the 12 months to October 2026, using the rounded monthly values in figure 3. This includes inflation uplifts on index-linked gilts. Refinancing a maturing bond replaces principal that has to be repaid and can change the rate paid thereafter.",
+        "citations": [
+          "dmr",
+          "gilts",
+          "ons-finances"
+        ],
+        "heading": "How a higher yield turns into an interest bill",
+        "id": "interest-bill"
+      },
+      {
+        "heading": "What the forecast says about pressure on the budget",
+        "id": "forecast-interest",
+        "text": "On its public-sector measure, after accounting for the Bank of England’s Asset Purchase Facility, the OBR recorded £109 billion of debt interest in 2025/26. In October 2026 it forecast £160 billion for 2031/32. It estimated a one-percentage-point change in gilt yields and expected Bank Rate across the forecast could change the medium-term current budget deficit by £16 billion. Those figures depend on the forecast and its assumptions.",
+        "citations": [
+          "obr-outlook"
+        ]
+      },
+      {
+        "text": "In 1992 the use of private finance was extended to more sectors under the Private Finance Initiative (PFI). A contractor financed and provided assets and services, with public bodies paying over the contract. The first Whole of Government Accounts, for 2009/10, already applied a financial reporting test of control to PFI assets and liabilities. The accounts recorded £28.1 billion of PFI liabilities at March 2010 as the present value of capital payments on recognised contracts. In 2018 the National Audit Office found most PFI debt was outside the National Accounts balance sheet. It found nearly all PFI assets were on departmental balance sheets under financial reporting rules. The 2018 Budget ended the use of its successor, PF2, for new projects. Payments on existing contracts continued.",
+        "citations": [
+          "pfi-audit",
+          "pfi-budget",
+          "wga",
+          "initial-wga"
+        ],
+        "heading": "How private finance contracts were treated",
+        "id": "pfi-timeline"
+      },
+      {
+        "details": {
+          "title": "Which pension and contract figures are in the Treasury accounts?",
+          "blocks": [
+            {
+              "text": "The reconciliation’s pension line covers public-sector pension schemes, including benefits earned in public service. State Pension payments generally count as spending when people become entitled to them. Future State Pension commitments are outside the main balance sheet. To value the public-sector pension liability, the Treasury uses a discount rate to turn future cash payments into a figure in today’s terms. Its wider net liabilities fell from 161.4% of GDP in 2021/22 to 90.7% in 2022/23. The Treasury says most of that change reflected lower valuations after discount rates changed.",
+              "citations": [
+                "wga"
+              ]
+            },
+            {
+              "text": "The Treasury describes some service concession contracts kept outside its own statement of financial position under IFRIC 12, where the contractor was judged to have greater control over use of the asset. Its notes record such commitments. The £34 billion in the reconciliation is the published PFI liability adjustment. The figures therefore depend on which accounting boundary and measurement basis is being used.",
+              "citations": [
+                "wga",
+                "pfi-audit"
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "whats-changing": [
+      {
+        "text": "The next ONS public sector finances release is scheduled for 22 December 2026. We’ll check changes to the debt, borrowing and interest figures and record material revisions to earlier months.",
+        "citations": [
+          "ons-finances"
+        ],
+        "heading": "How much debt and interest are recorded next?",
+        "id": "next-finances-release"
+      },
+      {
+        "text": "The Debt Management Office publishes results for its gilt operations. We’ll look at yields by maturity, the volume sold and bids at auction, alongside the Bank of England’s market curve and the Treasury’s financing remit. This will help show how conditions at issuance change and how they feed into interest costs. We’ll compare the outturn with the OBR’s October outlook when the forecast is updated.",
+        "citations": [
+          "auction-results",
+          "yield-curves",
+          "dmr",
+          "obr-outlook"
+        ],
+        "heading": "What buyers are paying for government debt",
+        "id": "market-follow-up"
+      },
+      {
+        "scrutiny": [
+          "audit-coverage"
+        ],
+        "collapseExchanges": "Read the auditor’s finding"
+      }
+    ],
+    "sources": []
+  }
+}

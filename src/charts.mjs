@@ -26,6 +26,42 @@ export function renderBars(chart, data) {
     ${chart.details ? `<details class="chart-details"><summary>Breakdown by order type</summary>${table}</details>` : table}`;
 }
 
+export function renderDebtBridge(chart, { components, estimates }) {
+  requireCondition(Array.isArray(components) && components.length > 0 && components.length <= 4 &&
+    components.every(label => typeof label === 'string' && label.trim()) &&
+    Array.isArray(estimates) && estimates.length === 2, `${chart.data}: invalid debt comparison`);
+  const money = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 });
+  const shares = new Intl.NumberFormat('en-GB', { style: 'percent', maximumFractionDigits: 0 });
+  const columns = estimates.map(({ label, amounts, startingPercent }) => {
+    requireCondition(typeof label === 'string' && label.trim() &&
+      Array.isArray(amounts) && amounts.length === components.length && amounts[0] > 0 &&
+      amounts.every(amount => Number.isFinite(amount) && amount >= 0) &&
+      Number.isFinite(startingPercent) && startingPercent > 0, `${chart.data}: invalid debt estimate`);
+    const total = amounts.reduce((sum, amount) => sum + amount, 0);
+    const share = total / amounts[0] * startingPercent / 100;
+    return { label, amounts, total, startingShare: startingPercent / 100, share };
+  });
+  const scale = Math.max(...columns.map(column => column.share));
+  const bars = columns.map(({ label, amounts, total, share }) => `<div class="debt-bridge-result">
+    <div><span>${escape(label)}</span><strong>${shares.format(share)} <small>of GDP</small></strong></div>
+    <div class="debt-bridge-track"><div class="status-bar" style="width:${100 * share / scale}%">
+      ${amounts.map((amount, index) => `<span class="status-fill stage-${index}" style="flex:${amount / total} 1 0"></span>`).join('')}
+    </div></div>
+  </div>`).join('');
+  const cells = values => values.map(value => `<td>${money.format(value)}</td>`).join('');
+  const rows = components.map((label, index) => `<tr>
+    <th scope="row"><span class="debt-bridge-key stage-${index}" aria-hidden="true"></span>${escape(label)}</th>
+    ${cells(columns.map(column => column.amounts[index]))}
+  </tr>`).join('');
+  return `<div class="debt-bridge-bars" aria-hidden="true">${bars}</div>
+    <table class="debt-bridge-table" aria-label="${escape(chart.title)}">
+      <thead><tr><th scope="col">£ billion</th>${columns.map(column => `<th scope="col">${escape(column.label)}</th>`).join('')}</tr></thead>
+      <tbody>${rows}<tr><th scope="row">Starting share of GDP</th>${columns.map(column => `<td>${shares.format(column.startingShare)}</td>`).join('')}</tr></tbody>
+      <tfoot><tr><th scope="row">Total</th>${cells(columns.map(column => column.total))}</tr>
+        <tr><th scope="row">Share of GDP</th>${columns.map(column => `<td>${shares.format(column.share)}</td>`).join('')}</tr></tfoot>
+    </table>`;
+}
+
 export function renderStatus(chart, data) {
   const { stages, groups } = data;
   requireCondition(Array.isArray(stages) && stages.length >= 2 && stages.length <= 4 &&

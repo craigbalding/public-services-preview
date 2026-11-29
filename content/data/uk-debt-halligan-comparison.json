@@ -1,0 +1,20 @@
+{
+  "components": [
+    "Starting net debt",
+    "Bank of England APF",
+    "Private finance contracts",
+    "Unfunded public-sector pensions"
+  ],
+  "estimates": [
+    {
+      "label": "Halligan, Feb 2025",
+      "amounts": [2674, 179, 94, 1442],
+      "startingPercent": 98
+    },
+    {
+      "label": "Illustrative update",
+      "amounts": [2916.811, 147, 17.486, 1364.357],
+      "startingPercent": 93
+    }
+  ]
+}

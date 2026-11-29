@@ -1,7 +1,7 @@
 import { copyFile, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { renderBars, renderStatus, renderTrend } from './charts.mjs';
+import { renderBars, renderDebtBridge, renderStatus, renderTrend } from './charts.mjs';
 import { dateLabel, escape, number, requireCondition } from './html.mjs';
 import { imageHeight, imageWidth, prepareHomeShare, prepareTopicShare } from './share-cards.mjs';
 import { shareControl } from './share-controls.mjs';
@@ -74,7 +74,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=8">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=9">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -429,6 +429,9 @@ async function renderTopic(topic, topicsById, share) {
         break;
       case 'status':
         body = renderStatus(chart, data);
+        break;
+      case 'debt-bridge':
+        body = renderDebtBridge(chart, data);
         break;
       case 'trend':
         body = renderTrend(chart, data, citations);

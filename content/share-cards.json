@@ -184,6 +184,16 @@
     "answerAt": "step-hazard-response--assess-risk",
     "image": "housing.jpg"
   },
+  "uk-government-debt": {
+    "fact": "95.8%",
+    "label": "UK public-sector net debt as a share of GDP",
+    "scope": "UK",
+    "period": "October 2026 · provisional",
+    "source": "ons-finances",
+    "credit": "ONS",
+    "question": "What sits outside headline debt?",
+    "answerAt": "finding-outside-headline"
+  },
   "unpaid-child-maintenance": {
     "fact": "77%",
     "label": "of parents due to pay child maintenance through Collect and Pay paid something",

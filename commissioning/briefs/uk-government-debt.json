@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "id": "uk-government-debt",
+  "topic": "uk-government-debt",
+  "kind": "new",
+  "status": "complete",
+  "commissionedOn": "2026-11-29",
+  "checkedOn": "2026-11-29",
+  "title": "What does the UK owe, and what does it cost to carry?",
+  "category": "Public finances",
+  "scope": "United Kingdom public-sector debt, central-government gilt financing and Treasury accounts",
+  "reader": "A reader comparing national debt headlines who wants to know what is counted, how financing costs reach the budget and what the 1976 analogy establishes.",
+  "primaryAngle": "Follow annual borrowing into the stock of debt, financing at gilt auctions and the interest bill, then reconcile the headline debt with wider recorded obligations on one date.",
+  "secondaryAngle": "Trace long-run debt and real growth, explain why market yields and debt service can diverge, and compare evidence of financing stress with the historical sterling and reserves problem.",
+  "lastingValue": "Gives readers a repeatable method for checking monthly debt releases, interest costs and competing claims about public liabilities.",
+  "signals": [
+    {
+      "kind": "recurring-need",
+      "observedOn": "2026-11-29",
+      "detail": "A reader asked what sits outside the headline debt figure. Halligan’s February 2025 calculation gives a worked example of how choosing wider liabilities changes the ratio.",
+      "sources": [
+        "halligan-2025-calculation"
+      ]
+    },
+    {
+      "kind": "release",
+      "observedOn": "2026-11-29",
+      "detail": "The 20 November ONS release puts October headline net debt at 95.8% of GDP and the wider net financial liability measure at 84.5%.",
+      "sources": [
+        "ons-finances"
+      ]
+    },
+    {
+      "kind": "scrutiny",
+      "observedOn": "2026-11-29",
+      "detail": "The Comptroller and Auditor General disclaimed an opinion on the 2024/25 Whole of Government Accounts. Check what the audit limits for comparisons.",
+      "sources": [
+        "wga-audit"
+      ]
+    },
+    {
+      "kind": "release",
+      "observedOn": "2026-11-29",
+      "detail": "The Bank of England nominal curve report shows 10-year and 30-year rates above 5% on 26 November.",
+      "sources": [
+        "yield-curves"
+      ]
+    }
+  ],
+  "sources": {
+    "debt-management": {
+      "title": "Debt management report 2026–27",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/debt-management-report-2026-27/debt-management-report-2026-27",
+      "role": "process",
+      "locator": "Objectives, financing arithmetic and remit. Check any later revision before relying on an issuance plan.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "ons-finances": {
+      "title": "Public sector finances, UK: October 2026",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/bulletins/publicsectorfinances/october2026",
+      "role": "delivery",
+      "locator": "Figures 3 and 6, table on balance-sheet measures and the 22 December release date. Check revisions and calendar basis.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "wga": {
+      "title": "Whole of Government Accounts 2024–25",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/whole-of-government-accounts-2024-25/whole-of-government-accounts-2024-25",
+      "role": "cost",
+      "locator": "Section 8.7 reconciles National Accounts net debt to accounting net liabilities. Use same-period GDP and check pension, provisions and service concession notes.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "wga-audit": {
+      "title": "Whole of Government Accounts 2024–25",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/whole-of-government-accounts-2024-25/",
+      "role": "scrutiny",
+      "locator": "Audit disclaimer and its evidence and coverage limits.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "yield-curves": {
+      "title": "UK government liability yield curves",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/statistics/yield-curves",
+      "role": "delivery",
+      "locator": "Latest data archive, GLC Nominal daily workbook, 4. spot curve, 26 November row.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "hansard-imf": {
+      "title": "International Monetary Fund",
+      "publisher": "House of Commons Hansard",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1976/dec/15/international-monetary-fund",
+      "role": "process",
+      "locator": "15 December 1976 statement on the standby arrangement, repayment of short-term credits and foreign-exchange reserves.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "halligan-2025-calculation": {
+      "title": "February 2025 calculation of debt including wider liabilities",
+      "publisher": "Liam Halligan, X",
+      "url": "https://x.com/LiamHalligan/status/1889322089280143811",
+      "role": "signal",
+      "locator": "Halligan’s summary of his 161% estimate, including the starting net debt and three additions. Checked through X’s embedded post.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "ons-wider-liabilities": {
+      "title": "Government Finance Statistics framework in the public sector finances (Appendix E)",
+      "publisher": "Office for National Statistics",
+      "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/datasets/internationalmonetaryfundsgovernmentfinancestatisticsframeworkinthepublicsectorfinancesappendixe",
+      "role": "delivery",
+      "locator": "November 2026 workbook, March 2026 public-private partnership and unfunded pension additions in PSND ex Rec and PSNFL ex REC.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "apf-accounts": {
+      "title": "Asset Purchase Facility Annual Report 2025/26",
+      "publisher": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/asset-purchase-facility/2026/2025-26",
+      "role": "cost",
+      "locator": "Pages 11–12 and note 5 for the original purchase cost and market value of the holdings at February 2026.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "obr-outlook": {
+      "title": "Economic and fiscal outlook, October 2026",
+      "publisher": "Office for Budget Responsibility",
+      "url": "https://www.gov.uk/government/publications/october-2026-economic-and-fiscal-outlook/economic-and-fiscal-outlook-october-2026",
+      "role": "cost",
+      "locator": "Summary risk on debt interest, spending table debt interest net of the Asset Purchase Facility, and paragraph 7.32 on rate sensitivity.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    }
+  },
+  "ratings": {
+    "usefulness": {
+      "level": "high",
+      "reason": "Explains why different debt measures answer different questions and how market financing affects budgets."
+    },
+    "urgency": {
+      "level": "high",
+      "reason": "The November public finances release and late-November gilt yields above 5% make the cost of carrying the debt timely. The next public finances release is due on 22 December."
+    },
+    "coverage": {
+      "level": "high",
+      "reason": "Adds national public financing, currently absent from the catalogue."
+    },
+    "evidence": {
+      "level": "high",
+      "reason": "Published debt series, financing remit, nominal yields, accounting reconciliation and audit records support the guide."
+    }
+  },
+  "evidenceGap": "Halligan gives no basis for his £94bn private finance figure. The updated illustration uses the published ONS estimate of public-private partnerships outside headline net debt and a valuation gap for the Bank’s holdings that may overlap with APF amounts already counted. The Treasury’s wider accounts carry an audit disclaimer. Current yields alone cannot establish the purpose or likelihood of an IMF programme.",
+  "draftingChecks": [
+    "Use consistent periods and distinguish provisional monthly from historical year-end observations. Compare real GDP over equal windows, and explain nominal growth and debt dynamics separately.",
+    "Show Halligan’s February 2025 calculation of 161% beside an update using the latest annual ONS figures and the Bank’s published February 2026 valuations. Label the different private finance basis and possible APF overlap. Keep the Treasury’s published net-liability figure on its own date and basis.",
+    "Verify the 5% rate from the curve with a date and maturity, and distinguish it from borrowing costs as the stock refinances. Compare the 1976 external funding conditions with measurable current signals."
+  ],
+  "nextCheck": {
+    "when": "2026-12-22",
+    "what": "Check November ONS public finances, including the latest debt denominator, borrowing and interest revision. Check the DMO’s gilt operation results and any Treasury remit update."
+  },
+  "decisionReason": "Published following editorial approval on 29 November 2026. The final guide includes Halligan’s calculation with a sourced update, the limits of the updated sum, and the audit history behind the Whole of Government Accounts disclaimer."
+}

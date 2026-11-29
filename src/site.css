@@ -171,6 +171,19 @@ section[id], li[id], h3[id], .metric[id], .finding[id], figure[id], .article-det
 .status-label { line-height: 1.25; }
 .status-label .status-fill { display: inline-block; height: .65rem; width: .65rem; margin-right: .32rem; border-radius: .12rem; }
 .status-value strong { color: var(--ink); }
+.debt-bridge-bars { display: grid; gap: .65rem; margin-block: .95rem; }
+.debt-bridge-result > div:first-child { display: flex; justify-content: space-between; align-items: baseline; gap: .4rem; }
+.debt-bridge-result strong { font-size: 1.24rem; white-space: nowrap; }
+.debt-bridge-result small { font-size: .82rem; font-weight: 500; }
+.debt-bridge-track { background: #e9eee8; border-radius: .18rem; }
+.debt-bridge-track .status-bar { margin: .2rem 0 0; }
+.debt-bridge-table th { width: auto; }
+.debt-bridge-table thead { border-bottom: 1px solid var(--line); }
+.debt-bridge-table thead th { vertical-align: bottom; }
+.debt-bridge-table thead th:not(:first-child), .debt-bridge-table td { text-align: right; padding-left: .45rem; font-variant-numeric: tabular-nums; }
+.chart .debt-bridge-table td:last-child { width: auto; }
+.debt-bridge-table tfoot { border-top: 1px solid var(--line); font-weight: 670; }
+.debt-bridge-key { display: inline-block; width: .56rem; height: .56rem; margin-right: .35rem; border-radius: .09rem; }
 .chart-legend { display: flex; flex-wrap: wrap; gap: .28rem 1rem; margin-top: .85rem; color: var(--muted); font-size: .84rem; }
 .trend-key { display: inline-block; width: 1rem; height: .62rem; vertical-align: baseline; margin-right: .35rem; border-bottom: 2px solid currentColor; }
 .trend-earlier { color: #50718b; }
