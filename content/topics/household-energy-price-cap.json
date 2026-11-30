@@ -1,5 +1,6 @@
 {
   "id": "household-energy-price-cap",
+  "explorer": "energy",
   "template": "topic-v7",
   "systemMap": "household-energy-price-cap.json",
   "title": "What pushed the energy price cap up after the government took costs off bills?",

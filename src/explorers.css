@@ -1,0 +1,79 @@
+.explorer {
+  --ex-green: #175845;
+  --ex-copper: #a36848;
+  --ex-blue: #537b90;
+  --ex-lilac: #88708c;
+  margin-block: 1.8rem 2rem;
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid #b8cbbd;
+  border-top: 4px solid var(--green);
+  border-radius: .3rem;
+  background: #fcfcf8;
+  scroll-margin-top: 1rem;
+  font-size: .94rem;
+}
+.explorer *, .explorer *::before, .explorer *::after { box-sizing: border-box; }
+.explorer [hidden] { display: none !important; }
+.explorer-eyebrow { color: var(--green); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; font-weight: 750; }
+.article-section .explorer-header :is(h2, h3) { margin: .35rem 0 .65rem; font: 400 clamp(1.8rem, 4vw, 2.3rem)/1.12 var(--display); letter-spacing: -.025em; }
+.article-section .explorer-visual h3 { margin: .2rem 0 .65rem; font: 650 1rem/1.3 var(--sans); letter-spacing: 0; }
+.explorer h4 { margin: 0 0 .55rem; font-size: .96rem; line-height: 1.35; }
+.explorer-intro { color: var(--muted); max-width: 62ch; font-size: .96rem; }
+.explorer-toolbar { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem 1rem; margin-block: 1.3rem 1rem; padding-block: 1rem; border-block: 1px solid var(--line); }
+.explorer-toolbar label, .explorer-preset label { display: block; font-size: .8rem; font-weight: 650; margin-bottom: .25rem; }
+.explorer select { max-width: 100%; min-height: 2.6rem; padding: .45rem 2rem .45rem .65rem; border: 1px solid #9bb1a2; border-radius: .22rem; background: white; color: var(--ink); font: inherit; }
+.explorer-preset { min-width: 0; flex: 1 1 15rem; }
+.explorer-preset select { width: 100%; }
+.explorer-status { display: inline-block; padding: .3rem .55rem; border-radius: .2rem; background: var(--light-green); color: var(--green); font-size: .77rem; font-weight: 650; }
+.explorer-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 1.4rem; align-items: start; }
+.explorer-controls, .explorer-visual { min-width: 0; }
+.explorer-controls { display: grid; gap: 1.05rem; }
+.explorer-control { min-width: 0; }
+.explorer-control + .explorer-control { padding-top: .65rem; border-top: 1px solid #e7ebe3; }
+.explorer-control-heading { display: flex; align-items: center; gap: .6rem; justify-content: space-between; margin-bottom: .3rem; }
+.explorer-control-heading label { font-weight: 650; font-size: .86rem; line-height: 1.35; }
+.explorer-number-wrap { display: inline-flex; align-items: center; gap: .3rem; flex-shrink: 0; }
+.explorer input[type=number] { width: 6.1rem; min-height: 2.35rem; padding: .32rem .35rem .32rem .5rem; border: 1px solid #a9b9ac; border-radius: .2rem; background: white; color: var(--ink); font: 600 .9rem var(--sans); font-variant-numeric: tabular-nums; }
+.explorer-unit { font-size: .77rem; color: var(--muted); white-space: nowrap; }
+.explorer input[type=range] { display: block; width: 100%; height: 1.65rem; margin: 0; accent-color: var(--green); cursor: ew-resize; }
+.explorer input[type=checkbox], .explorer input[type=radio] { width: 1.05rem; height: 1.05rem; accent-color: var(--green); vertical-align: middle; }
+.explorer button { min-height: 2.5rem; padding: .4rem .7rem; border: 1px solid #9fb3a4; border-radius: .2rem; background: #edf3eb; color: var(--green); cursor: pointer; font: 650 .82rem var(--sans); line-height: 1.35; }
+.explorer button:hover { background: #e0ebdf; border-color: var(--green); }
+.explorer :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.explorer input[aria-invalid=true] { border-color: #9b3c2c; }
+.explorer-input-error { display: block; color: #8e3628; font-size: .78rem; }
+.explorer-help, .explorer-note { margin-top: .3rem; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+.explorer-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .6rem; margin-block: 1rem; }
+.explorer-result { padding: .75rem .8rem; border: 1px solid var(--line); background: #f0f4eb; border-radius: .2rem; min-width: 0; }
+.explorer-result > span, .explorer-result > small { display: block; color: var(--muted); font-size: .78rem; }
+.explorer-result strong, .explorer-result output { display: block; margin-top: .2rem; color: var(--green); font: 400 clamp(1.6rem, 4vw, 2.2rem)/1.15 var(--display); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.explorer-insight { padding: .8rem 1rem; border-left: 3px solid var(--copper); background: #f4eee3; font-size: .9rem; line-height: 1.55; margin-block: 1rem; }
+.explorer-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-block: .8rem; }
+.explorer-method { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .8rem; }
+.explorer-method > summary { color: var(--green); font-weight: 650; cursor: pointer; }
+.explorer-method p, .explorer-method ul, .explorer-method ol { margin: .6rem 0 0; font-size: .85rem; color: var(--muted); }
+.explorer-method ul, .explorer-method ol { padding-left: 1.3rem; }
+.explorer-method li + li { margin-top: .35rem; }
+.explorer-method table { width: 100%; border-collapse: collapse; margin-top: .7rem; font-size: .8rem; }
+.explorer-method th, .explorer-method td { text-align: left; padding: .4rem .3rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.explorer-method code { overflow-wrap: anywhere; white-space: normal; }
+.explorer svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.explorer figure { margin: 0; }
+.explorer figcaption { margin-top: .5rem; color: var(--muted); font-size: .78rem; }
+.explorer-noscript { padding: .7rem; margin-block: .8rem; border: 1px solid var(--line); background: var(--paper); font-size: .86rem; }
+.explorer-jump { display: inline-block; margin-top: .85rem; padding: .4rem .7rem; border: 1px solid #9fb3a4; border-radius: .2rem; font-size: .87rem; font-weight: 650; background: #e9f0e5; }
+@media (max-width: 650px) {
+  .explorer-grid { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .explorer { padding: 1rem; }
+  .explorer-toolbar { align-items: stretch; }
+  .explorer-preset { flex-basis: 100%; }
+  .explorer-control-heading { gap: .4rem; }
+  .explorer-result strong, .explorer-result output { font-size: 1.8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .explorer *, .explorer *::before, .explorer *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .explorer { break-inside: avoid; border-color: #aaa; }
+  .explorer button, .explorer input[type=range], .explorer-jump { display: none; }
+}
