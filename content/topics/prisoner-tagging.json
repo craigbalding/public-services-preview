@@ -1,6 +1,7 @@
 {
   "id": "prisoner-tagging",
   "template": "topic-v7",
+  "systemMap": "prisoner-tagging.json",
   "title": "How does prisoner tagging work?",
   "category": "Justice",
   "scope": "England and Wales",

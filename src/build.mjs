@@ -5,6 +5,7 @@ import { renderBars, renderDebtBridge, renderStatus, renderTrend } from './chart
 import { dateLabel, escape, number, requireCondition } from './html.mjs';
 import { imageHeight, imageWidth, prepareHomeShare, prepareTopicShare } from './share-cards.mjs';
 import { shareControl } from './share-controls.mjs';
+import { renderSystemMap, validateSystemMapLinks } from './system-map.mjs';
 
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
@@ -62,7 +63,7 @@ function correctionsPath(prefix, guideId) {
     : `${prefix}corrections/?enquiry=correction`;
 }
 
-function page({ title, description, prefix, body, guideId, share, isNewTopics = false }) {
+function page({ title, description, prefix, body, guideId, share, isNewTopics = false, systemMap = false }) {
   const fullTitle = title ? `${title} | ${site.name}` : site.name;
   const contactPath = `${prefix}corrections/`;
   return `<!doctype html>
@@ -74,7 +75,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=9">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=9">${systemMap ? `\n  <link rel="stylesheet" href="${prefix}assets/system-map.css?v=1">` : ''}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -316,6 +317,11 @@ async function loadTopic(filename) {
 }
 
 async function renderTopic(topic, topicsById, share) {
+  requireCondition(topic.systemMap === undefined || (typeof topic.systemMap === 'string' &&
+    /^[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(topic.systemMap)), `${topic.id}: invalid system map filename`);
+  const systemMap = topic.systemMap ? await readJson(content, `system-maps/${topic.systemMap}`) : null;
+  requireCondition(!systemMap || topic.sectionOrder.some(({ id }) => id === 'how-it-works'),
+    `${topic.id}: a system map needs a published how-it-works section`);
   const allBlocks = contentBlocks(Object.values(topic.sections).flat());
   const listed = kind => allBlocks.flatMap(block => block[kind] ?? []);
   const visualIds = listed('visual');
@@ -651,9 +657,11 @@ async function renderTopic(topic, topicsById, share) {
   const shareLinks = shareControl(share);
   const sections = await Promise.all(topic.sectionOrder.map(async ({ id, title }) => {
     const blocks = await Promise.all(topic.sections[id].map(renderBlock));
+    const machinery = id === 'how-it-works' && systemMap
+      ? renderSystemMap(systemMap, { topicId: topic.id, citations }) : '';
     const references = id === 'sources' ? `<div class="sources"><h3>References</h3>${sourceList}</div>` : '';
     const sharing = id === 'at-a-glance' ? shareLinks : '';
-    return `<section class="article-section" id="${escape(id)}"><h2>${escape(title)} ${permalink(id, title)}</h2>${blocks.join('')}${references}${sharing}</section>`;
+    return `<section class="article-section" id="${escape(id)}"><h2>${escape(title)} ${permalink(id, title)}</h2>${machinery}${blocks.join('')}${references}${sharing}</section>`;
   }));
   const navigationLinks = entries => entries.map(({ id, title }) =>
     `<li><a href="#${escape(id)}">${escape(title)}</a></li>`).join('');
@@ -671,6 +679,7 @@ async function renderTopic(topic, topicsById, share) {
     prefix: '../../',
     guideId: topic.id,
     share,
+    systemMap: Boolean(systemMap),
     body: `<header class="article-hero${mobileLinks ? ' article-hero--compact' : ''}">
       <div class="wrap">
         <a class="back" href="../../#topics"><span aria-hidden="true">←</span> All topics</a>
@@ -696,6 +705,7 @@ async function renderTopic(topic, topicsById, share) {
   });
   requireCondition(!share.answerAt || html.includes(` id="${share.answerAt}"`),
     `${topic.id}: share card answer anchor #${share.answerAt} is missing`);
+  if (systemMap) validateSystemMapLinks(systemMap, html, topic.id);
   return html;
 }
 
@@ -716,6 +726,7 @@ const topicPages = await Promise.all(topics.map((topic, index) => renderTopic(to
 await rm(dist, { recursive: true, force: true });
 await mkdir(new URL('assets/share/og/', dist), { recursive: true });
 await copyFile(new URL('src/site.css', root), new URL('assets/site.css', dist));
+await copyFile(new URL('src/system-map.css', root), new URL('assets/system-map.css', dist));
 await copyFile(new URL('src/topic-search.js', root), new URL('assets/topic-search.js', dist));
 await copyFile(new URL('src/share.js', root), new URL('assets/share.js', dist));
 const topicShareImages = shares.filter(share => share.image).flatMap(share => [share.image, share.twitterImage]);

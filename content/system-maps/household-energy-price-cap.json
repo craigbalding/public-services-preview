@@ -1,0 +1,324 @@
+{
+  "title": "How costs reach a household’s bill",
+  "description": "Market costs, public funding and the amount of energy used enter through different routes.",
+  "note": "The cap limits rates, not the total bill. It already reflects the grant-funded cut; the same cut is not applied twice.",
+  "height": 550,
+  "nodes": [
+    {
+      "id": "wholesale",
+      "label": "Wholesale markets",
+      "detail": "The cost of buying gas and electricity.",
+      "kind": "input",
+      "target": "finding-wholesale-shock",
+      "citations": [
+        "cap-mechanics",
+        "cap-update"
+      ],
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "other-costs",
+      "label": "Networks & other costs",
+      "detail": "Pipes, wires, supplier operations and policy costs.",
+      "kind": "input",
+      "target": "finding-what-counts",
+      "citations": [
+        "cap-mechanics",
+        "cap-model"
+      ],
+      "x": 260,
+      "y": 10
+    },
+    {
+      "id": "funding",
+      "label": "Government funding",
+      "detail": "Energy department grants replace part of the renewables charge.",
+      "kind": "oversight",
+      "target": "grant-route",
+      "citations": [
+        "exchequer-scheme",
+        "renewables-grant-budget"
+      ],
+      "x": 510,
+      "y": 10
+    },
+    {
+      "id": "ofgem",
+      "label": "Ofgem’s cost model",
+      "detail": "Updates the cap using allowed costs each quarter.",
+      "kind": "oversight",
+      "target": "step-journey--set-cap",
+      "citations": [
+        "cap-mechanics",
+        "cap-update"
+      ],
+      "x": 10,
+      "y": 220
+    },
+    {
+      "id": "rates",
+      "label": "Maximum tariff rates",
+      "detail": "Limits capped unit rates and standing charges.",
+      "kind": "output",
+      "target": "step-journey--set-cap",
+      "citations": [
+        "cap-mechanics",
+        "cap-rates"
+      ],
+      "x": 260,
+      "y": 220
+    },
+    {
+      "id": "supplier",
+      "label": "Energy supplier",
+      "detail": "Bills using tariff rates that meet the cap rules.",
+      "kind": "delivery",
+      "target": "step-journey--bill",
+      "citations": [
+        "cap-mechanics",
+        "exchequer-scheme"
+      ],
+      "x": 510,
+      "y": 220
+    },
+    {
+      "id": "bill",
+      "label": "Household bill",
+      "detail": "Actual use × tariff rates, plus standing charges.",
+      "kind": "outcome",
+      "target": "annualised-cap",
+      "citations": [
+        "cap-mechanics",
+        "cap-rates"
+      ],
+      "x": 260,
+      "y": 430
+    },
+    {
+      "id": "usage",
+      "label": "Household energy use",
+      "detail": "Energy used and billing days affect the amount due.",
+      "kind": "driver",
+      "target": "annualised-cap",
+      "citations": [
+        "cap-mechanics",
+        "cap-rates"
+      ],
+      "x": 510,
+      "y": 430
+    }
+  ],
+  "edges": [
+    {
+      "from": "wholesale",
+      "to": "ofgem",
+      "label": "cost allowance",
+      "kind": "flow",
+      "citations": [
+        "cap-mechanics"
+      ],
+      "points": [
+        [
+          80,
+          106
+        ],
+        [
+          80,
+          220
+        ]
+      ],
+      "labelAt": [
+        80,
+        186
+      ]
+    },
+    {
+      "from": "other-costs",
+      "to": "ofgem",
+      "label": "cost allowances",
+      "kind": "flow",
+      "citations": [
+        "cap-mechanics"
+      ],
+      "points": [
+        [
+          360,
+          106
+        ],
+        [
+          360,
+          176
+        ],
+        [
+          160,
+          176
+        ],
+        [
+          160,
+          220
+        ]
+      ],
+      "labelAt": [
+        260,
+        164
+      ]
+    },
+    {
+      "from": "funding",
+      "to": "ofgem",
+      "label": "reduces allowance",
+      "kind": "influence",
+      "citations": [
+        "exchequer-scheme"
+      ],
+      "points": [
+        [
+          550,
+          106
+        ],
+        [
+          550,
+          190
+        ],
+        [
+          195,
+          190
+        ],
+        [
+          195,
+          220
+        ]
+      ],
+      "labelAt": [
+        450,
+        178
+      ]
+    },
+    {
+      "from": "funding",
+      "to": "supplier",
+      "label": "funds tariff cut",
+      "kind": "flow",
+      "citations": [
+        "exchequer-scheme"
+      ],
+      "points": [
+        [
+          650,
+          106
+        ],
+        [
+          650,
+          220
+        ]
+      ],
+      "labelAt": [
+        650,
+        164
+      ]
+    },
+    {
+      "from": "ofgem",
+      "to": "rates",
+      "label": "sets\ncap",
+      "kind": "flow",
+      "citations": [
+        "cap-mechanics"
+      ],
+      "points": [
+        [
+          210,
+          268
+        ],
+        [
+          260,
+          268
+        ]
+      ],
+      "labelAt": [
+        235,
+        252
+      ]
+    },
+    {
+      "from": "rates",
+      "to": "supplier",
+      "label": "limits\nrates",
+      "kind": "influence",
+      "citations": [
+        "cap-mechanics"
+      ],
+      "points": [
+        [
+          460,
+          268
+        ],
+        [
+          510,
+          268
+        ]
+      ],
+      "labelAt": [
+        485,
+        252
+      ]
+    },
+    {
+      "from": "supplier",
+      "to": "bill",
+      "label": "applies rates",
+      "kind": "flow",
+      "citations": [
+        "cap-mechanics",
+        "cap-rates"
+      ],
+      "points": [
+        [
+          560,
+          316
+        ],
+        [
+          560,
+          374
+        ],
+        [
+          360,
+          374
+        ],
+        [
+          360,
+          430
+        ]
+      ],
+      "labelAt": [
+        460,
+        362
+      ]
+    },
+    {
+      "from": "usage",
+      "to": "bill",
+      "label": "usage",
+      "kind": "flow",
+      "citations": [
+        "cap-mechanics",
+        "cap-rates"
+      ],
+      "points": [
+        [
+          510,
+          478
+        ],
+        [
+          460,
+          478
+        ]
+      ],
+      "labelAt": [
+        485,
+        462
+      ]
+    }
+  ]
+}

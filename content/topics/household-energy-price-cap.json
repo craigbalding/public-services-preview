@@ -1,6 +1,7 @@
 {
   "id": "household-energy-price-cap",
   "template": "topic-v7",
+  "systemMap": "household-energy-price-cap.json",
   "title": "What pushed the energy price cap up after the government took costs off bills?",
   "category": "Energy",
   "scope": "Great Britain · Households on capped tariffs",
