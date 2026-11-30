@@ -49,7 +49,7 @@
       "label": "Set the conditions",
       "detail": "Courts, prison governors or the Parole Board decide.",
       "kind": "input",
-      "target": "step-monitoring-process--set-condition",
+      "target": "who-does-what",
       "citations": [
         "guidance",
         "statistics"
@@ -73,9 +73,9 @@
     {
       "id": "monitor",
       "label": "Monitoring information",
-      "detail": "Serco reviews information for possible breaches.",
+      "detail": "Serco reviews possible breaches and passes them on when required.",
       "kind": "output",
-      "target": "step-monitoring-process--monitor-condition",
+      "target": "what-tags-check",
       "citations": [
         "guidance",
         "audit",

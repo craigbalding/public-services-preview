@@ -7,6 +7,7 @@ import { imageHeight, imageWidth, prepareHomeShare, prepareTopicShare } from './
 import { shareControl } from './share-controls.mjs';
 import { renderSystemMap, validateSystemMapLinks } from './system-map.mjs';
 import { explorerStyles, renderExplorer, validateExplorerLinks } from './explorers.mjs';
+import { validateFragmentLinks } from './topic-links.mjs';
 
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
@@ -299,7 +300,8 @@ async function loadTopic(filename) {
   for (const { id, requiredBlock } of sectionOrder) {
     if (requiredBlock) {
       requireCondition(
-        contentBlocks(topic.sections[id]).some(block => Object.hasOwn(block, requiredBlock)),
+        contentBlocks(topic.sections[id]).some(block => Object.hasOwn(block, requiredBlock)) ||
+          (id === 'how-it-works' && requiredBlock === 'visual' && typeof topic.systemMap === 'string'),
         `${filename}: ${id} requires a ${requiredBlock} block`,
       );
     }
@@ -324,6 +326,9 @@ async function renderTopic(topic, topicsById, share) {
   requireCondition(topic.systemMap === undefined || (typeof topic.systemMap === 'string' &&
     /^[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(topic.systemMap)), `${topic.id}: invalid system map filename`);
   const systemMap = topic.systemMap ? await readJson(content, `system-maps/${topic.systemMap}`) : null;
+  requireCondition(topic.systemMap === undefined ||
+    (systemMap !== null && typeof systemMap === 'object' && !Array.isArray(systemMap)),
+    `${topic.id}: systemMap must contain a map object`);
   requireCondition(!systemMap || topic.sectionOrder.some(({ id }) => id === 'how-it-works'),
     `${topic.id}: a system map needs a published how-it-works section`);
   const allBlocks = contentBlocks(Object.values(topic.sections).flat());
@@ -384,6 +389,19 @@ async function renderTopic(topic, topicsById, share) {
       : undefined;
     requireCondition(step, `${topic.id}: ${label} needs a published process step`);
     return `<a href="#${stepAnchor(visual, step.id)}">${escape(step.label)}</a>`;
+  }
+
+  function explanationLink(record, label, ownAnchor) {
+    requireCondition(Boolean(record.step) !== Boolean(record.explanation),
+      `${topic.id}: ${label} needs either a process step or an explanation`);
+    if (record.step) return processLink(record.step, label);
+    const { target, label: linkLabel } = record.explanation;
+    requireCondition(typeof target === 'string' && slug.test(target) &&
+      typeof linkLabel === 'string' && linkLabel.trim(),
+      `${topic.id}: ${label} needs an explanation target and label`);
+    requireCondition(target !== ownAnchor,
+      `${topic.id}: ${label} explanation must not link to itself`);
+    return `<a href="#${escape(target)}">${escape(linkLabel)}</a>`;
   }
 
   function evidenceLinks({ charts = [], metrics = [] }) {
@@ -491,7 +509,7 @@ async function renderTopic(topic, topicsById, share) {
     const findings = await Promise.all(ids.map(async id => {
       requireCondition(Object.hasOwn(topic.issues ?? {}, id), `${topic.id}: unknown issue ${id}`);
       const issue = topic.issues[id];
-      const step = processLink(issue.step, `issue ${id}`);
+      const step = explanationLink(issue, `issue ${id}`, `finding-${id}`);
       const links = evidenceLinks(issue);
       const hasResponse = improvementIds.includes(id);
       requireCondition(
@@ -571,7 +589,7 @@ async function renderTopic(topic, topicsById, share) {
         requireCondition(typeof exchange[field] === 'string' && exchange[field].trim(),
           `${topic.id}: scrutiny exchange ${id} needs ${field}`);
       }
-      const step = processLink(exchange.step, `scrutiny exchange ${id}`);
+      const step = explanationLink(exchange, `scrutiny exchange ${id}`, `scrutiny-${id}`);
       const recordId = exchange.recording ?? exchange.record;
       const record = topic.sources[recordId];
       requireCondition(Object.hasOwn(topic.sources, recordId) && (!exchange.recording || record.reference?.trim()),
@@ -720,6 +738,7 @@ async function renderTopic(topic, topicsById, share) {
     `${topic.id}: share card answer anchor #${share.answerAt} is missing`);
   if (systemMap) validateSystemMapLinks(systemMap, html, topic.id);
   if (explorer) validateExplorerLinks(explorer, html, topic.id);
+  validateFragmentLinks(html, topic.id);
   return html;
 }
 

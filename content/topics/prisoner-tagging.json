@@ -279,46 +279,6 @@
       "citations": ["inspection"]
     }
   },
-  "visuals": {
-    "monitoring-process": {
-      "title": "From a monitoring condition to a response",
-      "steps": [
-        {
-          "id": "set-condition",
-          "label": "Set the condition",
-          "text": "The relevant authority sets the monitoring requirement and specifies what the person must do.",
-          "actors": ["courts", "prison-governors", "parole-board"],
-          "citations": ["guidance", "statistics"]
-        },
-        {
-          "id": "fit-equipment",
-          "label": "Fit and activate the equipment",
-          "text": "The provider fits the tag and installs any other equipment needed. For prison leavers, that has usually meant a visit to their accommodation after release. The prison pilot fits tags before people leave.",
-          "actors": ["serco"],
-          "citations": ["guidance", "audit", "commons-answer"],
-          "note": {
-            "heading": "Why fit tags at home?",
-            "text": "Probation director general Jim Barton told MPs that most people with a tag also need a unit calibrated at their address. Fitting the tag at home combined both jobs in one visit. The prison pilot tested the cost of making two visits.",
-            "citations": ["pac-fittings-at-release", "contracts-2013"]
-          }
-        },
-        {
-          "id": "monitor-condition",
-          "label": "Monitor the condition",
-          "text": "The equipment checks the specified condition, such as a curfew, location restriction or alcohol requirement. The monitoring service reviews possible breaches.",
-          "actors": ["serco"],
-          "citations": ["guidance", "inspection"]
-        },
-        {
-          "id": "respond-to-alert",
-          "label": "Assess and respond to an alert",
-          "text": "The monitoring service passes on suspected breaches when required. Probation handles responses to release-licence breaches, while police assess suspected breaches of electronically monitored court bail.",
-          "actors": ["probation-service", "police-forces"],
-          "citations": ["inspection"]
-        }
-      ]
-    }
-  },
   "charts": {
     "by-order": {
       "title": "People assigned electronic monitoring equipment",
@@ -384,17 +344,19 @@
     ],
     "how-it-works": [
       {
-        "text": "A curfew tag checks whether someone is at a specified address during set hours. Location tags can check a wider set of conditions, such as whether someone entered an exclusion zone. Alcohol tags detect alcohol through the skin.",
-        "citations": ["guidance"]
-      },
-      {
-        "visual": "monitoring-process"
+        "id": "what-tags-check",
+        "text": "A curfew tag checks whether someone is at a specified address during set hours. Location tags can check a wider set of conditions, such as whether someone entered an exclusion zone. Alcohol tags detect alcohol through the skin. Serco reviews possible breaches and passes them on when required.",
+        "citations": ["guidance", "audit", "inspection"]
       },
       {
         "id": "who-does-what",
         "details": {
           "title": "Who is responsible at each stage?",
           "blocks": [
+            {
+              "text": "The relevant authority sets the monitoring requirement and specifies what the person must do.",
+              "citations": ["guidance", "statistics"]
+            },
             { "actors": ["courts", "prison-governors", "parole-board", "serco", "allied-universal", "hmpps", "ministry-of-justice", "national-audit-office", "probation-service", "police-forces"] }
           ]
         }
@@ -405,12 +367,14 @@
           "title": "How the service got here",
           "blocks": [
             {
-              "text": "The National Audit Office documented home fitting in 2013. The curfew service paired an ankle tag with a monitoring unit at the person’s address. The current service went live under new contracts in May 2024.",
-              "citations": ["contracts-2013", "audit"]
+              "id": "fitting-at-home",
+              "heading": "Why home fitting was used",
+              "text": "The National Audit Office documented home fitting in 2013: the curfew service paired an ankle tag with a monitoring unit at the person’s address. For prison leavers, the provider usually fitted the tag and installed any other equipment needed during a visit to their accommodation after release. Probation director general Jim Barton told MPs that most people with a tag also need a unit calibrated at their address, so one home visit did both jobs. The prison pilot tested the cost of making two visits.",
+              "citations": ["contracts-2013", "guidance", "audit", "commons-answer", "pac-fittings-at-release"]
             },
             {
-              "text": "In October 2025 the Ministry piloted fitting before release in six prisons so monitoring could begin as people left. The current contract calls for prison visits when a fitting is required, with Serco responsible for staffing them. In October 2026, changes under the Sentencing Act introduced a presumption of tagging for eligible prison leavers under the new release arrangements.",
-              "citations": ["rollout", "commons-answer", "statistics"]
+              "text": "The current service went live under new contracts in May 2024. In October 2025 the Ministry piloted fitting before release in six prisons so monitoring could begin as people left. The current contract calls for prison visits when a fitting is required, with Serco responsible for staffing them. In October 2026, changes under the Sentencing Act introduced a presumption of tagging for eligible prison leavers under the new release arrangements.",
+              "citations": ["audit", "rollout", "commons-answer", "statistics"]
             }
           ]
         }
@@ -508,7 +472,7 @@
   "scrutiny": {
     "fitting-figures": {
       "question": "How often do fittings succeed, and why is 15% unmonitored considered tolerable?",
-      "step": { "visual": "monitoring-process", "id": "fit-equipment" },
+      "explanation": { "target": "fitting-at-home", "label": "Why home fitting was used" },
       "recording": "pac-fitting-figures",
       "answer": "Officials said updated fitting figures would be published in January. Permanent Secretary Jo Farrar said the 15% threshold applies to a snapshot of people with an active monitoring order and can include people facing short waits. The audit had found that 45% of adult tag requests in 2025 and 62% in January to April 2026 led to a fitting within two attempts.",
       "citations": ["pac-fitting-figures", "audit-fitting-performance"],
@@ -528,7 +492,7 @@
     },
     "serco-payments": {
       "question": "Can Serco meet its target or get paid when a tag goes unfitted?",
-      "step": { "visual": "monitoring-process", "id": "fit-equipment" },
+      "explanation": { "target": "fitting-at-home", "label": "Why home fitting was used" },
       "recording": "pac-payments",
       "answer": "Jim Barton corrected his earlier evidence. Serco receives no payment for the first two unsuccessful visits, and is paid for further visits if prison and probation officials commission them. The audit found that Serco met its 95% visit timeliness target in February 2026 and fitted tags within those two attempts for 62% of the people it visited.",
       "citations": ["pac-payments", "pac-payments-correction", "audit-fitting-performance"],
@@ -547,7 +511,7 @@
     },
     "staff-funding": {
       "question": "How much expansion funding will reach the staff who act on alerts?",
-      "step": { "visual": "monitoring-process", "id": "respond-to-alert" },
+      "explanation": { "target": "who-does-what", "label": "Who responds to monitoring alerts" },
       "record": "lords-funding-evidence",
       "answer": "Baroness Hughes asked what would be left for probation after payments to the contractor. Chief Inspector of Probation Martin Jones said the inspectorate had not analysed the breakdown and offered to write with an analysis. The committee welcomed a prompt follow-up.",
       "citations": ["lords-funding-evidence"],
@@ -566,7 +530,7 @@
     },
     "fittings-at-release": {
       "question": "Why weren’t tags fitted before people left prison?",
-      "step": { "visual": "monitoring-process", "id": "fit-equipment" },
+      "explanation": { "target": "fitting-at-home", "label": "Why home fitting was used" },
       "recording": "pac-fittings-at-release",
       "answer": "Barton said the old model combined fitting the tag and setting up the monitoring unit in one home visit. The pilot tested the cost of fitting in prison and then visiting the address. The Ministry had announced an expansion to 83 prisons by the end of March 2027 the day before the hearing.",
       "citations": ["pac-fittings-at-release", "rollout"],
@@ -575,7 +539,7 @@
     },
     "out-of-hours": {
       "question": "Who acts on a domestic abuse exclusion-zone breach outside office hours?",
-      "step": { "visual": "monitoring-process", "id": "respond-to-alert" },
+      "explanation": { "target": "who-does-what", "label": "Who responds to monitoring alerts" },
       "recording": "pac-out-of-hours",
       "answer": "Sarah Olney asked whether a victim could be left waiting overnight. Barton said a small group on enhanced monitoring gets near-instant notifications while most cases follow the ordinary timetable. A notification still needs someone to assess the risk and act.",
       "citations": ["pac-out-of-hours", "inspection"],
@@ -606,10 +570,7 @@
   "issues": {
     "fitting-delay": {
       "title": "Monitoring can start late or fail to start",
-      "step": {
-        "visual": "monitoring-process",
-        "id": "fit-equipment"
-      },
+      "explanation": { "target": "fitting-at-home", "label": "Why home fitting was used" },
       "text": "In the post-release monitoring group, the share without equipment rose from 12.8% in June to 13.9% in September 2026. The number recorded as in custody and without equipment also rose, from 334 to 526. Inspectors found delays when people were unavailable or when the information needed to arrange home fitting was missing or wrong. Unstable accommodation can also make fitting harder.",
       "citations": ["june-status-annex", "status-annex", "inspection", "inspector-evidence"],
       "metrics": ["prompt-fitting"],
@@ -636,10 +597,7 @@
     },
     "alert-response": {
       "title": "An alert needs someone to act on it",
-      "step": {
-        "visual": "monitoring-process",
-        "id": "respond-to-alert"
-      },
+      "explanation": { "target": "who-does-what", "label": "Who responds to monitoring alerts" },
       "text": "The National Audit Office found that police and probation staff often lacked the information or capacity to respond quickly. Inspectors looking specifically at court bail found avoidable delays in some cases and incomplete records of what happened after a notification.",
       "citations": ["audit", "inspection"],
       "metrics": ["bail-breach-follow-through"],
