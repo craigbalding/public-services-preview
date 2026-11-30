@@ -1,6 +1,7 @@
 {
   "id": "ambulance-handover-delays",
   "template": "topic-v7",
+  "systemMap": "ambulance-handover-delays.json",
   "title": "Why does an ambulance wait outside A&E?",
   "category": "Health",
   "scope": "England",

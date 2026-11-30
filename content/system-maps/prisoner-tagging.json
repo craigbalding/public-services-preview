@@ -1,0 +1,373 @@
+{
+  "title": "The machinery behind a working tag",
+  "description": "Follow the conditions, the monitoring information and the people who must act on it.",
+  "note": "A working tag is an output. Safer supervision is the aim; outcome studies cover specific groups.",
+  "height": 550,
+  "nodes": [
+    {
+      "id": "demand",
+      "label": "Release rules & expansion",
+      "detail": "Expanding tagging increases demand on the whole service.",
+      "kind": "driver",
+      "target": "how-it-came-to-be",
+      "citations": [
+        "audit",
+        "statistics",
+        "rollout"
+      ],
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "resources",
+      "label": "Ministry of Justice",
+      "detail": "Prison and probation service oversees providers and capacity.",
+      "kind": "oversight",
+      "target": "cost-and-funding",
+      "citations": [
+        "audit",
+        "audit-expansion-cost"
+      ],
+      "x": 260,
+      "y": 10
+    },
+    {
+      "id": "scrutiny",
+      "label": "Auditors & Parliament",
+      "detail": "Test delivery, spending and promises of improvement.",
+      "kind": "oversight",
+      "target": "scrutiny",
+      "citations": [
+        "audit",
+        "pac-inquiry"
+      ],
+      "x": 510,
+      "y": 10
+    },
+    {
+      "id": "conditions",
+      "label": "Set the conditions",
+      "detail": "Courts, prison governors or the Parole Board decide.",
+      "kind": "input",
+      "target": "step-monitoring-process--set-condition",
+      "citations": [
+        "guidance",
+        "statistics"
+      ],
+      "x": 10,
+      "y": 220
+    },
+    {
+      "id": "fit",
+      "label": "Serco: fit & activate",
+      "detail": "Late fitting leaves a gap in electronic monitoring.",
+      "kind": "delivery",
+      "target": "finding-fitting-delay",
+      "citations": [
+        "guidance",
+        "audit"
+      ],
+      "x": 260,
+      "y": 220
+    },
+    {
+      "id": "monitor",
+      "label": "Monitoring information",
+      "detail": "Serco reviews information for possible breaches.",
+      "kind": "output",
+      "target": "step-monitoring-process--monitor-condition",
+      "citations": [
+        "guidance",
+        "audit",
+        "inspection"
+      ],
+      "x": 510,
+      "y": 220
+    },
+    {
+      "id": "respond",
+      "label": "Assess suspected breaches",
+      "detail": "Probation: release licences. Police: court bail.",
+      "kind": "delivery",
+      "target": "finding-alert-response",
+      "citations": [
+        "inspection"
+      ],
+      "x": 510,
+      "y": 430
+    },
+    {
+      "id": "equipment",
+      "label": "Allied Universal",
+      "detail": "Supplies tags and the monitoring system.",
+      "kind": "input",
+      "target": "who-does-what",
+      "citations": [
+        "audit"
+      ],
+      "x": 10,
+      "y": 430
+    },
+    {
+      "id": "outcomes",
+      "label": "Outcomes to test",
+      "detail": "Risk management, reoffending and compliance.",
+      "kind": "outcome",
+      "target": "outcomes",
+      "citations": [
+        "inspection",
+        "gps-impact-evaluation",
+        "curfew-impact-evaluation"
+      ],
+      "x": 260,
+      "y": 430
+    }
+  ],
+  "edges": [
+    {
+      "from": "demand",
+      "to": "conditions",
+      "label": "adds requirements",
+      "kind": "influence",
+      "citations": [
+        "audit",
+        "statistics"
+      ],
+      "points": [
+        [
+          110,
+          106
+        ],
+        [
+          110,
+          220
+        ]
+      ],
+      "labelAt": [
+        110,
+        164
+      ]
+    },
+    {
+      "from": "demand",
+      "to": "resources",
+      "label": "adds\nwork",
+      "kind": "influence",
+      "citations": [
+        "audit"
+      ],
+      "points": [
+        [
+          210,
+          58
+        ],
+        [
+          260,
+          58
+        ]
+      ],
+      "labelAt": [
+        235,
+        42
+      ]
+    },
+    {
+      "from": "resources",
+      "to": "fit",
+      "label": "funds delivery",
+      "kind": "flow",
+      "citations": [
+        "audit",
+        "audit-expansion-cost"
+      ],
+      "points": [
+        [
+          360,
+          106
+        ],
+        [
+          360,
+          220
+        ]
+      ],
+      "labelAt": [
+        360,
+        164
+      ]
+    },
+    {
+      "from": "conditions",
+      "to": "fit",
+      "label": "order",
+      "kind": "flow",
+      "citations": [
+        "guidance",
+        "inspection"
+      ],
+      "points": [
+        [
+          210,
+          268
+        ],
+        [
+          260,
+          268
+        ]
+      ],
+      "labelAt": [
+        235,
+        252
+      ]
+    },
+    {
+      "from": "equipment",
+      "to": "fit",
+      "label": "provides equipment",
+      "kind": "flow",
+      "citations": [
+        "audit"
+      ],
+      "points": [
+        [
+          110,
+          430
+        ],
+        [
+          110,
+          374
+        ],
+        [
+          310,
+          374
+        ],
+        [
+          310,
+          316
+        ]
+      ],
+      "labelAt": [
+        210,
+        362
+      ]
+    },
+    {
+      "from": "fit",
+      "to": "monitor",
+      "label": "live\ndata",
+      "kind": "flow",
+      "citations": [
+        "guidance",
+        "audit"
+      ],
+      "points": [
+        [
+          460,
+          268
+        ],
+        [
+          510,
+          268
+        ]
+      ],
+      "labelAt": [
+        485,
+        252
+      ]
+    },
+    {
+      "from": "monitor",
+      "to": "respond",
+      "label": "suspected breaches",
+      "kind": "flow",
+      "citations": [
+        "inspection"
+      ],
+      "points": [
+        [
+          610,
+          316
+        ],
+        [
+          610,
+          430
+        ]
+      ],
+      "labelAt": [
+        610,
+        374
+      ]
+    },
+    {
+      "from": "respond",
+      "to": "outcomes",
+      "label": "aims to\nprotect",
+      "kind": "influence",
+      "citations": [
+        "inspection",
+        "gps-impact-evaluation"
+      ],
+      "points": [
+        [
+          510,
+          478
+        ],
+        [
+          460,
+          478
+        ]
+      ],
+      "labelAt": [
+        485,
+        462
+      ]
+    },
+    {
+      "from": "monitor",
+      "to": "scrutiny",
+      "label": "delivery evidence",
+      "kind": "feedback",
+      "citations": [
+        "audit",
+        "pac-inquiry"
+      ],
+      "points": [
+        [
+          610,
+          220
+        ],
+        [
+          610,
+          106
+        ]
+      ],
+      "labelAt": [
+        610,
+        164
+      ]
+    },
+    {
+      "from": "scrutiny",
+      "to": "resources",
+      "label": "tests\nclaims",
+      "kind": "feedback",
+      "citations": [
+        "audit",
+        "pac-inquiry"
+      ],
+      "points": [
+        [
+          510,
+          58
+        ],
+        [
+          460,
+          58
+        ]
+      ],
+      "labelAt": [
+        485,
+        42
+      ]
+    }
+  ]
+}

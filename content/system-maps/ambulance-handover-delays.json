@@ -1,0 +1,333 @@
+{
+  "title": "One handover, two people waiting",
+  "description": "Hospital capacity shapes the handover. Afterwards, the patient and crew take separate paths.",
+  "note": "The hospital is responsible from arrival. After handover, the crew can prepare for another call without waiting for discharge.",
+  "height": 550,
+  "nodes": [
+    {
+      "id": "standards",
+      "label": "NHS England",
+      "detail": "Sets standards and organises improvement programmes.",
+      "kind": "oversight",
+      "target": "whats-changing",
+      "citations": [
+        "programme",
+        "winter"
+      ],
+      "x": 10,
+      "y": 10
+    },
+    {
+      "id": "ward-flow",
+      "label": "Ward beds & discharge",
+      "detail": "Blocked flow can leave A&E unable to accept patients.",
+      "kind": "driver",
+      "target": "step-process--flow",
+      "citations": [
+        "safety",
+        "cqc"
+      ],
+      "x": 260,
+      "y": 10
+    },
+    {
+      "id": "capacity",
+      "label": "A&E staff & space",
+      "detail": "Available capacity affects when handover can happen.",
+      "kind": "driver",
+      "target": "finding-hospital-queue",
+      "citations": [
+        "initial",
+        "safety"
+      ],
+      "x": 510,
+      "y": 10
+    },
+    {
+      "id": "arrival",
+      "label": "Patient and crew arrive",
+      "detail": "Hospital responsibility starts on arrival.",
+      "kind": "input",
+      "target": "step-process--arrive",
+      "citations": [
+        "initial"
+      ],
+      "x": 10,
+      "y": 220
+    },
+    {
+      "id": "handover",
+      "label": "Clinical handover",
+      "detail": "Patient and clinical details transfer to hospital staff.",
+      "kind": "delivery",
+      "target": "step-process--handover",
+      "citations": [
+        "initial",
+        "turnaround"
+      ],
+      "x": 260,
+      "y": 220
+    },
+    {
+      "id": "care",
+      "label": "Patient’s hospital care",
+      "detail": "Assessment, treatment and onward care continue.",
+      "kind": "delivery",
+      "target": "step-process--flow",
+      "citations": [
+        "initial",
+        "safety"
+      ],
+      "x": 510,
+      "y": 220
+    },
+    {
+      "id": "next-caller",
+      "label": "The next 999 caller",
+      "detail": "Crew availability affects how soon help can arrive.",
+      "kind": "outcome",
+      "target": "finding-ambulance-availability",
+      "citations": [
+        "safety",
+        "cqc"
+      ],
+      "x": 10,
+      "y": 430
+    },
+    {
+      "id": "crew",
+      "label": "Crew returns to service",
+      "detail": "Prepare the vehicle; become ready for another call.",
+      "kind": "output",
+      "target": "step-process--clear",
+      "citations": [
+        "initial",
+        "turnaround"
+      ],
+      "x": 260,
+      "y": 430
+    },
+    {
+      "id": "outcomes",
+      "label": "Timely, safe care",
+      "detail": "Check treatment delays and harm as well as handover time.",
+      "kind": "outcome",
+      "target": "outcomes",
+      "citations": [
+        "safety",
+        "cqc"
+      ],
+      "x": 510,
+      "y": 430
+    }
+  ],
+  "edges": [
+    {
+      "from": "standards",
+      "to": "handover",
+      "label": "sets expectations",
+      "kind": "influence",
+      "citations": [
+        "programme",
+        "winter"
+      ],
+      "points": [
+        [
+          110,
+          106
+        ],
+        [
+          110,
+          156
+        ],
+        [
+          310,
+          156
+        ],
+        [
+          310,
+          220
+        ]
+      ],
+      "labelAt": [
+        210,
+        144
+      ]
+    },
+    {
+      "from": "ward-flow",
+      "to": "capacity",
+      "label": "bed\nflow",
+      "kind": "influence",
+      "citations": [
+        "safety",
+        "cqc"
+      ],
+      "points": [
+        [
+          460,
+          58
+        ],
+        [
+          510,
+          58
+        ]
+      ],
+      "labelAt": [
+        485,
+        42
+      ]
+    },
+    {
+      "from": "capacity",
+      "to": "handover",
+      "label": "enables transfer",
+      "kind": "influence",
+      "citations": [
+        "initial",
+        "safety"
+      ],
+      "points": [
+        [
+          610,
+          106
+        ],
+        [
+          610,
+          176
+        ],
+        [
+          410,
+          176
+        ],
+        [
+          410,
+          220
+        ]
+      ],
+      "labelAt": [
+        510,
+        164
+      ]
+    },
+    {
+      "from": "arrival",
+      "to": "handover",
+      "label": "patient\n& info",
+      "kind": "flow",
+      "citations": [
+        "initial"
+      ],
+      "points": [
+        [
+          210,
+          268
+        ],
+        [
+          260,
+          268
+        ]
+      ],
+      "labelAt": [
+        235,
+        252
+      ]
+    },
+    {
+      "from": "handover",
+      "to": "care",
+      "label": "patient",
+      "kind": "flow",
+      "citations": [
+        "initial",
+        "safety"
+      ],
+      "points": [
+        [
+          460,
+          268
+        ],
+        [
+          510,
+          268
+        ]
+      ],
+      "labelAt": [
+        485,
+        252
+      ]
+    },
+    {
+      "from": "handover",
+      "to": "crew",
+      "label": "releases the crew",
+      "kind": "flow",
+      "citations": [
+        "initial",
+        "turnaround"
+      ],
+      "points": [
+        [
+          360,
+          316
+        ],
+        [
+          360,
+          430
+        ]
+      ],
+      "labelAt": [
+        360,
+        374
+      ]
+    },
+    {
+      "from": "crew",
+      "to": "next-caller",
+      "label": "can\nrespond",
+      "kind": "flow",
+      "citations": [
+        "initial",
+        "safety"
+      ],
+      "points": [
+        [
+          260,
+          478
+        ],
+        [
+          210,
+          478
+        ]
+      ],
+      "labelAt": [
+        235,
+        462
+      ]
+    },
+    {
+      "from": "care",
+      "to": "outcomes",
+      "label": "aims to treat safely",
+      "kind": "influence",
+      "citations": [
+        "initial",
+        "safety"
+      ],
+      "points": [
+        [
+          610,
+          316
+        ],
+        [
+          610,
+          430
+        ]
+      ],
+      "labelAt": [
+        610,
+        374
+      ]
+    }
+  ]
+}
