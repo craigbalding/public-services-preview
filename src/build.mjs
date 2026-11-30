@@ -122,11 +122,13 @@ function renderTopicCard(topic, prefix, publishedDate) {
 }
 
 function renderIndex(topics, share) {
-  const cards = topics.map(topic => `<li data-topic-search="${escape([
-    topic.title, topic.listingSummary, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
-  ].join(' '))}">
-    ${renderTopicCard(topic, '')}
-  </li>`).join('');
+  const cards = topics.map(topic => {
+    const primary = [topic.title, ...(topic.searchTerms ?? [])].join(' ');
+    const searchable = [primary, topic.listingSummary, topic.summary, topic.category, topic.scope].join(' ');
+    return `<li data-topic-search="${escape(searchable)}" data-topic-search-primary="${escape(primary)}">
+      ${renderTopicCard(topic, '')}
+    </li>`;
+  }).join('');
   return page({
     description: site.description,
     prefix: './',
@@ -149,7 +151,7 @@ function renderIndex(topics, share) {
       </div>
       <ul class="topic-list" id="topic-results">${cards}</ul>
     </section>
-    <script src="./assets/topic-search.js" defer></script>
+    <script src="./assets/topic-search.js?v=2" defer></script>
     <script type="module" src="./assets/share.js?v=2"></script>`,
   });
 }
