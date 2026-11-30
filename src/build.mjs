@@ -13,6 +13,10 @@ const publisherPortrait = 'assets/craig-balding.jpg';
 
 const readJson = async (base, path) => JSON.parse(await readFile(new URL(path, base), 'utf8'));
 const site = await readJson(root, 'site.json');
+const nameBreak = site.name.indexOf(' ');
+const wordmark = nameBreak > 0
+  ? `<span class="wordmark-accent">${escape(site.name.slice(0, nameBreak))}</span>${escape(site.name.slice(nameBreak))}`
+  : escape(site.name);
 const actors = await readJson(content, 'actors.json');
 const shareCards = await readJson(content, 'share-cards.json');
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -74,13 +78,13 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=9">
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=11">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="brand" href="${prefix}"><span class="brand-mark" aria-hidden="true"></span>${escape(site.name)}</a>
+      <a class="brand" href="${prefix}">${wordmark}</a>
       <nav aria-label="Main navigation">
         <a href="${prefix}#topics">All topics</a>
         <a href="${prefix}new/"${isNewTopics ? ' aria-current="page"' : ''}>New topics</a>
@@ -90,7 +94,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   <main id="main">${body}</main>
   <footer class="footer">
     <div class="wrap footer-inner">
-      <a class="brand" href="${prefix}"><span class="brand-mark" aria-hidden="true"></span>${escape(site.name)}</a>
+      <a class="brand" href="${prefix}">${wordmark}</a>
       <p>Independent explainers on how the state works in practice.</p>
       ${correctionsFormId ? `<div class="footer-corrections">
         <a href="${correctionsPath(prefix, guideId)}">Send a correction or update</a> <span aria-hidden="true">·</span>
@@ -116,10 +120,6 @@ function renderTopicCard(topic, prefix, publishedDate) {
 }
 
 function renderIndex(topics, share) {
-  const nameBreak = site.name.indexOf(' ');
-  const heroTitle = nameBreak > 0
-    ? `<em>${escape(site.name.slice(0, nameBreak))}</em>${escape(site.name.slice(nameBreak))}`
-    : escape(site.name);
   const cards = topics.map(topic => `<li data-topic-search="${escape([
     topic.title, topic.listingSummary, topic.summary, topic.category, topic.scope, ...(topic.searchTerms ?? []),
   ].join(' '))}">
@@ -131,9 +131,9 @@ function renderIndex(topics, share) {
     share,
     body: `<div class="home-hero">
       <div class="wrap home-hero-inner">
-        <h1>${heroTitle}</h1>
+        <h1>How the UK state works in practice</h1>
         <div>
-          <p class="home-description">${escape(site.description)}</p>
+          <p class="home-description">From care to courts, housing to hospitals, potholes to regulation.</p>
           ${shareControl(share, 'site')}
         </div>
       </div>
@@ -671,7 +671,7 @@ async function renderTopic(topic, topicsById, share) {
     prefix: '../../',
     guideId: topic.id,
     share,
-    body: `<header class="article-hero${mobileLinks ? ' article-hero--compact' : ''}">
+    body: `<header class="article-hero article-hero--topic${mobileLinks ? ' article-hero--compact' : ''}">
       <div class="wrap">
         <a class="back" href="../../#topics"><span aria-hidden="true">←</span> All topics</a>
         <p class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}</p>
