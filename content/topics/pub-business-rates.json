@@ -1,5 +1,6 @@
 {
   "id": "pub-business-rates",
+  "explorer": "pub-rates",
   "template": "topic-v7",
   "title": "Why has my pub’s business rates bill changed?",
   "category": "Local tax",

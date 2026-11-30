@@ -1,5 +1,6 @@
 {
   "id": "crown-court-waits",
+  "explorer": "courts",
   "template": "topic-v7",
   "title": "What affects how long a Crown Court case waits for trial?",
   "category": "Justice",

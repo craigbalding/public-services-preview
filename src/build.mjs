@@ -6,6 +6,7 @@ import { dateLabel, escape, number, requireCondition } from './html.mjs';
 import { imageHeight, imageWidth, prepareHomeShare, prepareTopicShare } from './share-cards.mjs';
 import { shareControl } from './share-controls.mjs';
 import { renderSystemMap, validateSystemMapLinks } from './system-map.mjs';
+import { explorerStyles, renderExplorer, validateExplorerLinks } from './explorers.mjs';
 
 const root = new URL('../', import.meta.url);
 const content = new URL('content/', root);
@@ -67,7 +68,7 @@ function correctionsPath(prefix, guideId) {
     : `${prefix}corrections/?enquiry=correction`;
 }
 
-function page({ title, description, prefix, body, guideId, share, isNewTopics = false, systemMap = false }) {
+function page({ title, description, prefix, body, guideId, share, isNewTopics = false, systemMap = false, explorer = false }) {
   const fullTitle = title ? `${title} | ${site.name}` : site.name;
   const contactPath = `${prefix}corrections/`;
   return `<!doctype html>
@@ -79,7 +80,7 @@ function page({ title, description, prefix, body, guideId, share, isNewTopics = 
   ${site.indexable ? '' : '<meta name="robots" content="noindex, nofollow">'}
   ${share ? shareMetadata(share) : ''}
   <title>${escape(fullTitle)}</title>
-  <link rel="stylesheet" href="${prefix}assets/site.css?v=11">${systemMap ? `\n  <link rel="stylesheet" href="${prefix}assets/system-map.css?v=1">` : ''}
+  <link rel="stylesheet" href="${prefix}assets/site.css?v=11">${systemMap ? `\n  <link rel="stylesheet" href="${prefix}assets/system-map.css?v=1">` : ''}${explorer ? `\n  <link rel="stylesheet" href="${prefix}assets/explorers.css?v=1">` : ''}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -317,6 +318,7 @@ async function loadTopic(filename) {
 }
 
 async function renderTopic(topic, topicsById, share) {
+  const explorer = topic.explorer ? renderExplorer(topic.explorer, topic.id) : '';
   requireCondition(topic.systemMap === undefined || (typeof topic.systemMap === 'string' &&
     /^[a-z0-9]+(?:-[a-z0-9]+)*\.json$/.test(topic.systemMap)), `${topic.id}: invalid system map filename`);
   const systemMap = topic.systemMap ? await readJson(content, `system-maps/${topic.systemMap}`) : null;
@@ -665,7 +667,14 @@ async function renderTopic(topic, topicsById, share) {
   }));
   const navigationLinks = entries => entries.map(({ id, title }) =>
     `<li><a href="#${escape(id)}">${escape(title)}</a></li>`).join('');
-  const links = navigationLinks(topic.sectionOrder);
+  const navigationEntries = [...topic.sectionOrder];
+  if (explorer) {
+    const howIndex = topic.sectionOrder.findIndex(({ id }) => id === 'how-it-works');
+    const insertAt = howIndex >= 0 ? howIndex : 0;
+    sections.splice(insertAt, 0, `<section class="article-section" id="explore"><h2>Explore the numbers ${permalink('explore', 'Explore the numbers')}</h2>${explorer}</section>`);
+    navigationEntries.splice(insertAt, 0, { id: 'explore', title: 'Try the model' });
+  }
+  const links = navigationLinks(navigationEntries);
   const mobileLinks = topic.mobileLinks.length ? `<nav class="mobile-contents" aria-label="Jump to a section">
     <ul>${navigationLinks(topic.mobileLinks)}</ul></nav>` : '';
   const relatedLinks = (topic.related ?? []).map(id => {
@@ -680,6 +689,7 @@ async function renderTopic(topic, topicsById, share) {
     guideId: topic.id,
     share,
     systemMap: Boolean(systemMap),
+    explorer: Boolean(explorer),
     body: `<header class="article-hero article-hero--topic${mobileLinks ? ' article-hero--compact' : ''}">
       <div class="wrap">
         <a class="back" href="../../#topics"><span aria-hidden="true">←</span> All topics</a>
@@ -688,6 +698,7 @@ async function renderTopic(topic, topicsById, share) {
         <p class="ai-disclosure">AI wrote this.${correctionsFormId ? ` <a href="${correctionsPath('../../', topic.id)}">Spot an error that matters</a> and the coffee’s on me.` : ''}</p>
         <p class="article-summary">${escape(topic.summary)} ${citations(topic.citations)}</p>
         <p class="review-date">Reviewed ${dateLabel(topic.reviewed)}</p>
+        ${explorer ? '<a class="explorer-jump" href="#explore-model">Try the interactive model <span aria-hidden="true">↓</span></a>' : ''}
         ${hasTakeaways ? '' : shareLinks}
       </div>
     </header>
@@ -701,11 +712,12 @@ async function renderTopic(topic, topicsById, share) {
         ${relatedLinks.length ? `<nav class="article-section related-topics" aria-label="Related topics"><h2>Related topics</h2><ul>${relatedLinks.join('')}</ul></nav>` : ''}
       </article>
     </div>
-    <script type="module" src="../../assets/share.js?v=2"></script>`,
+    <script type="module" src="../../assets/share.js?v=2"></script>${explorer ? '\n    <script type="module" src="../../assets/explorers/boot.mjs?v=1"></script>' : ''}`,
   });
   requireCondition(!share.answerAt || html.includes(` id="${share.answerAt}"`),
     `${topic.id}: share card answer anchor #${share.answerAt} is missing`);
   if (systemMap) validateSystemMapLinks(systemMap, html, topic.id);
+  if (explorer) validateExplorerLinks(explorer, html, topic.id);
   return html;
 }
 
@@ -727,6 +739,12 @@ await rm(dist, { recursive: true, force: true });
 await mkdir(new URL('assets/share/og/', dist), { recursive: true });
 await copyFile(new URL('src/site.css', root), new URL('assets/site.css', dist));
 await copyFile(new URL('src/system-map.css', root), new URL('assets/system-map.css', dist));
+await mkdir(new URL('assets/explorers/', dist), { recursive: true });
+const baseExplorerStyles = await readFile(new URL('src/explorers.css', root), 'utf8');
+await writeFile(new URL('assets/explorers.css', dist), `${baseExplorerStyles}\n${explorerStyles}`);
+for (const file of (await readdir(new URL('src/explorers/', root))).filter(file => file.endsWith('.mjs'))) {
+  await copyFile(new URL(`src/explorers/${file}`, root), new URL(`assets/explorers/${file}`, dist));
+}
 await copyFile(new URL('src/topic-search.js', root), new URL('assets/topic-search.js', dist));
 await copyFile(new URL('src/share.js', root), new URL('assets/share.js', dist));
 const topicShareImages = shares.filter(share => share.image).flatMap(share => [share.image, share.twitterImage]);

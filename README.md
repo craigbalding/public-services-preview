@@ -9,6 +9,7 @@ For candidate selection, use the [commissioning skill](.agents/skills/commission
 - `content/actors.json` gives actors a shared ID and display name.
 - `content/data/` holds the snapshots used by charts.
 - `content/system-maps/` holds optional clickable system overviews for selected topics. See [system map authoring](docs/system-maps.md) for the schema, evidence rules and layout checks.
+- Three topics also have interactive models for energy bills, Crown Court caseload and pub business rates. See [interactive model authoring](docs/interactive-models.md) for sources, scope and update checks. Run `npm test` before `npm run build` when changing these models.
 - `content/share-cards.json` holds each guide’s share fact, question, source ID and answer anchor. Optional images in `content/share-images/` are illustrative. The build renders PNGs from these records. Use the [share-card skill](.agents/skills/create-public-service-share-cards/SKILL.md) when creating or refreshing a record.
 - The build uses [atannex/share](https://github.com/atannex/share-js) to generate the social and email links as HTML anchors.
 

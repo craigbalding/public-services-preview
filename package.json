@@ -1,5 +1,9 @@
 {
   "private": true,
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
   "dependencies": {
     "@fortawesome/free-brands-svg-icons": "7.3.1",
     "@napi-rs/canvas": "1.2.1"
