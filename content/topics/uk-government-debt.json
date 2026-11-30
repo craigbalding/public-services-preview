@@ -7,7 +7,7 @@
   "summary": "UK public-sector net debt was £3.06 trillion, or 95.8% of GDP, at the end of October 2026. That measure covers selected debts after deducting liquid assets. The Treasury’s wider accounts also value public-sector pensions, provisions and PFI liabilities, and include assets such as land and buildings. The cost of carrying the debt reaches the budget as bonds are issued, old debt is refinanced and inflation changes payments on index-linked gilts.",
   "listingSummary": "UK public-sector debt was 95.8% of GDP in October 2026, and estimated ten-year gilt yields were above 5% in late November. What sits outside the headline debt figure, and when do higher borrowing costs reach the budget?",
   "published": "2026-11-29",
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-11-30",
   "citations": [
     "ons-finances",
     "wga",
@@ -180,6 +180,26 @@
       "url": "https://www.bankofengland.co.uk/asset-purchase-facility/2026/2025-26",
       "date": "2026-06-25",
       "reference": "Pages 11–12 and note 5. At 28 February 2026 the gilts still held had an initial purchase price of £529.1 billion and a market value of £382.080 billion. The difference was about £147 billion."
+    },
+    "budget-rule-2024": {
+      "title": "Autumn Budget 2024",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/autumn-budget-2024/autumn-budget-2024-html",
+      "date": "2024-10-30",
+      "reference": "The stated rationale for choosing net financial liabilities for the investment rule and the OBR pre-measures headroom comparison for 2029/30."
+    },
+    "budget-rule-previous": {
+      "title": "Charter for Budget Responsibility, Autumn 2022 update",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/charter-for-budget-responsibility-autumn-2022-update",
+      "reference": "Paragraph 3.3, the previous fiscal mandate based on public sector net debt excluding the Bank of England."
+    },
+    "ifs-budget-response": {
+      "title": "Autumn Budget 2024, initial IFS response",
+      "publisher": "Institute for Fiscal Studies",
+      "url": "https://ifs.org.uk/articles/autumn-budget-2024-initial-ifs-response",
+      "date": "2024-10-30",
+      "reference": "The independent assessment of the change of metric and the volatility of the net financial liabilities forecast."
     }
   },
   "actors": {
@@ -534,6 +554,16 @@
         ],
         "heading": "Why a wider measure can give a lower number",
         "id": "wider-measures"
+      },
+      {
+        "id": "fiscal-rule-measure",
+        "heading": "Why the 2024 Budget chose a different measure",
+        "text": "For its new investment rule in 2024, the Treasury chose public sector net financial liabilities, an existing ONS statistic. The previous debt rule used net debt excluding the Bank of England. The Treasury said the new measure would recognise financial assets such as loans that could generate returns. The Treasury published a comparison using the Office for Budget Responsibility’s forecast before the Budget measures. The new measure gave £20.9 billion more margin in 2029/30 than the previous measure. The Institute for Fiscal Studies acknowledged the case for a broader measure and questioned how suitable it was as a target given the volatility of its forecast.",
+        "citations": [
+          "budget-rule-previous",
+          "budget-rule-2024",
+          "ifs-budget-response"
+        ]
       },
       {
         "text": "ONS historical data put March 1976 net debt at 49.4% of GDP. That December the Chancellor told Parliament the government had sought an IMF standby arrangement and described action to replenish foreign-exchange reserves and ease pressure on sterling. That episode points to evidence about the ability to raise finance and the currency as well as the level of debt. Today’s yield curve is one part of that evidence.",

@@ -7,7 +7,7 @@
   "summary": "In England, requesting an education, health and care (EHC) needs assessment means asking the local council to look at a child or young person’s special educational needs, any related health and care needs, and what support would help. If a plan is needed, the council normally has 20 weeks from receiving the request to issue the final plan. In 2025, 46.1% of new plans covered by the timeliness measure met that deadline. The start of the child’s support is a separate milestone.",
   "listingSummary": "When someone formally asks the local council to assess a child’s special educational needs, the council normally has 20 weeks to issue a plan if one is needed. In England in 2025, around one in ten new plans in the published measure took more than a year. Once the plan arrives, when does support start?",
   "published": "2026-11-27T23:23:03Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["guide", "rules", "stats", "law"],
   "searchTerms": ["EHCP", "SEND", "special educational needs", "school support", "council assessment"],
   "sources": {
@@ -349,7 +349,7 @@
     "outcomes": [
       {
         "heading": "Measure the child’s support after the plan is issued",
-        "text": "DfE reported 718,838 active EHC plans in January 2026, 12.5% more than a year earlier. That total describes the scale of the system. Outreach, therapy or a school place can begin on different dates, so a useful outcome check would show delivery against each child’s plan and whether attendance or participation improved.",
+        "text": "DfE reported 718,838 active EHC plans in January 2026, up 12.5% in a year. It was the largest annual rise since the plans were introduced in 2014. Outreach, therapy or a school place can begin on different dates. To see whether children got the help set out in their plans, we’d need to track when support began and whether attendance or participation improved.",
         "citations": [
           "stats",
           "law",
@@ -368,7 +368,7 @@
     "cost-and-funding": [
       {
         "heading": "High-needs funding and reform",
-        "text": "The National Audit Office put the 2024/25 high-needs budget at £10.7 billion. This funds more than assessment and plan-writing. The DfE funding guide separately describes £4 billion of additional reform funding over three years from 2026/27 for schools and local authorities. Both figures have wider scope than an individual EHC plan.",
+        "text": "The National Audit Office reported that high-needs funding reached £10.7 billion in 2024/25, up 58% in real terms from 2014/15. Its 2024 review found that the system was still failing to deliver better outcomes for children and young people. DfE later announced £4 billion of additional reform funding over three years from 2026/27. Both funding figures cover more than assessment and plan-writing.",
         "citations": [
           "audit",
           "funding"

@@ -22,7 +22,7 @@
     "commercial payments"
   ],
   "published": "2026-11-28T10:31:40Z",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "sources": {
     "chase": {
       "publisher": "Office of the Small Business Commissioner",
@@ -109,6 +109,12 @@
       "title": "Commercial Payments Bill [HL]",
       "url": "https://bills.parliament.uk/bills/4128/stages",
       "reference": "Progress and first reading in the Commons on 21 October 2026"
+    },
+    "research-model": {
+      "title": "Late payments research, estimating the economic cost",
+      "publisher": "London Economics, commissioned by the Department for Business and Trade",
+      "url": "https://assets.publishing.service.gov.uk/media/688a089a6478525675738ff9/late_payments_research_impact_on_uk_economy.pdf",
+      "reference": "Table 28, central, low and high modelled costs and their components."
     }
   },
   "actors": {
@@ -230,9 +236,10 @@
         "id": "chase"
       },
       "title": "The supplier bears the cash-flow cost while the invoice goes unpaid",
-      "text": "The Department for Business and Trade’s research links late payments to time spent chasing, higher costs, forgone investment and business closures. Its UK-wide estimate of almost £11 billion a year is a modelled economic impact, distinct from the value of invoices open at a particular time.",
+      "text": "London Economics’ study for the Department for Business and Trade estimated a central cost of £10.7 billion a year. Its low and high estimates were £4.7 billion and £17.6 billion. The model combines several effects, including closures, lost investment, staff time spent chasing invoices and collection costs. It measures estimated economic impact. The value of open invoices is a separate figure.",
       "citations": [
         "research",
+        "research-model",
         "response"
       ],
       "evidenceGap": "A selected success story shows what can happen in one case. It cannot establish how often assistance leads to payment or how long other suppliers wait.",

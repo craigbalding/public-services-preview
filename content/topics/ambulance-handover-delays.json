@@ -7,7 +7,7 @@
   "summary": "An ambulance waits outside A&E when the hospital cannot take handover promptly. The hospital is responsible for the patient from arrival, but the crew can remain tied up until staff can take over. That can delay care for the person on board and the next caller.",
   "listingSummary": "One in ten ambulance handovers in England took about 69 minutes or longer in October 2026. A crew stuck at A&E can leave someone else waiting for a 999 response. What has to happen before the crew can take the next call?",
   "published": "2026-11-27T23:23:03Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["initial", "winter", "safety"],
   "searchTerms": ["ambulance queues", "hospital handover", "emergency department", "999 delays"],
   "sources": {
@@ -188,7 +188,7 @@
         "visual": "process",
         "id": "handover"
       },
-      "text": "CQC reported that the England annual mean fell from 34 minutes 57 seconds in 2024/25 to 29 minutes 52 seconds in 2025/26. In that latest financial year, 87.6% of handovers were within 45 minutes. The proportion varied widely by integrated care board area.",
+      "text": "The Care Quality Commission reported that the England annual average fell from 34 minutes 57 seconds in 2024/25 to 29 minutes 52 seconds in 2025/26. It found the service still fell short of the NHS plan’s 45-minute limit. Across England, 87.6% of handovers met it. In the lowest-performing integrated care board area, 62.5% did.",
       "citations": [
         "cqc"
       ],
@@ -263,7 +263,7 @@
           },
           {
             "label": "The wait",
-            "text": "In October 2026 the average handover time in England was 32 minutes and 11 seconds. At the 90th percentile it was 1 hour, 8 minutes and 30 seconds.",
+            "text": "In October 2026 one in ten handovers in England took about 69 minutes or longer, the longest this measure had been since January. The average was 32 minutes.",
             "citations": [
               "monthly"
             ]

@@ -58,6 +58,14 @@
       "lookFor": "Find upcoming releases and revisions. Record the population, reporting date and release date separately."
     },
     {
+      "id": "statistics-regulation",
+      "title": "Office for Statistics Regulation",
+      "url": "https://osr.statisticsauthority.gov.uk/",
+      "kind": "scrutiny",
+      "scope": "UK official statistics",
+      "lookFor": "Check published assessments and correspondence on quality, definitions and misleading uses of figures. Follow the original statistical release and any publisher response."
+    },
+    {
       "id": "govuk-services",
       "title": "GOV.UK services and information",
       "url": "https://www.gov.uk/browse",

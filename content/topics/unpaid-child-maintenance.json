@@ -7,7 +7,7 @@
   "summary": "If a Direct Pay payment is missed, the receiving parent may need to tell the Child Maintenance Service, which can move the case to Collect and Pay. There, the service tracks payments and can take enforcement action. Recovery can still be partial, leaving some or all of the money unpaid.",
   "listingSummary": "DWP arranged £306 million in child maintenance through Direct Pay in the quarter to June 2026. The money moves between parents, so a missed payment can go unnoticed by the service until a parent reports it. What changes when the state collects the money itself?",
   "published": "2026-11-27T23:23:03Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["payments", "statistics", "audit"],
   "searchTerms": ["child support", "CMS", "maintenance arrears", "Direct Pay", "Collect and Pay"],
   "sources": {
@@ -348,7 +348,7 @@
     "outcomes": [
       {
         "heading": "Compare enforcement activity with actual payment",
-        "text": "In September 2026 DWP told Parliament that £231 million was collected through enforcement in the year ending March 2026. The department’s national tables also show that £28.7 million of maintenance due through Collect and Pay remained unpaid in the June quarter. The periods and measures differ. A comparison of enforcement methods would need to track collection and sustained payment from similar starting balances.",
+        "text": "DWP told Parliament it collected £231 million through enforcement in the year ending March 2026. Its national tables record £28.7 million of maintenance due through Collect and Pay that remained unpaid in the June quarter. These are different periods and measures. For longer comparisons, DWP changed how it calculated unpaid maintenance in its March 2025 release after finding that about 2% of the debt had been categorised incorrectly. To test individual enforcement methods, follow collection and sustained payment from similar starting balances.",
         "citations": [
           "enforcement",
           "statistics",

@@ -7,7 +7,7 @@
   "summary": "A first asylum refusal can be appealed. Once appeal rights end, people with no other permission to stay are expected to leave the UK. Published figures give some historic counts, but leave unanswered how many remain after a final refusal and for how long.",
   "listingSummary": "The Home Office made more than four times as many initial asylum decisions in 2023 as in 2022. Asylum and protection appeals closed in April to June 2026 had taken 72 weeks on average. What happens when the pressure shifts from the Home Office to the tribunal?",
   "published": "2026-11-27T22:47:17Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["asylum-guide", "appeal-rights", "asylum-system", "october-letter"],
   "searchTerms": ["refused asylum seekers", "failed asylum", "asylum appeals", "removals", "returns", "immigration enforcement"],
   "related": ["prisoner-tagging"],
@@ -367,8 +367,8 @@
     "appeal-delay": {
       "title": "Faster first decisions moved pressure into the appeal queue",
       "step": { "visual": "after-refusal", "id": "appeal" },
-      "text": "The National Audit Office traced this handoff to the push to clear older asylum claims. The Home Office made more than four times as many initial decisions in 2023 as in 2022. Tribunal and legal capacity constrained the next stage. Asylum and protection appeals closed in April to June 2026 took a mean 72 weeks from lodging to closure.",
-      "citations": ["audit", "tribunals"],
+      "text": "The National Audit Office traced this handoff to the push to clear older asylum claims. The Home Office made more than four times as many initial decisions in 2023 as in 2022. Tribunal and legal capacity constrained the next stage. The tribunal closed 43% more appeals in its asylum and protection category, which includes challenges to protection being revoked, in April to June 2026 than a year earlier. It still had about 90,300 open at the end of June, up from about 59,900 a year earlier. The published mean time to close an asylum or protection appeal that quarter was 72 weeks.",
+      "citations": ["audit", "tribunals", "tribunal-tables"],
       "consequences": [
         {
           "text": "A long appeal queue prolongs uncertainty and can extend eligible asylum support. Both people whose refusals are later overturned and people who will eventually be expected to leave spend longer waiting for a final decision.",

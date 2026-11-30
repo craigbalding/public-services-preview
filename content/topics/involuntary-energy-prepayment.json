@@ -7,7 +7,7 @@
   "summary": "In Great Britain, an energy supplier must try other repayment options and assess household risk before moving a customer in debt to prepayment without consent. If credit runs out after the switch, the household can lose heat or power until it tops up or receives support.",
   "listingSummary": "A prepayment meter can collect an energy debt and leave a household without heat or power when the credit runs out. After Ofgem’s investigation, British Gas agreed to write off up to £70 million of debt for vulnerable customers. Which checks are meant to protect a household before the switch?",
   "published": "2026-11-27T23:23:03Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["guide", "code", "help"],
   "searchTerms": ["prepayment meter", "forced meter", "energy debt", "self disconnection", "Ofgem"],
   "sources": {
@@ -342,7 +342,7 @@
     "outcomes": [
       {
         "heading": "Do the safeguards prevent long losses of supply?",
-        "text": "Ofgem reported an indicative 36% fall in severe self-disconnection in its October 2026 evaluation. Its monitoring covered smart prepayment and a loss of supply longer than three hours. The evaluation identifies additional support credit as another possible influence and says it cannot yet establish causality.",
+        "text": "Ofgem reported an indicative 36% fall in severe self-disconnection in its October 2026 process evaluation. Its monitoring covered smart prepayment and a loss of supply longer than three hours. Ofgem identified another possible driver. Suppliers had been given a price-cap allowance to cover unpaid Additional Support Credit and guidance on offering it to vulnerable customers. Extra credit could also help people stay connected. Ofgem’s later impact evaluation is intended to test how much of the change came from the rules.",
         "citations": [
           "evaluation",
           "evaluation_report"

@@ -7,7 +7,7 @@
   "summary": "Cases wait for court time and for the people needed for a trial to be ready on the same date. In England and Wales, 25% of trials in the April to June 2026 effectiveness measure did not start as scheduled and needed another date.",
   "listingSummary": "In the year to June 2026, the Crown Court’s open caseload grew 3%. The number of cases open for a year or more grew 22%. What can send a case back into the queue even after it has a trial date?",
   "published": "2026-11-27T23:23:03Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["statistics", "definitions", "audit"],
   "searchTerms": ["court backlog", "trial delays", "ineffective trials", "criminal cases"],
   "sources": {
@@ -234,7 +234,7 @@
         "visual": "process",
         "id": "list"
       },
-      "text": "In April to June 2026, 25% of trials in the effectiveness measure were ineffective and needed another date. Of those, 27% were attributed to overlisting, 24% to the defence or prosecution not being ready, and 12% to defendant absence.",
+      "text": "In April to June 2026, 25% of trials in the effectiveness measure needed another date. That was within the 23% to 26% range seen since early 2024 and still well above the rates in 2019. Overlisting accounted for 27% of the trials that needed another date. The defence or prosecution being unready accounted for 24%, and the defendant being absent for 12%.",
       "citations": [
         "statistics",
         "definitions"

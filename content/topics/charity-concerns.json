@@ -5,7 +5,7 @@
   "category": "Charities and voluntary organisations",
   "scope": "England and Wales",
   "summary": "The Charity Commission assesses whether a concern about a charity points to a serious risk to beneficiaries, assets or the way trustees run it. It can offer guidance, take regulatory action or open a statutory inquiry. Everyday complaints often go to the charity itself, and fundraising or criminal concerns can have their own routes.",
-  "listingSummary": "The Charity Commission opened 1,530 regulatory concern cases in July to September 2026 and closed 814. Closures can include cases that started earlier. What happens between raising the alarm and seeing action that protects the people a charity serves?",
+  "listingSummary": "The Charity Commission’s active regulatory concern caseload rose from 2,415 to 2,999 over the three months to September 2026. What happens between raising the alarm and seeing action that protects the people a charity serves?",
   "citations": [
     "report",
     "framework",
@@ -22,7 +22,7 @@
     "statutory inquiry"
   ],
   "published": "2026-11-28T10:31:40Z",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "sources": {
     "report": {
       "publisher": "GOV.UK",
@@ -279,7 +279,7 @@
           },
           {
             "label": "What the numbers mean",
-            "text": "In July to September 2026 the Commission opened 1,530 regulatory concern cases and closed 814. The counts describe work coming in and going out. They do not follow the same cases.",
+            "text": "In July to September 2026 the Commission opened 1,530 regulatory concern cases and closed 814. The active caseload rose from 2,415 to 2,999 over the quarter. The opening and closure counts cover work entering and leaving the service across different groups of cases.",
             "citations": [
               "quarter"
             ]

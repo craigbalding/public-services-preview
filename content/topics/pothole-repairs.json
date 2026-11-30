@@ -7,7 +7,7 @@
   "summary": "The highway authority inspects a reported pothole and prioritises it according to the risk it poses to road users. A temporary patch can make the road safe while a permanent repair is arranged. Repair counts tell us how much work was done, while condition surveys show what happened to the road network.",
   "listingSummary": "An asphalt industry survey puts the total at 1.9 million potholes filled in England and Wales in 2025/26. It estimates the cost of clearing the wider road repair backlog rose 11% to £18.6 billion. When does filling a pothole fix the road?",
   "published": "2026-11-27T23:23:03Z",
-  "reviewed": "2026-11-27",
+  "reviewed": "2026-11-30",
   "citations": ["report", "kent", "redbridge", "condition"],
   "searchTerms": ["road defects", "council potholes", "highway maintenance", "temporary repair"],
   "sources": {
@@ -226,7 +226,7 @@
         "visual": "process",
         "id": "monitor"
       },
-      "text": "Local authorities reported around 10,000 km of local road receiving a maintenance treatment in the year to March 2026, up from around 9,400 km. The condition of local B and C roads improved on the national red measure, while the local A-road red share was flat at 4%.",
+      "text": "Local authorities reported around 10,000 km of local road receiving a maintenance treatment in the year to March 2026, up from around 9,400 km. The red share improved for local B and C roads and stayed at 4% for local A roads. DfT excluded Derbyshire from the national series back to 2019 after a change in how the council categorised its survey data produced a large drop in its red share. The revision moved the England figure by at most one percentage point in any year.",
       "citations": [
         "condition"
       ],
@@ -325,7 +325,7 @@
       {
         "id": "potholes-and-backlog",
         "heading": "Potholes filled and the work still to do",
-        "text": "The Asphalt Industry Alliance’s 2026 survey estimated that councils filled 1.9 million potholes in England and Wales. It put the cost of clearing the wider carriageway maintenance backlog at £18.62 billion, up 11% on the previous survey. The asphalt trade body commissioned the survey, and 79% of authorities responsible for local roads responded. Most figures cover 2025/26. The backlog is the estimated one-off cost of bringing roads up to a standard that councils can maintain cost-effectively. To tell whether individual repairs last, we’d need to follow the same locations after the work and see how often crews have to return.",
+        "text": "The Asphalt Industry Alliance’s 2026 survey estimated that councils filled 1.9 million potholes in England and Wales. It estimated that clearing the wider carriageway maintenance backlog would cost £18.62 billion, up 11% from about £16.8 billion. The previous survey’s estimate had risen about 3%. The trade body commissioned the survey and 79% of authorities responsible for local roads responded. This is an estimate in cash terms of what it would take to bring roads up to a maintainable standard. Tracking repaired locations would show how often crews have to return.",
         "citations": [
           "alarm-2026",
           "audit"
@@ -333,11 +333,12 @@
       },
       {
         "heading": "Has the road become safer and more reliable?",
-        "text": "The road condition data show what share of road length meets survey criteria for maintenance. A repair service also needs to know whether high-risk defects were made safe in time and whether the repaired sections stayed sound. An increase in reports may reflect easier reporting as well as more defects.",
+        "text": "The NAO found in 2024 that unclassified roads made up 62% of the local network and that councils were reporting their condition voluntarily. This left gaps in the national picture. From 2027, DfT plans five condition categories and says its new standard will make results from different approved survey technologies more comparable. The five categories use a different scale from the red, amber and green series. Tracking whether high-risk defects were made safe in time and stayed sound would give a more direct check on the repair service.",
         "citations": [
           "condition",
           "kent",
-          "audit"
+          "audit",
+          "method"
         ]
       },
       {

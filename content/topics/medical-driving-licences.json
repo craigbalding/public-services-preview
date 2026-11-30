@@ -5,7 +5,7 @@
   "category": "Driving",
   "scope": "Great Britain",
   "summary": "The DVLA checks whether you meet the medical standards for driving and may seek evidence from a clinician. Whether you can drive while waiting depends on your circumstances. If your licence expires during a renewal, check all the conditions under Section 88 before driving. Seek advice if your entitlement is unclear.",
-  "listingSummary": "On 12 October 2026, nearly 25,000 DVLA medical applications had been open for at least six months. If your licence runs out during that wait, what decides whether you can still drive to work tomorrow?",
+  "listingSummary": "On 12 October 2026, nearly 25,000 DVLA medical applications had been open for at least six months. The agency is aiming to decide cases in an average of 45 working days by March 2027. If your licence expires while you wait, what decides whether you can still drive?",
   "citations": [
     "after",
     "section-88",
@@ -25,7 +25,7 @@
     "driving-test-waits"
   ],
   "published": "2026-11-28T10:31:40Z",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "sources": {
     "reporting": {
       "publisher": "GOV.UK",
@@ -424,7 +424,7 @@
       {
         "id": "compare-periods",
         "heading": "How to read the average over time",
-        "text": "The accounts show the average rose from 44.1 working days in 2024–25 to 56.66 in 2025–26. The October answer gives 62.3 days for 2026–27 to date. It is too early to use that partial-year result to decide whether the March 2027 objective will be met.",
+        "text": "The annual average rose from 44.1 working days in 2024/25 to 56.66 in 2025/26, above that year’s 50-day target. The government reported 62.3 days for 2026/27 to date, against a March 2027 target of 45 working days. The average describes cases decided. The October count of cases already open for six months shows the other side of the queue.",
         "citations": [
           "accounts",
           "october-time",

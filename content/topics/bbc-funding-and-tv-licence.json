@@ -7,7 +7,7 @@
   "summary": "The TV licence costs £180 a year from April 2026. It is required to watch or record live TV on any channel or service, and to use BBC iPlayer. A household that only watches Netflix on demand is outside that rule. The fee brought in £3.88 billion in 2025/26, about 65% of BBC Group income, even as the number of licences fell. What households may have to pay under the next BBC Charter is still under review.",
   "listingSummary": "The BBC collected £36 million more in licence fees in 2025/26 even though there were 539,000 fewer licences in force at year end. A higher fee drove most of the increase. Who pays for the BBC as more viewing shifts to on-demand?",
   "published": "2026-11-29",
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-11-30",
   "citations": [
     "licence-rules",
     "licence-price",
@@ -278,7 +278,7 @@
         "id": "deliver"
       },
       "title": "Some local broadcast output has been reduced or shared",
-      "text": "Ofcom found more programme sharing between BBC local radio stations in England during lower-listening parts of the day as the BBC shifted spending towards online local news. Ofcom also approved a change to BBC Scotland’s licence in 2024. In 2025 its first-run non-network news hours fell to 494 and its separate current affairs output rose to 133 hours.",
+      "text": "Ofcom found more programme sharing between BBC local radio stations in England during lower-listening parts of the day as the BBC shifted spending towards online local news. Ofcom also approved a change to BBC Scotland’s licence in 2024. In 2025 its first-run non-network news hours fell 21% to 494, while its separate current affairs output rose from 59 to 133 hours.",
       "citations": [
         "ofcom-local",
         "ofcom-performance"
