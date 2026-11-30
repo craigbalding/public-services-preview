@@ -170,7 +170,7 @@
             "judiciary",
             "hmcts"
           ],
-          "text": "A trial resolves the contested charges by a verdict and there may be a separate sentencing hearing. Cases can close in other ways, such as a guilty plea or prosecution discontinuance. The statistics track cases closed across these routes.",
+          "text": "A trial resolves the contested charges by a verdict and there may be a separate sentencing hearing. Cases can close in other ways, such as a guilty plea or prosecution discontinuance.",
           "citations": [
             "cps",
             "statistics",
@@ -334,7 +334,7 @@
     "outcomes": [
       {
         "heading": "Why completed cases tell a different story",
-        "text": "For defendants dealt with at the Crown Court in April to June 2026, the median time from case receipt to the first main hearing was 11.3 weeks. For those dealt with by jury trial following a not guilty plea it was 49.7 weeks. The measure is calculated when the case closes. The age of open cases shows how long those cases have waited so far.",
+        "text": "Among defendants whose Crown Court cases closed in April to June 2026, the median time from case receipt to the first main hearing was 11.3 weeks. For those dealt with by jury trial following a not guilty plea it was 49.7 weeks. The age of open cases shows how long those cases have waited so far.",
         "citations": [
           "statistics",
           "definitions"

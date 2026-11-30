@@ -385,7 +385,7 @@
       "citations": ["audit", "october-letter"],
       "consequences": [
         {
-          "text": "The audit followed 5,000 people who first applied in January 2023. When the Home Office supplied the data in September 2025, the auditors found that 41% of the sample had open claims with neither an appeal decision nor a decision on further submissions pending. This illustrates unresolved cases in one application cohort. It gives no current UK-wide rate or typical wait after final refusal.",
+          "text": "The audit followed 5,000 people who first applied in January 2023. When the Home Office supplied the data in September 2025, the auditors found that 41% of the sample had open claims with neither an appeal decision nor a decision on further submissions pending. That cohort cannot establish a current UK-wide rate or a typical wait after final refusal.",
           "citations": ["audit"]
         }
       ],
@@ -399,11 +399,11 @@
       "citations": ["support-policy", "support-eligibility"],
       "consequences": [
         {
-          "text": "Off-the-books work can leave income tax and National Insurance unpaid, undercut employers that follow the rules and expose workers to exploitation. Immigration Enforcement publishes visits, arrests and penalties across immigration categories. These figures describe enforcement activity.",
+          "text": "Off-the-books work can leave income tax and National Insurance unpaid, undercut employers that follow the rules and expose workers to exploitation. Immigration Enforcement publishes visits, arrests and penalties across immigration categories.",
           "citations": ["working-impact", "working-enforcement", "working-research"]
         },
         {
-          "text": "NACCOM member organisations accommodated 912 adults in 2024/25 whose claims had been refused and whose appeal rights had ended. The figure counts people served by that charity network. England’s rough sleeping release uses a broader measure of people recently leaving asylum support, including people granted protection.",
+          "text": "NACCOM member organisations accommodated 912 adults in 2024/25 whose claims had been refused and whose appeal rights had ended. England’s rough sleeping release uses a broader measure of people recently leaving asylum support, including people granted protection.",
           "citations": ["charity-survey", "rough-sleeping"]
         }
       ],

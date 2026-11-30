@@ -286,7 +286,7 @@
       "type": "bars",
       "data": "social-housing-green-paper-responses.json",
       "description": "Question 31 asked whether the regulator’s “serious detriment” test was the right threshold for action. The test limited intervention under consumer standards to cases of serious harm to tenants or a significant risk of it. 491 people and organisations answered.",
-      "note": "Respondents chose to take part. The figures describe their answers.",
+      "note": "This was an open consultation. Estimating support among tenants overall would require a representative survey.",
       "citations": [
         "housing-responses",
         "housing-white"
@@ -300,7 +300,7 @@
         "id": "options"
       },
       "title": "The decisions can surface long after consultation closes",
-      "text": "England’s social housing consultation closed on 6 November 2018. Its summary of responses appeared on 17 November 2020, the same day as the White Paper. The government’s general guidance says it should publish a response within 12 weeks or explain why that is not possible. Here the published records show the question about the regulator’s powers, the range of answers and the policy the government settled on.",
+      "text": "England’s social housing consultation closed on 6 November 2018. Its summary of responses appeared on 17 November 2020, the same day as the White Paper. The government’s general guidance says it should publish a response within 12 weeks or explain why that is not possible.",
       "citations": [
         "housing-green",
         "housing-responses",
@@ -309,7 +309,7 @@
       ],
       "consequences": [
         {
-          "text": "The White Paper proposed removing the serious detriment test, which had limited intervention on consumer standards to serious harm or the risk of it, and introducing routine inspections for large landlords. With the response and White Paper together, a reader can see how the final proposal relates to the questions people were asked.",
+          "text": "The White Paper proposed removing the serious detriment test, which had limited intervention on consumer standards to serious harm or the risk of it, and introducing routine inspections for large landlords.",
           "citations": [
             "housing-white",
             "housing-responses"
@@ -344,7 +344,7 @@
         }
       ],
       "measure": "We’ll check for evidence calls, amendments and successive versions of the text when we follow a named Bill.",
-      "evidenceGap": "The procedure tells readers where to contribute. The effect of a particular submission requires evidence such as a minister’s explanation or an amendment linked to that evidence."
+      "evidenceGap": "The effect of a particular submission requires evidence such as a minister’s explanation or an amendment linked to that evidence."
     },
     "start-dates": {
       "step": {
@@ -361,7 +361,7 @@
       ],
       "consequences": [
         {
-          "text": "From April 2024 the regulator began proactive inspections of large landlords under its new remit. It publishes consumer judgements that tenants can look up. An inspection or published judgement tells us about oversight activity.",
+          "text": "From April 2024 the regulator began proactive inspections of large landlords under its new remit. It publishes consumer judgements that tenants can look up.",
           "citations": [
             "housing-inspections",
             "housing-standards"
@@ -500,7 +500,7 @@
       {
         "heading": "What the record says about influence",
         "id": "influence",
-        "text": "The White Paper says the reforms were informed by a review of regulation and the call for evidence published alongside the Green Paper. That shows input was part of the process. The published record gives no weight for a particular submission or group. For a different proposal, compare the consultation question, the published response, the introduced Bill and any amendments before attributing a decision to a response.",
+        "text": "The White Paper says the reforms were informed by a review of regulation and the call for evidence published alongside the Green Paper. The published record gives no weight for a particular submission or group. For a different proposal, compare the consultation question, the published response, the introduced Bill and any amendments before attributing a decision to a response.",
         "citations": [
           "housing-responses",
           "housing-white",

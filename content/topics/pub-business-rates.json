@@ -205,7 +205,7 @@
       "citations": [
         "review"
       ],
-      "note": "The earlier median change for pubs was a 22.4% fall from 2017 to 2023. The published 2017 to 2026 comparison shows a 4.1% rise. These are valuation comparisons."
+      "note": "The earlier median change for pubs was a 22.4% fall from 2017 to 2023. The published 2017 to 2026 comparison shows a 4.1% rise."
     },
     "bill-example": {
       "title": "How the same pub can have a higher valuation and a lower bill",
@@ -296,7 +296,7 @@
       },
       "question": "Does the current valuation method reflect the way pubs trade?",
       "record": "review",
-      "answer": "The commissioned review published the valuation history and asked for evidence about how the fair maintainable trade approach works in practice. The call for evidence sets out the questions for the review. It does not settle them.",
+      "answer": "The commissioned review published the valuation history and asked for evidence about how the fair maintainable trade approach works in practice.",
       "citations": [
         "review"
       ],
@@ -374,7 +374,7 @@
       {
         "id": "worked-result",
         "heading": "What the worked example shows",
-        "text": "In the worked example the finished bill falls by £202, about 2.2%, despite the 30% rise in valuation. What another pub pays depends on its rateable value, multiplier, previous relief and eligibility. The example demonstrates the calculation and gives no estimate of a typical bill change.",
+        "text": "In the worked example the finished bill falls by £202, about 2.2%, despite the 30% rise in valuation. What another pub pays depends on its rateable value, multiplier, previous relief and eligibility.",
         "citations": [
           "example",
           "relief"
@@ -403,7 +403,7 @@
       {
         "id": "funding-relief",
         "heading": "Who bears the cost of relief",
-        "text": "Ratepayers pay the bill to the council. The 2026–27 guidance sets out how central government reimburses councils for qualifying relief through grants. The October 2026 Budget scores the higher relief for pubs, social clubs and eligible live music venues at £160 million in 2027–28 and £115 million in 2028–29. These are forecast Exchequer effects for the combined measure.",
+        "text": "Ratepayers pay the bill to the council. The 2026–27 guidance sets out how central government reimburses councils for qualifying relief through grants. The October 2026 Budget forecast that higher relief across pubs, social clubs and eligible live music venues would cost the Exchequer £160 million in 2027–28 and £115 million in 2028–29.",
         "citations": [
           "relief",
           "budget"

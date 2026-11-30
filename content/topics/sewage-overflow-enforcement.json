@@ -140,7 +140,7 @@
           "actors": [
             "water-companies"
           ],
-          "text": "An event duration monitor records when discharge occurs and how long it lasts. Companies have been required to publish near-real-time storm overflow information since January 2025. An event record gives a starting point for checking what happened.",
+          "text": "An event duration monitor records when discharge occurs and how long it lasts. Companies have been required to publish near-real-time storm overflow information since January 2025.",
           "citations": [
             "data",
             "rules",
@@ -237,7 +237,7 @@
       ],
       "consequences": [
         {
-          "text": "A United Utilities case illustrates the evidence trail. The Environment Agency investigated discharges from coastal pumping stations. The company pleaded guilty to five permit offences and was fined £900,000.",
+          "text": "The Environment Agency investigated discharges from United Utilities’ coastal pumping stations. The company pleaded guilty to five permit offences and was fined £900,000.",
           "citations": [
             "case"
           ]
@@ -339,7 +339,7 @@
     "outcomes": [
       {
         "heading": "Watch pollution as well as spills",
-        "text": "The Environment Agency counted 74 serious pollution incidents from the nine companies’ sewerage and water supply assets in 2025, compared with 75 in 2024 and 47 in 2023. That series covers a wider group of assets, including problems unrelated to storm overflow operation. It adds a check on harm across the network.",
+        "text": "The Environment Agency counted 74 serious pollution incidents from the nine companies’ sewerage and water supply assets in 2025, compared with 75 in 2024 and 47 in 2023. That series covers a wider group of assets, including problems unrelated to storm overflow operation.",
         "citations": [
           "performance"
         ]
@@ -357,7 +357,7 @@
     "cost-and-funding": [
       {
         "heading": "What bills are funding",
-        "text": "Defra’s 2025 Environmental Improvement Plan sets out over £10 billion of planned investment to improve more than 2,500 storm overflows in England in 2025–30. This is a plan for investment. To follow individual company costs and effects on bills, check the price controls, including later determinations for five companies by the Competition and Markets Authority.",
+        "text": "Defra’s 2025 Environmental Improvement Plan sets out over £10 billion of planned investment to improve more than 2,500 storm overflows in England in 2025–30. To follow individual company costs and effects on bills, check the price controls, including later determinations for five companies by the Competition and Markets Authority.",
         "citations": [
           "price",
           "redetermination"

@@ -40,6 +40,12 @@ Read each summary, finding, process step and caption for the questions it raises
 
 Where the detail matters and the evidence stops short, say exactly what is unknown. Cut vague wording that adds little. Keep the detail proportionate to what it changes for the reader.
 
+## Read for cuts
+
+Read the passage without the sentence in question. Keep it if the reader loses a fact, an explanation, a qualification that affects what the evidence means, or a next step. Cut sentences that simply repeat a nearby figure or example, announce what the page will do, or tell the reader what a passage illustrates without adding an inference.
+
+Check the sentences after figures and examples, and read chart notes alongside their titles, labels and captions. Give a necessary caveat in the shortest form that explains its consequence for the reader. Keep enough context for readers who go straight to a finding or chart from a link.
+
 ## Track follow-up and delivery
 
 In “What we’re tracking”, start with what the evidence establishes and use a specific question or heading for each open point. Say what Proper State will check and what the result would tell readers. Give dates for confirmed releases or commitments at the precision of the source. Where evidence is missing or no release is scheduled, name the evidence we’ll look for. When new evidence arrives, lead with what it shows and say what’s still open.

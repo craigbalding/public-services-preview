@@ -591,7 +591,7 @@
       {
         "heading": "What the forecast says about pressure on the budget",
         "id": "forecast-interest",
-        "text": "On its public-sector measure, after accounting for the Bank of England’s Asset Purchase Facility, the OBR recorded £109 billion of debt interest in 2025/26. In October 2026 it forecast £160 billion for 2031/32. It estimated a one-percentage-point change in gilt yields and expected Bank Rate across the forecast could change the medium-term current budget deficit by £16 billion. Those figures depend on the forecast and its assumptions.",
+        "text": "On its public-sector measure, after accounting for the Bank of England’s Asset Purchase Facility, the OBR recorded £109 billion of debt interest in 2025/26. In October 2026 it forecast £160 billion for 2031/32. It estimated a one-percentage-point change in gilt yields and expected Bank Rate across the forecast could change the medium-term current budget deficit by £16 billion.",
         "citations": [
           "obr-outlook"
         ]
@@ -618,7 +618,7 @@
               ]
             },
             {
-              "text": "The Treasury describes some service concession contracts kept outside its own statement of financial position under IFRIC 12, where the contractor was judged to have greater control over use of the asset. Its notes record such commitments. The £34 billion in the reconciliation is the published PFI liability adjustment. The figures therefore depend on which accounting boundary and measurement basis is being used.",
+              "text": "The Treasury describes some service concession contracts kept outside its own statement of financial position under IFRIC 12, where the contractor was judged to have greater control over use of the asset. Its notes record such commitments. The £34 billion in the reconciliation is the published PFI liability adjustment.",
               "citations": [
                 "wga",
                 "pfi-audit"
@@ -638,7 +638,7 @@
         "id": "next-finances-release"
       },
       {
-        "text": "The Debt Management Office publishes results for its gilt operations. We’ll look at yields by maturity, the volume sold and bids at auction, alongside the Bank of England’s market curve and the Treasury’s financing remit. This will help show how conditions at issuance change and how they feed into interest costs. We’ll compare the outturn with the OBR’s October outlook when the forecast is updated.",
+        "text": "The Debt Management Office publishes results for its gilt operations. We’ll look at yields by maturity, the volume sold and bids at auction, alongside the Bank of England’s market curve and the Treasury’s financing remit. We’ll compare the outturn with the OBR’s October outlook when the forecast is updated.",
         "citations": [
           "auction-results",
           "yield-curves",

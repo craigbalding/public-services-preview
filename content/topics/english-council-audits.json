@@ -331,7 +331,8 @@
       "citations": [
         "camden-report",
         "islington-report",
-        "reform"
+        "reform",
+        "wga"
       ],
       "consequences": [
         {
@@ -344,7 +345,7 @@
         }
       ],
       "measure": "We’ll check whether Camden’s opinion changes and compare the mix of published opinions across English local bodies at the next deadline.",
-      "evidenceGap": "These reports illustrate how to read the same year’s accounts in two boroughs. The pattern for England comes from the national records."
+      "evidenceGap": "The Treasury’s breakdown of later audit opinions covers the 280 English bodies whose returns it used before audit. A national disclaimer rate would need results for the other bodies too."
     },
     "missing-returns": {
       "step": {

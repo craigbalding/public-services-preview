@@ -257,7 +257,7 @@
       },
       "question": "What did the formal investigation establish, and what powers followed?",
       "record": "case",
-      "answer": "The inquiry considered how the charity was run, including conflicts of interest. The report explains the Commission’s findings and the statutory basis for disqualification. The case shows what a published inquiry can establish after an investigation.",
+      "answer": "The inquiry considered how the charity was run, including conflicts of interest. The report explains the Commission’s findings and the statutory basis for disqualification.",
       "citations": [
         "case"
       ],
@@ -337,7 +337,7 @@
       {
         "id": "case-outcome",
         "heading": "What formal action looks like in one inquiry",
-        "text": "The Captain Tom Foundation inquiry found misconduct or mismanagement and published the reasons for its decisions. The Commission disqualified two individuals from acting as charity trustees and holding senior management functions in charities. This shows a use of powers in one case. The quarterly figures do not show how frequently other cases reach a comparable outcome.",
+        "text": "The Captain Tom Foundation inquiry found misconduct or mismanagement and published the reasons for its decisions. The Commission disqualified two individuals from acting as charity trustees and holding senior management functions in charities. The quarterly figures do not show how frequently other cases reach a comparable outcome.",
         "citations": [
           "case",
           "quarter"
@@ -346,7 +346,7 @@
       {
         "id": "separate-categories",
         "heading": "Why the published stages cannot be turned into a conversion rate",
-        "text": "In July to September 2026, the same release shows 1,186 serious incident reports opened and 55 statutory inquiries opened. They are separate categories. Dividing one count by the other would not tell you the chance that a report becomes an inquiry.",
+        "text": "In July to September 2026, the same release shows 1,186 serious incident reports opened and 55 statutory inquiries opened. The release does not link those inquiries to individual reports, so it cannot show how often a report leads to an inquiry.",
         "citations": [
           "quarter"
         ]

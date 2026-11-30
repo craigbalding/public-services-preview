@@ -285,7 +285,7 @@
       },
       "consequences": [
         {
-          "text": "People waiting for diagnosis, surgery or another procedure could have their care delayed. The minister’s answer records that in one case the attack contributed to a patient’s death. This case documents one severe consequence of the incident. A harm rate would require the number of affected patients and consistent follow-up.",
+          "text": "People waiting for diagnosis, surgery or another procedure could have their care delayed. The minister’s answer records that in one case the attack contributed to a patient’s death. A harm rate would require the number of affected patients and consistent follow-up.",
           "citations": [
             "weekly",
             "patient-harm"
@@ -299,7 +299,7 @@
         "id": "follow"
       },
       "title": "Restored testing does not by itself tell patients when postponed care will happen",
-      "text": "The cumulative number of acute outpatient appointments postponed rose from 6,199 in the 11 July update to 10,083 in the 22 August update. It then rose by 69 to 10,152 in the 26 September update. This records the slowing addition of postponements, while the restoration update describes which services were operating.",
+      "text": "The cumulative number of acute outpatient appointments postponed rose from 6,199 in the 11 July update to 10,083 in the 22 August update. It then rose by 69 to 10,152 in the 26 September update.",
       "citations": [
         "jul11",
         "aug22",
@@ -417,7 +417,7 @@
       {
         "id": "outcome-evidence",
         "heading": "What the incident can establish",
-        "text": "The case establishes that disruption at a shared supplier can cause downstream delays and serious harm. It gives no comparison of patient outcomes in comparable incidents with and without a particular resilience measure.",
+        "text": "Assessing a safeguard would require comparing patient outcomes in similar incidents with and without it.",
         "citations": [
           "incident",
           "patient-harm",
@@ -442,7 +442,7 @@
       {
         "id": "data-notification",
         "heading": "Patient notifications continued after testing recovered",
-        "text": "In August 2026, West Suffolk NHS Foundation Trust said it had written to around 70 patients whose data was affected. This was a local follow-up to the data breach. It measures notification at one trust and is separate from the figures for delayed care in south-east London.",
+        "text": "In August 2026, West Suffolk NHS Foundation Trust said it had written to around 70 patients whose data was affected.",
         "citations": [
           "incident",
           "suffolk-notification"

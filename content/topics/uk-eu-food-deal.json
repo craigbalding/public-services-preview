@@ -288,7 +288,7 @@
       "type": "bars",
       "data": "gb-eu-export-health-certificates.json",
       "description": "Export health certificates issued for Great Britain to EU exports, summed from APHA’s monthly counts for each calendar year.",
-      "note": "APHA groups meat and dairy together and reports poultry separately. These are documents issued. The tables do not link them to unique shipments, lorry journeys or weights. The UK export-value chart uses broader categories and includes Northern Ireland.",
+      "note": "APHA groups meat and dairy together and reports poultry separately. The tables do not link certificates to unique shipments, lorry journeys or weights. The UK export-value chart uses broader categories and includes Northern Ireland.",
       "citations": ["apha-certificates"]
     }
   },
@@ -306,7 +306,7 @@
       ],
       "consequences": [
         {
-          "text": "A lorry carrying several consignments can need several certificates. A mixed consignment can also need a certificate for each product type. In a 2021 example reported to Parliament, one lorry carried 500 kg of Dover sole and about nine tonnes of scallops. That gives a sense of how differently sized batches can share a vehicle.",
+          "text": "A lorry carrying several consignments can need several certificates. A mixed consignment can also need a certificate for each product type. In a 2021 example reported to Parliament, one lorry carried 500 kg of Dover sole and about nine tonnes of scallops.",
           "citations": [
             "groupage-evidence",
             "certificate-rules"
@@ -430,7 +430,7 @@
       {
         "heading": "What the growth figure measures",
         "id": "modelled-growth",
-        "text": "The impact assessment estimates that GDP could be £0.2 billion to £5.1 billion higher against projected 2040 levels than without the agreement. The figure is a modelled difference in GDP, and the assessment leaves some transition and public costs unquantified. Lower border costs may also reach shoppers, depending on how much businesses pass through. Measured results will need data after the deal takes effect.",
+        "text": "The impact assessment estimates that GDP could be £0.2 billion to £5.1 billion higher against projected 2040 levels than without the agreement. The assessment leaves some transition and public costs unquantified. Lower border costs may also reach shoppers, depending on how much businesses pass through.",
         "citations": [
           "impact"
         ]
@@ -438,7 +438,7 @@
       {
         "heading": "How much trade is in scope?",
         "id": "wider-trade",
-        "text": "UK food, feed and drink exports to the EU were £14.86 billion in 2025, about 8.2% of the £181 billion in goods exports, excluding precious metals. That gives the scale of the sector. The trade figures include whisky and exports from Northern Ireland, where EU food health rules already apply. The draft also covers goods outside those figures, such as food-contact packaging and certain disinfectants. The impact assessment gives no total for the value of exports covered by the deal or of shipments that would lose checks.",
+        "text": "UK food, feed and drink exports to the EU were £14.86 billion in 2025, about 8.2% of the £181 billion in goods exports, excluding precious metals. The trade figures include whisky and exports from Northern Ireland, where EU food health rules already apply. The draft also covers goods outside those figures, such as food-contact packaging and certain disinfectants. The impact assessment gives no total for the value of exports covered by the deal or of shipments that would lose checks.",
         "citations": [
           "food-exports",
           "eu-trade-context",
@@ -470,7 +470,7 @@
       {
         "heading": "How many certificates could the deal remove?",
         "id": "certificates-in-scope",
-        "text": "The government’s impact assessment cites 328,727 certificates issued in 2024. APHA recorded 243,915 in 2025 on the same series. The totals include certificates for live animals such as horses, as well as for food. The number that would go depends on which certificates the agreement removes. Estimating savings also requires what exporters paid for those certificates.",
+        "text": "The government’s impact assessment cites 328,727 certificates issued in 2024. APHA recorded 243,915 in 2025 on the same series. The totals include certificates for live animals such as horses, as well as for food. Estimating savings requires a count of the certificates the agreement would remove and what exporters paid for them.",
         "citations": ["impact", "apha-certificates", "food-scope"]
       },
       {

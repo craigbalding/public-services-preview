@@ -160,7 +160,7 @@
           "citations": ["eligibility", "benefit-rates", "report-a-change"],
           "note": {
             "heading": "Why a small change can create a large debt",
-            "text": "The earnings limit was designed as a proxy for whether someone could provide 35 hours of care a week alongside paid work. Under the current rule, exceeding the limit after the relevant deductions and averaging can remove the whole week’s payment. This is the cliff edge.",
+            "text": "The earnings limit was designed as a proxy for whether someone could provide 35 hours of care a week alongside paid work. Under the current rule, exceeding the limit after the relevant deductions and averaging can remove the whole week’s payment.",
             "citations": ["sayce-review", "eligibility", "budget-2026"]
           }
         },
@@ -224,7 +224,7 @@
         "title": "Act sooner on earnings alerts",
         "owner": "dwp",
         "status": "In October 2026 the minister reported that DWP had assigned more staff to checking earnings alerts and cleared the backlog. DWP processed nearly 100,000 alerts in 2025/26, about 50% more than the previous year.",
-        "evidenceGap": "The number of alerts processed tells us how much checking was done. Time to notify carers and the size of newly identified debts would show whether those checks are preventing large overpayments.",
+        "evidenceGap": "To see whether the checks prevent large overpayments, look at how soon carers are notified and how much they owe when DWP finds the debt.",
         "citations": ["minister-progress-letter"]
       }
     },

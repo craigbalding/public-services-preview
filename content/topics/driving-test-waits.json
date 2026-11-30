@@ -295,7 +295,7 @@
       },
       "consequences": [
         {
-          "text": "Someone who cannot find a suitable slot directly can face paying more, travelling to another centre or waiting longer. The £500 example illustrates the upper price reported to the audit, with no estimate of how common that price was.",
+          "text": "Someone who cannot find a suitable slot directly can face paying more, travelling to another centre or waiting longer. The audit gives no estimate of how often learners paid as much as £500.",
           "citations": [
             "audit",
             "minister"
@@ -380,7 +380,7 @@
       {
         "id": "centre-examples",
         "heading": "How waits varied between test centres",
-        "text": "In October 2026 the DVSA booking measure was 4 weeks at Bristol Kingswood and 11.5 weeks at Bristol Avonmouth. At Cambridge Brookmount Court it was 24 weeks. These are examples from the latest centre table, rather than a ranking or a live slot check.",
+        "text": "In October 2026 the DVSA booking measure was 4 weeks at Bristol Kingswood and 11.5 weeks at Bristol Avonmouth. At Cambridge Brookmount Court it was 24 weeks. These are October figures. Check the booking service for current slots.",
         "citations": [
           "stats"
         ]
@@ -413,7 +413,7 @@
       {
         "id": "two-waits",
         "heading": "Why the two waits can move in different directions",
-        "text": "The November tables put the booking measure at 20.0 weeks in August 2026 and 19.7 weeks in September. Among people who took a test, the median rose from 11.1 to 11.6 weeks over that period. In October both measures fell, and 27.5% of completed tests had still taken more than 21 weeks from booking. Compare the two measures and local availability when judging progress.",
+        "text": "The November tables put the booking measure at 20.0 weeks in August 2026 and 19.7 weeks in September. Among people who took a test, the median rose from 11.1 to 11.6 weeks over that period. In October both measures fell, and 27.5% of completed tests had still taken more than 21 weeks from booking.",
         "citations": [
           "stats",
           "definitions"

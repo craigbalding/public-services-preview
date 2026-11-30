@@ -414,7 +414,7 @@
       {
         "heading": "How support reaches households",
         "id": "household-support",
-        "text": "The October Budget announced a one-off £100 payment from January 2027 for households in Council Tax bands A to D in England, with separate funding for devolved governments. The payment is separate from Ofgem’s calculations. It affects what eligible households have available to pay, while suppliers continue to apply the tariff.",
+        "text": "The October Budget announced a one-off £100 payment from January 2027 for households in Council Tax bands A to D in England, with separate funding for devolved governments. The payment is separate from Ofgem’s calculations.",
         "citations": [
           "budget",
           "cap-update"
@@ -450,7 +450,7 @@
       {
         "heading": "How many pay through bills and taxes?",
         "id": "bill-and-tax-payers",
-        "text": "Great Britain had about 30 million domestic electricity meters, including 29.6 million operated by large suppliers in September 2026. The meter count gives the scale of the retail market. On the tax side, HMRC projects 40.8 million UK Income Tax payers in 2026/27, including Northern Ireland. The grant comes from general public funds, so there is no dedicated tax or fixed number of taxpayers covering it.",
+        "text": "Great Britain had about 30 million domestic electricity meters, including 29.6 million operated by large suppliers in September 2026. On the tax side, HMRC projects 40.8 million UK Income Tax payers in 2026/27, including Northern Ireland. The grant comes from general public funds, so there is no dedicated tax or fixed number of taxpayers covering it.",
         "citations": [
           "domestic-electricity-meters",
           "income-tax-payers",

@@ -277,7 +277,7 @@
       "charts": [
         "historic"
       ],
-      "evidenceGap": "The published 2022 experience shows what can happen under stress. The recent headline rate alone gives limited evidence on how well the service would handle a new surge.",
+      "evidenceGap": "To assess readiness for another surge, compare demand with processing capacity and check how long the oldest cases are waiting.",
       "measure": "We’ll follow the oldest applications, follow-up contact and delivery through peak weeks. For transferred cases, we’ll look for measures that count from the original receipt date.",
       "improvement": {
         "owner": "hmpo",
@@ -336,7 +336,7 @@
           {
             "date": "2023-12-04",
             "status": "provided",
-            "text": "The December Treasury progress report gave an update on measures and performance and marked the recommendation implemented. This is the date of the published progress report.",
+            "text": "The December Treasury progress report gave an update on measures and performance and marked the recommendation implemented.",
             "citations": [
               "update"
             ]
@@ -444,7 +444,7 @@
       {
         "id": "unit-cost",
         "heading": "What the Home Office estimates it costs to deliver",
-        "text": "The Home Office’s June 2026 transparency tables put the estimated full financial cost of a standard online adult UK passport at £121.66 against the £102 fee. The estimate includes processing applications, overheads such as accommodation and IT, and a share of the cost of processing British nationals at the UK border. The estimate is specific to this passport service.",
+        "text": "The Home Office’s June 2026 transparency tables put the estimated full financial cost of a standard online adult UK passport at £121.66 against the £102 fee. The estimate includes processing applications, overheads such as accommodation and IT, and a share of the cost of processing British nationals at the UK border.",
         "citations": [
           "cost-data"
         ]

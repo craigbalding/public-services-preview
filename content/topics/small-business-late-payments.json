@@ -236,17 +236,17 @@
         "id": "chase"
       },
       "title": "The supplier bears the cash-flow cost while the invoice goes unpaid",
-      "text": "London Economics’ study for the Department for Business and Trade estimated a central cost of £10.7 billion a year. Its low and high estimates were £4.7 billion and £17.6 billion. The model combines several effects, including closures, lost investment, staff time spent chasing invoices and collection costs. It measures estimated economic impact. The value of open invoices is a separate figure.",
+      "text": "London Economics’ study for the Department for Business and Trade estimated a central cost of £10.7 billion a year. Its low and high estimates were £4.7 billion and £17.6 billion. The model combines several effects, including closures, lost investment, staff time spent chasing invoices and collection costs. The value of open invoices is a separate figure.",
       "citations": [
         "research",
         "research-model",
         "response"
       ],
-      "evidenceGap": "A selected success story shows what can happen in one case. It cannot establish how often assistance leads to payment or how long other suppliers wait.",
+      "evidenceGap": "One successful case cannot establish how often the Commissioner’s help leads to payment or how long other suppliers wait.",
       "measure": "We’ll follow days from due date to payment, unpaid invoices and sums recovered, including cases that cannot use the scheme.",
       "consequences": [
         {
-          "text": "In a case published by the Commissioner, a self-employed trauma nurse went unpaid for five months on care provided under a private insurance claim. The office contacted the insurer and reported recovery of £8,500.79. The case shows how a wait can build up debt for a supplier.",
+          "text": "In a case published by the Commissioner, a self-employed trauma nurse went unpaid for five months on care provided under a private insurance claim. The office contacted the insurer and reported recovery of £8,500.79.",
           "citations": [
             "case"
           ]

@@ -223,7 +223,7 @@
     "repeat-repairs": {
       "title": "A completed job can leave the underlying problem in place",
       "step": { "visual": "hazard-response", "id": "fix-cause" },
-      "text": "The regulator counted about 15.6 million responsive repairs completed in 2025/26. Separately, it recorded more than 2.6 million jobs closed without completion during the year and over 1.2 million still in progress at year end. Those figures describe work orders. They do not show whether the same hazard returned at the same home.",
+      "text": "The regulator counted about 15.6 million responsive repairs completed in 2025/26. Separately, it recorded more than 2.6 million jobs closed without completion during the year and over 1.2 million still in progress at year end. The figures count jobs, so they cannot tell us whether a hazard returned at the same home.",
       "citations": ["repair-performance"],
       "metrics": ["closed-without-completion"],
       "consequences": [
@@ -322,7 +322,7 @@
         "citations": ["phase-two-impact", "phase-two"]
       },
       {
-        "text": "These sources give sector spending and estimates of the extra administrative work. A reliable cost per hazard resolved would link staff time, visits, permanent work, repeat jobs and any temporary accommodation to the same case.",
+        "text": "A reliable cost per hazard resolved would link staff time, visits, permanent work, repeat jobs and any temporary accommodation to the same case.",
         "citations": ["provider-finances", "phase-two-impact"]
       }
     ],

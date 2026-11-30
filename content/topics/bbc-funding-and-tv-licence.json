@@ -265,7 +265,7 @@
       "title": "World Service weekly reach fell during the savings period and rose in 2025/26",
       "type": "trend",
       "data": "bbc-world-service-weekly-reach.json",
-      "description": "Reported global reach across platforms in an average week, in millions. These are selected financial years.",
+      "description": "Reported weekly global reach across platforms in selected financial years, in millions.",
       "citations": [
         "world-audit",
         "bbc-accounts"
@@ -295,7 +295,7 @@
           ]
         }
       ],
-      "evidenceGap": "The total drop in licences includes different reasons. A count of licences alone cannot show how many households changed how they watch or how many still needed a licence.",
+      "evidenceGap": "Licence counts cannot show how many households changed how they watch or how many still needed a licence.",
       "measure": "We’ll compare the number of licences at the same point each year and track how fee changes, take-up and enforcement estimates affect revenue."
     },
     "local-output": {
@@ -465,7 +465,7 @@
         "id": "world-audience"
       },
       {
-        "text": "In Scotland, Ofcom found a shift from non-network news hours towards current affairs after a change to the operating licence. The count tells us about the mix of programmes. Whether the new mix works better for audiences needs separate reach and satisfaction evidence.",
+        "text": "In Scotland, Ofcom found a shift from non-network news hours towards current affairs after a change to the operating licence. Whether the new mix works better for audiences needs separate reach and satisfaction evidence.",
         "citations": [
           "ofcom-performance"
         ]

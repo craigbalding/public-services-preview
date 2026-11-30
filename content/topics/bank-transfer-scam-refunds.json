@@ -4,7 +4,7 @@
   "title": "Will my bank refund me if I’m tricked into making a transfer?",
   "category": "Money and fraud",
   "scope": "United Kingdom",
-  "summary": "Your payment firm generally has to reimburse eligible UK bank transfer scams for payments made from 7 October 2024. The rules cover Faster Payments and CHAPS, usually up to £85,000 per claim. Report the scam to the firm promptly. It will check the payment, the evidence and any exception before deciding.",
+  "summary": "Your payment firm generally has to reimburse eligible UK bank transfer scams for payments made from 7 October 2024. The rules cover Faster Payments and CHAPS, usually up to £85,000 per claim. Report the scam to the firm promptly.",
   "listingSummary": "The payments regulator says firms closed 82% of the Faster Payments scam claims it tracked in January to March 2026 within five business days. A quick refusal counts too. What makes the difference between a fast decision and getting your money back?",
   "citations": [
     "rules",
@@ -387,7 +387,7 @@
       {
         "id": "firm-cost",
         "heading": "What the firms pay for",
-        "text": "Frontier Economics estimated the reimbursement policy increased firms’ costs by £44 million to £56 million a year, including prevention, claims handling, disputes, reporting and compliance. Those costs measure work and systems. Money reimbursed is a transfer back to victims and should be shown separately.",
+        "text": "Frontier Economics estimated the reimbursement policy increased firms’ costs by £44 million to £56 million a year, including prevention, claims handling, disputes, reporting and compliance. Reimbursements to victims are separate from those operating costs.",
         "citations": [
           "policy",
           "review"

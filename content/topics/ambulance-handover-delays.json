@@ -188,7 +188,7 @@
         "visual": "process",
         "id": "handover"
       },
-      "text": "The Care Quality Commission reported that the England annual average fell from 34 minutes 57 seconds in 2024/25 to 29 minutes 52 seconds in 2025/26. It found the service still fell short of the NHS plan’s 45-minute limit. Across England, 87.6% of handovers met it. In the lowest-performing integrated care board area, 62.5% did.",
+      "text": "The Care Quality Commission reported that the England annual average fell from 34 minutes 57 seconds in 2024/25 to 29 minutes 52 seconds in 2025/26. Across England, 87.6% of handovers met the NHS plan’s 45-minute limit. In the lowest-performing integrated care board area, 62.5% did.",
       "citations": [
         "cqc"
       ],
@@ -310,7 +310,7 @@
     "outcomes": [
       {
         "heading": "A faster handover is one part of safer care",
-        "text": "The mean improved between the two financial years, while October 2026 showed the slowest mean and 90th percentile since January. Those are different reporting windows. A stronger evaluation would follow changes in time to assessment, treatment and harm reports for comparable patients alongside handover times.",
+        "text": "The mean improved between the two financial years, while October 2026 showed the slowest mean and 90th percentile since January. A stronger evaluation would follow changes in time to assessment, treatment and harm reports for comparable patients alongside handover times.",
         "citations": [
           "cqc",
           "monthly",
@@ -330,7 +330,7 @@
     "cost-and-funding": [
       {
         "heading": "Funding and staff time",
-        "text": "DHSC reported more than £450 million of capital investment across the 2025/26 urgent and emergency care programme. It paid for measures including expanded urgent treatment centres, connected care records and nearly 1,000 replacement ambulances. The figure covers the wider programme. The cost of a handover also includes the time of ambulance and hospital staff already on duty.",
+        "text": "DHSC reported more than £450 million of capital investment across the 2025/26 urgent and emergency care programme. It paid for measures including expanded urgent treatment centres, connected care records and nearly 1,000 replacement ambulances. The cost of a handover also includes the time of ambulance and hospital staff already on duty.",
         "citations": [
           "finance",
           "programme",

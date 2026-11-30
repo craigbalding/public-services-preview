@@ -436,7 +436,7 @@
           "title": "Evidence on curfews under community orders",
           "blocks": [
             {
-              "text": "A separate study in England and Wales compared people given an electronically monitored curfew as part of a community order with a matched group. Estimated reconviction for offences committed in the first 83 days was 17% versus 22%. People given a monitored curfew also received fewer warnings for breaking probation requirements and were more likely to complete other requirements during the order. This study assessed the monitored curfew as part of the sentence.",
+              "text": "A separate study in England and Wales compared people given an electronically monitored curfew as part of a community order with a matched group. Estimated reconviction for offences committed in the first 83 days was 17% versus 22%. People given a monitored curfew also received fewer warnings for breaking probation requirements and were more likely to complete other requirements during the order.",
               "citations": ["curfew-impact-evaluation"]
             }
           ]
@@ -454,7 +454,7 @@
       },
       {
         "heading": "What the service spends",
-        "text": "HM Prison and Probation Service reported £123 million of resource spending on electronic monitoring in 2025/26. Its accounts record £110.8 million under electronic monitoring goods and services, up from £106.8 million the previous year. These are different views of spending for the service across order types.",
+        "text": "HM Prison and Probation Service reported £123 million of resource spending on electronic monitoring in 2025/26. Its accounts record £110.8 million under electronic monitoring goods and services, up from £106.8 million the previous year.",
         "citations": ["monitoring-annual-spend", "monitoring-goods-and-services"]
       },
       {
@@ -647,7 +647,7 @@
         "owner": "ministry-of-justice",
         "status": "The Ministry partly accepted the recommendation to publish more detail. Its October action plan targets March 2027 for completing a data quality review.",
         "measure": "We’ll follow the share of notifications with a recorded risk assessment and enforcement decision, and how long those decisions take.",
-        "evidenceGap": "The inspection sample provides a starting point. A consistent national series would make it possible to track progress across forces.",
+        "evidenceGap": "Tracking changes across police forces requires comparable figures on how quickly they respond to alerts.",
         "citations": ["action-plan", "inspection"]
       },
       "consequences": [

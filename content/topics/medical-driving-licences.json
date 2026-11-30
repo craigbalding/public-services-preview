@@ -166,7 +166,7 @@
             "driving-healthcare",
             "drivers"
           ],
-          "text": "DVLA may write to a doctor or consultant, arrange an examination, or request a driving assessment, eyesight test or driving test. This makes some cases depend on information held outside the agency.",
+          "text": "DVLA may write to a doctor or consultant, arrange an examination, or request a driving assessment, eyesight test or driving test.",
           "citations": [
             "after",
             "clinicians"
@@ -436,7 +436,7 @@
       {
         "id": "medical-spending",
         "heading": "What the DVLA accounts show",
-        "text": "DVLA’s 2025–26 accounts include £18.968 million for medical practitioners, compared with £19.774 million in 2024–25. That is one agency operating-cost line. It leaves out parts of the casework journey, and the accounts explain that driver and vehicle fees and costs are pooled for recovery purposes.",
+        "text": "DVLA’s 2025–26 accounts include £18.968 million for medical practitioners, compared with £19.774 million in 2024–25. That line covers only part of the cost of a medical case. The accounts pool driver and vehicle fees and costs.",
         "citations": [
           "accounts"
         ]
