@@ -1,0 +1,11 @@
+{
+  "asOf": "2025-12-31",
+  "unit": "Certificates issued",
+  "groupLabel": "APHA commodity group and year",
+  "series": [
+    { "label": "Meat and dairy · 2024", "value": 182599 },
+    { "label": "Meat and dairy · 2025", "value": 117863 },
+    { "label": "Fish and fish products · 2024", "value": 53877 },
+    { "label": "Fish and fish products · 2025", "value": 44883 }
+  ]
+}

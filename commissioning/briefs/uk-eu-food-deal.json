@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "id": "uk-eu-food-deal",
+  "topic": "uk-eu-food-deal",
+  "kind": "new",
+  "status": "complete",
+  "commissionedOn": "2026-11-30",
+  "checkedOn": "2026-11-30",
+  "title": "Which British food exports would get an easier route into the EU?",
+  "category": "Trade and regulation",
+  "scope": "UK trade in food, with the Great Britain to EU shipment route as the worked example and Northern Ireland treated separately",
+  "reader": "A reader who wants to know what changes for exporters when the UK and EU adopt common food health rules.",
+  "primaryAngle": "Use comparable 2025 EU export values to choose a shipment facing checks today. Compare covered meat or dairy goods with whisky, which is outside the food agreement.",
+  "secondaryAngle": "Explain the operating contributions, the 4% fee and how future EU rules would take effect in the UK. Use carbon only as a short comparison.",
+  "lastingValue": "Shipment costs, border waits and the implementation of common rules can be checked as the agreement takes effect.",
+  "signals": [
+    {
+      "kind": "policy",
+      "observedOn": "2026-11-20",
+      "detail": "The summit announced the food agreement and a March 2028 target.",
+      "sources": [
+        "food-scope"
+      ]
+    },
+    {
+      "kind": "scrutiny",
+      "observedOn": "2026-11-26",
+      "detail": "The Bill and draft treaty were published for scrutiny.",
+      "sources": [
+        "bill",
+        "food-treaty"
+      ]
+    },
+    {
+      "kind": "release",
+      "observedOn": "2026-11-30",
+      "detail": "Defra and HMRC data distinguish the scale of meat, dairy, beverages and seafood exports.",
+      "sources": [
+        "food-exports",
+        "commodity-exports",
+        "fish-exports"
+      ]
+    }
+  ],
+  "sources": {
+    "food-treaty": {
+      "title": "Draft agreement on a common sanitary and phytosanitary area",
+      "publisher": "Cabinet Office, deposited in Parliament",
+      "url": "https://data.parliament.uk/DepositedPapers/Files/DEP2026-0718/20261126_Draft_agreement_on_SPS_area_for_publication.pdf",
+      "role": "process",
+      "locator": "Draft subject to legal review. Consultation and alignment in Articles 12–17, financial contributions in Article 43 and Annex 3.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "food-scope": {
+      "title": "UK–EU Summit 2026: food agreement explainer",
+      "publisher": "UK Government",
+      "url": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-sps-html",
+      "role": "process",
+      "locator": "Scope, exceptions, changes to certification and checks, and the 1 March 2028 target subject to procedures.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "food-exports": {
+      "title": "Agriculture in the United Kingdom 2025: overseas trade",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2025/chapter-13-overseas-trade",
+      "role": "delivery",
+      "locator": "Table 13.1c, UK exports to EU countries by SITC division, in millions of pounds at 2025 prices.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "commodity-exports": {
+      "title": "Overseas Trade Statistics: UK exports to the EU by commodity",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.uktradeinfo.com/trade-data/ots-custom-table/",
+      "role": "delivery",
+      "locator": "January to December 2025, EU exports by value. Sum the CN8 lines in heading 0406 for cheese and curd, 0204 for sheep and goat meat, and subheading 220830 for whisky.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "fish-exports": {
+      "title": "UK sea fisheries annual statistics report 2025",
+      "publisher": "Marine Management Organisation",
+      "url": "https://www.gov.uk/government/statistics/uk-sea-fisheries-annual-statistics-report-2025",
+      "role": "delivery",
+      "locator": "Section 4, Table 4.3a value worksheet, 2025 columns for France and Total EU 27.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "impact": {
+      "title": "European Partnership Bill impact assessment",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/european-partnership-bill/european-partnership-bill-impact-assessment-html",
+      "role": "cost",
+      "locator": "Evidence base, costs and benefits to businesses and households, unquantified public costs, and footnote 37 on certification fees.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "bill": {
+      "title": "European Partnership Bill, as introduced",
+      "publisher": "UK Parliament",
+      "url": "https://bills.parliament.uk/bills/4337",
+      "role": "scrutiny",
+      "locator": "First reading and Bill 193. Clauses 2–4 cover implementation and adoption. The tracker shows the latest stage.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "hauliers": {
+      "title": "Logistics, hauliers and trade intermediaries: preparing for changes",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/guidance/logistics-hauliers-and-trade-intermediaries-preparing-your-business-for-changes",
+      "role": "process",
+      "locator": "Changes to inspections, mixed loads and continued customs requirements.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "apha-certificates": {
+      "title": "Export health certificates issued between Great Britain and the EU",
+      "publisher": "Animal and Plant Health Agency",
+      "url": "https://www.data.gov.uk/dataset/73c14239-aaac-475e-a64e-6d79ec92409b/export-health-certificates-live-animals-and-animal-product-origins-issued-between-gb-and-eu-by-apha",
+      "role": "delivery",
+      "locator": "Full-year December 2024 and 2025 tables. Sum the monthly APHA counts. The tables identify commodity groups and give no weights or counts of unique consignments.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    }
+  },
+  "ratings": {
+    "usefulness": {
+      "level": "high",
+      "reason": "The guide explains which exporters can expect a practical change and which paperwork stays."
+    },
+    "urgency": {
+      "level": "medium",
+      "reason": "The Bill is before Parliament and delivery is planned for 2028."
+    },
+    "coverage": {
+      "level": "high",
+      "reason": "This is the catalogue’s first guide to food trade and border checks."
+    },
+    "evidence": {
+      "level": "high",
+      "reason": "Primary draft text, current guidance and trade data can establish the process and its scale."
+    }
+  },
+  "evidenceGap": "APHA publishes certificates issued by commodity group, without matching consignment weights, actual charges or a unique shipment count. Outcomes under the agreement, final public implementation costs and the full annual contribution are still open.",
+  "draftingChecks": [
+    "Use the same 2025 EU destination and UK basis when ranking groups. Separate UK export value from GB shipment exposure and from expected cash savings.",
+    "Compare both certificate fee ranges and identify other requirements that stay. Avoid extrapolating from the seafood example.",
+    "Check the treaty fee base, procedural status and limits of automatic rule changes against the draft texts."
+  ],
+  "nextCheck": {
+    "when": "2027-01-11",
+    "what": "Editorial check for the next Bill stage, draft implementing regulations and more detail on the first annual contribution."
+  },
+  "decisionReason": "Approved for publication on 30 November 2026 after checking the trade and certificate figures, the scope of the draft agreement and its dispute provisions."
+}

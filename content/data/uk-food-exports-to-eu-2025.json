@@ -1,0 +1,35 @@
+{
+  "asOf": "2025-12-31",
+  "unit": "£ million",
+  "groupLabel": "Export group",
+  "series": [
+    {
+      "label": "Beverages",
+      "value": 2890
+    },
+    {
+      "label": "Meat and preparations",
+      "value": 1889
+    },
+    {
+      "label": "Dairy and eggs",
+      "value": 1801
+    },
+    {
+      "label": "Cereals and preparations",
+      "value": 1772
+    },
+    {
+      "label": "Coffee, tea, cocoa and spices",
+      "value": 1562
+    },
+    {
+      "label": "Miscellaneous edible preparations",
+      "value": 1406
+    },
+    {
+      "label": "Fish and preparations",
+      "value": 1251
+    }
+  ]
+}

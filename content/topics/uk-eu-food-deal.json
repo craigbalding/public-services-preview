@@ -1,0 +1,491 @@
+{
+  "id": "uk-eu-food-deal",
+  "template": "topic-v7",
+  "title": "Which British food exports would get an easier route into the EU?",
+  "category": "Trade and regulation",
+  "scope": "Great Britain to EU food trade · Northern Ireland covered separately",
+  "summary": "The draft UK–EU food deal would remove routine food health checks and export health certificates for covered shipments from Great Britain, including meat and dairy. Wine and spirits marketing standards sit outside the deal, and customs rules continue to apply. In return, the UK would keep its rules in the covered areas aligned with the EU’s and contribute to shared systems and agencies. The target date is 1 March 2028, subject to the UK and EU completing their procedures.",
+  "listingSummary": "The UK sold £1.5 billion of whisky to the EU in 2025. The food deal leaves spirits marketing rules as they are, while a shipment of British cheese could lose a health certificate and a routine border check. Which exporters stand to gain, and what rules would Britain have to follow in return?",
+  "published": "2026-11-30",
+  "reviewed": "2026-11-30",
+  "citations": [
+    "food-scope",
+    "food-treaty",
+    "hauliers"
+  ],
+  "searchTerms": [
+    "EU reset",
+    "European Partnership Bill",
+    "food deal",
+    "SPS agreement",
+    "export health certificate",
+    "food checks",
+    "Windsor Framework",
+    "dynamic alignment"
+  ],
+  "related": [
+    "uk-government-debt"
+  ],
+  "sources": {
+    "food-exports": {
+      "title": "Agriculture in the United Kingdom 2025: overseas trade",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2025/chapter-13-overseas-trade",
+      "reference": "Table 13.1c, UK exports to EU countries by SITC division, in millions of pounds at 2025 prices."
+    },
+    "commodity-exports": {
+      "title": "Overseas Trade Statistics: UK exports to the EU by commodity",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.uktradeinfo.com/trade-data/ots-custom-table/",
+      "reference": "January to December 2025, EU exports by value. Sum the CN8 lines in heading 0406 for cheese and curd, 0204 for sheep and goat meat, and subheading 220830 for whisky."
+    },
+    "fish-exports": {
+      "title": "UK sea fisheries annual statistics report 2025",
+      "publisher": "Marine Management Organisation",
+      "url": "https://www.gov.uk/government/statistics/uk-sea-fisheries-annual-statistics-report-2025",
+      "reference": "Section 4, Table 4.3a value worksheet, 2025 columns for France and Total EU 27."
+    },
+    "food-treaty": {
+      "title": "Draft agreement on a common sanitary and phytosanitary area",
+      "publisher": "Cabinet Office, deposited in Parliament",
+      "url": "https://data.parliament.uk/DepositedPapers/Files/DEP2026-0718/20261126_Draft_agreement_on_SPS_area_for_publication.pdf",
+      "date": "2026-11-26",
+      "reference": "Draft subject to legal review. Article 3 on scope, Articles 12–17 on consultation and alignment, Articles 27–31 on disputes, and Article 43 and Annex 3 on financial contributions."
+    },
+    "food-scope": {
+      "title": "UK–EU Summit 2026: food agreement explainer",
+      "publisher": "UK Government",
+      "url": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-sps-html",
+      "date": "2026-11-20",
+      "reference": "Scope, exceptions, changes to certification and checks, and the 1 March 2028 target subject to procedures."
+    },
+    "hauliers": {
+      "title": "Logistics, hauliers and trade intermediaries: preparing for changes",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/guidance/logistics-hauliers-and-trade-intermediaries-preparing-your-business-for-changes",
+      "reference": "Changes to inspections, mixed loads, imports to Great Britain from non-EU countries and continued customs requirements."
+    },
+    "impact": {
+      "title": "European Partnership Bill impact assessment",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/european-partnership-bill/european-partnership-bill-impact-assessment-html",
+      "date": "2026-11-26",
+      "reference": "Evidence base, costs and benefits to businesses and households, unquantified public costs, and footnote 37 on certification fees."
+    },
+    "bill": {
+      "title": "European Partnership Bill, as introduced",
+      "publisher": "UK Parliament",
+      "url": "https://bills.parliament.uk/bills/4337",
+      "date": "2026-11-26",
+      "reference": "First reading and Bill 193. Clauses 2–4 cover implementation and adoption. The tracker shows the latest stage."
+    },
+    "delegated-powers": {
+      "title": "European Partnership Bill: delegated powers memorandum",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/european-partnership-bill/european-partnership-bill-delegated-powers-memorandum-html",
+      "date": "2026-11-26",
+      "reference": "Paragraphs 19–26, 48–52 and 62 on timing, scrutiny, and automatic changes to rules already adopted."
+    },
+    "ni": {
+      "title": "How the SPS Agreement affects Northern Ireland",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/guidance/how-the-sps-agreement-affects-northern-ireland",
+      "reference": "EU food health rules already apply in Northern Ireland. Separate changes affect goods moving from Great Britain to Northern Ireland."
+    },
+    "domestic-rules": {
+      "title": "Food and drink changes: preparing your businesses",
+      "publisher": "Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/guidance/food-and-drink-changes-preparing-your-businesses",
+      "reference": "Novel food authorisations, transition arrangements and food-contact materials, including bisphenol A."
+    },
+    "eu-explainer": {
+      "title": "Questions and answers on EU–UK relations",
+      "publisher": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/qanda_26_2511/QANDA_26_2511_EN.pdf",
+      "date": "2026-11-20",
+      "reference": "Sections on the SPS agreement, Northern Ireland and linking emissions trading systems."
+    },
+    "carbon-treaty": {
+      "title": "Draft agreement to link the UK and EU emissions trading schemes",
+      "publisher": "Cabinet Office, deposited in Parliament",
+      "url": "https://data.parliament.uk/DepositedPapers/Files/DEP2026-0718/20261126_Draft_ETS_Linking_agreement_for_publication.pdf",
+      "date": "2026-11-26",
+      "reference": "Article 43 and Annex 3 on the operating contribution and participation fee."
+    },
+    "customs-comparison": {
+      "title": "Export or move composite food products",
+      "publisher": "Department for Environment, Food and Rural Affairs and Animal and Plant Health Agency",
+      "url": "https://www.gov.uk/guidance/export-or-move-composite-food-products",
+      "reference": "Current requirements and differences by ingredients and shelf stability."
+    },
+    "eu-trade-context": {
+      "title": "Statistics on UK trade with the EU",
+      "publisher": "House of Commons Library",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-7851/",
+      "reference": "Section 2, 2025 goods and services trade with EU countries, excluding precious metals."
+    },
+    "apha-certificates": {
+      "title": "Export health certificates issued between Great Britain and the EU",
+      "publisher": "Animal and Plant Health Agency",
+      "url": "https://www.data.gov.uk/dataset/73c14239-aaac-475e-a64e-6d79ec92409b/export-health-certificates-live-animals-and-animal-product-origins-issued-between-gb-and-eu-by-apha",
+      "reference": "December 2024 and December 2025 full-year tables. Sum January to December for Fish and Fish Products, Meat & Dairy Products, and Total. APHA reports documents issued from third-party records by month and commodity group."
+    },
+    "groupage-evidence": {
+      "title": "Seafood and meat exports to the EU",
+      "publisher": "House of Commons Environment, Food and Rural Affairs Committee",
+      "url": "https://publications.parliament.uk/pa/cm5801/cmselect/cmenvfru/1189/118905.htm",
+      "reference": "Paragraphs 17 and 21 on multiple consignments per lorry and Waterdance’s example of a shared load in 2021."
+    },
+    "certificate-rules": {
+      "title": "Get an export health certificate",
+      "publisher": "Animal and Plant Health Agency and Department for Environment, Food and Rural Affairs",
+      "url": "https://www.gov.uk/guidance/get-an-export-health-certificate",
+      "reference": "When exports need a certificate, including mixed consignments with more than one type of product."
+    },
+    "trade-agreement": {
+      "title": "UK–EU Trade and Cooperation Agreement",
+      "publisher": "Foreign, Commonwealth and Development Office",
+      "url": "https://www.gov.uk/government/publications/ukeu-and-eaec-trade-and-cooperation-agreement-ts-no82021",
+      "reference": "Article 735 on the provisions that can be covered by dispute settlement."
+    }
+  },
+  "actors": {
+    "food-exporters": {
+      "role": "Prepare the paperwork and arrange the journey or use a customs agent or haulier.",
+      "citations": [
+        "hauliers"
+      ]
+    },
+    "eu-food-border-authorities": {
+      "role": "Check covered food and other animal or plant products under the import rules that currently apply.",
+      "citations": [
+        "impact",
+        "food-scope"
+      ]
+    },
+    "hmrc": {
+      "role": "Administers UK customs requirements, which continue alongside the food rules.",
+      "citations": [
+        "hauliers"
+      ]
+    },
+    "defra": {
+      "role": "Explains what will change for businesses and prepares the domestic food health rules.",
+      "citations": [
+        "domestic-rules",
+        "food-scope"
+      ]
+    },
+    "european-commission": {
+      "role": "Would consult the UK on specified new measures and issue annual calls for funds under the draft treaty.",
+      "citations": [
+        "food-treaty"
+      ]
+    },
+    "uk-parliament-houses": {
+      "role": "Consider the implementing Bill and scrutinise regulations under the procedures it sets.",
+      "citations": [
+        "bill",
+        "delegated-powers"
+      ]
+    }
+  },
+  "visuals": {
+    "journey": {
+      "title": "From preparing a food shipment to clearing the border",
+      "steps": [
+        {
+          "id": "prepare",
+          "label": "Work out which food checks apply",
+          "actors": [
+            "food-exporters",
+            "defra"
+          ],
+          "text": "Start with the product and route. A shipment of cheese from Great Britain falls under animal-product rules. A product such as a biscuit with some dairy ingredients can face a different requirement depending on its ingredients and whether it needs chilling.",
+          "citations": [
+            "food-scope",
+            "customs-comparison"
+          ]
+        },
+        {
+          "id": "certify",
+          "label": "Get the required paperwork",
+          "actors": [
+            "food-exporters"
+          ],
+          "text": "Under the current arrangements covered shipments need an export health certificate. The food deal would remove that requirement for covered movements. A haulier putting different products on the same lorry may see paperwork fall for several parts of the load.",
+          "citations": [
+            "impact",
+            "hauliers"
+          ]
+        },
+        {
+          "id": "border",
+          "label": "Clear food controls and customs",
+          "actors": [
+            "eu-food-border-authorities",
+            "hmrc"
+          ],
+          "text": "Today a covered consignment can face document and physical checks. Under the deal, routine food health checks would go for most covered movements. Customs declarations and rules of origin would continue where applicable.",
+          "citations": [
+            "food-scope",
+            "hauliers",
+            "eu-explainer"
+          ]
+        },
+        {
+          "id": "align",
+          "label": "Keep the shared rules up to date",
+          "actors": [
+            "european-commission",
+            "defra",
+            "uk-parliament-houses"
+          ],
+          "text": "The draft treaty requires the UK to keep up with changes to covered EU rules. It provides for UK consultation on specified draft measures and observer access in some cases. The UK would have no vote in the EU committees it observes. The Bill sets out how measures would take effect here.",
+          "citations": [
+            "food-treaty",
+            "bill",
+            "delegated-powers"
+          ]
+        }
+      ]
+    }
+  },
+  "charts": {
+    "export-baseline": {
+      "title": "Meat and dairy each export more to the EU than seafood",
+      "type": "bars",
+      "data": "uk-food-exports-to-eu-2025.json",
+      "description": "The seven largest of 11 UK food, feed and drink groups by EU export value in 2025. Values are in £ million.",
+      "note": "All 11 groups totalled £14,861 million. The values include Northern Ireland and measure trade, so a group’s value alone cannot establish how many consignments face food health checks.",
+      "citations": [
+        "food-exports"
+      ]
+    },
+    "certificate-counts": {
+      "title": "APHA issued more certificates for meat and dairy than for fish",
+      "type": "bars",
+      "data": "gb-eu-export-health-certificates.json",
+      "description": "Export health certificates issued for Great Britain to EU exports, summed from APHA’s monthly counts for each calendar year.",
+      "note": "APHA groups meat and dairy together and reports poultry separately. These are documents issued. The tables do not link them to unique shipments, lorry journeys or weights. The UK export-value chart uses broader categories and includes Northern Ireland.",
+      "citations": ["apha-certificates"]
+    }
+  },
+  "issues": {
+    "which-shipments": {
+      "step": {
+        "visual": "journey",
+        "id": "certify"
+      },
+      "title": "Certificate costs depend on how goods are shipped",
+      "text": "Meat and dairy were bigger exports to the EU than fish by value. APHA’s certificate records also show more paperwork for meat and dairy. It issued 117,863 certificates for that group in 2025, about 2.6 times the 44,883 it issued for fish and fish products. Both counts fell from 2024. The series counts certificates issued for Great Britain to EU exports and uses different groups from the UK trade figures.",
+      "citations": [
+        "food-exports",
+        "apha-certificates"
+      ],
+      "consequences": [
+        {
+          "text": "A lorry carrying several consignments can need several certificates. A mixed consignment can also need a certificate for each product type. In a 2021 example reported to Parliament, one lorry carried 500 kg of Dover sole and about nine tonnes of scallops. That gives a sense of how differently sized batches can share a vehicle.",
+          "citations": [
+            "groupage-evidence",
+            "certificate-rules"
+          ]
+        },
+        {
+          "text": "The impact assessment puts typical fees at £80–£200 per certificate for seafood and £113–£200 for other agri-foods. At an illustrative £150, one certificate adds £1.50 per kg to a 100 kg consignment and 15p per kg to a one-tonne consignment. Border checks can add separate costs. The assessment cites an average of £31 per load for identity checks on meat and dairy exports.",
+          "citations": [
+            "impact"
+          ]
+        },
+        {
+          "text": "Seafood still matters on particular routes. In 2025, £362 million of the UK’s £381 million in salmon exports to the EU went to France.",
+          "citations": ["fish-exports"]
+        }
+      ],
+      "evidenceGap": "The published counts do not show the typical weight per certificate, how many certificates covered each load or what exporters actually paid. Those are needed to compare the cost by sector or estimate savings across all affected shipments.",
+      "measure": "We’ll look for shipment weights, fees paid, certificates per load and waiting times on like-for-like routes before and after the agreement starts.",
+      "charts": [
+        "export-baseline",
+        "certificate-counts"
+      ]
+    },
+    "several-borders": {
+      "step": {
+        "visual": "journey",
+        "id": "border"
+      },
+      "title": "Removing food controls leaves a customs step",
+      "text": "UK exports of cheese and curd to the EU were £697 million in 2025. A covered shipment of cheese from Great Britain would lose its routine export health certificate and food checks. Whisky exports were £1.52 billion. The deal leaves spirits marketing standards outside its scope. Customs requirements still apply to both types of shipment.",
+      "citations": [
+        "commodity-exports",
+        "food-scope",
+        "hauliers"
+      ],
+      "consequences": [
+        {
+          "text": "For a lorry carrying cheese, food checks are one part of the journey. The exporter or agent would still have to complete applicable customs paperwork. The separate effect on GB shipments to Northern Ireland comes through the Windsor Framework.",
+          "citations": [
+            "hauliers",
+            "ni"
+          ]
+        }
+      ],
+      "evidenceGap": "The draft sets out which requirements change. The effect on total transit time depends on how much delay came from food health controls in the first place.",
+      "measure": "We’ll check whether ports and traders report shorter waits or easier consolidation of mixed loads on the same routes."
+    },
+    "who-sets-rules": {
+      "step": {
+        "visual": "journey",
+        "id": "align"
+      },
+      "title": "Some producers would follow new rules even when they sell only in Britain",
+      "text": "The draft treaty commits the UK to ongoing alignment in the areas it covers. The Bill as introduced would allow some amendments to rules already adopted in the UK to take effect automatically. Its memorandum uses updates to the EU’s list of authorised food additives as an example. The original adoption and other regulations can follow parliamentary procedures that vary with the change.",
+      "citations": [
+        "food-treaty",
+        "bill",
+        "delegated-powers"
+      ],
+      "consequences": [
+        {
+          "text": "Some novel foods authorised in Great Britain may need new authorisation, reformulation or withdrawal from the GB market. Specific products already authorised before the agreement applies, including certain cell-cultivated and precision-fermentation products, have a transition through October 2029.",
+          "citations": [
+            "domestic-rules",
+            "food-scope"
+          ]
+        }
+      ],
+      "evidenceGap": "The cost of complying depends on the final regulations and products affected. The impact assessment does not quantify these transition costs.",
+      "measure": "We’ll compare the enacted powers and draft regulations with the Bill and look for evidence on the cost and timing of adapting products."
+    }
+  },
+  "sections": {
+    "at-a-glance": [
+      {
+        "takeaways": [
+          {
+            "label": "What could move faster",
+            "text": "Covered meat, dairy, fish and other products would lose routine food health certificates and checks. Customs still applies where required.",
+            "citations": [
+              "food-scope",
+              "hauliers"
+            ]
+          },
+          {
+            "label": "Which exports are at stake",
+            "text": "Meat and dairy with eggs made up about a quarter of food, feed and drink exports to the EU in 2025. Whisky alone was £1.52 billion, and the deal excludes spirits marketing standards.",
+            "citations": [
+              "food-exports",
+              "commodity-exports",
+              "food-scope"
+            ]
+          },
+          {
+            "label": "What comes with the deal",
+            "text": "The UK would keep covered rules aligned and make an annual contribution. The draft gives a formula. We’re tracking the first published total and the rules Parliament is asked to consider.",
+            "citations": [
+              "food-treaty",
+              "bill",
+              "impact"
+            ]
+          }
+        ]
+      }
+    ],
+    "how-it-works": [
+      {
+        "visual": "journey"
+      }
+    ],
+    "what-needs-fixing": [
+      {
+        "issues": [
+          "which-shipments",
+          "several-borders",
+          "who-sets-rules"
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "heading": "What the growth figure measures",
+        "id": "modelled-growth",
+        "text": "The impact assessment estimates that GDP could be £0.2 billion to £5.1 billion higher against projected 2040 levels than without the agreement. The figure is a modelled difference in GDP, and the assessment leaves some transition and public costs unquantified. Lower border costs may also reach shoppers, depending on how much businesses pass through. Measured results will need data after the deal takes effect.",
+        "citations": [
+          "impact"
+        ]
+      },
+      {
+        "heading": "How much trade is in scope?",
+        "id": "wider-trade",
+        "text": "UK food, feed and drink exports to the EU were £14.86 billion in 2025, about 8.2% of the £181 billion in goods exports, excluding precious metals. That gives the scale of the sector. The trade figures include whisky and exports from Northern Ireland, where EU food health rules already apply. The draft also covers goods outside those figures, such as food-contact packaging and certain disinfectants. The impact assessment gives no total for the value of exports covered by the deal or of shipments that would lose checks.",
+        "citations": [
+          "food-exports",
+          "eu-trade-context",
+          "ni",
+          "food-treaty",
+          "impact"
+        ]
+      },
+      {
+        "heading": "Could other goods be affected?",
+        "id": "other-goods",
+        "text": "The food deal adds no routine checks or paperwork for unrelated exports such as cars. It would extend EU restrictions on bisphenol A to food-contact packaging sold in Great Britain, subject to exceptions and transition periods. Some covered goods imported from outside the EU could also face additional certification in Great Britain.",
+        "citations": ["food-treaty", "domestic-rules", "hauliers"]
+      },
+      {
+        "heading": "What if there is a dispute?",
+        "id": "dispute-remedies",
+        "text": "If one side breaches the food deal and fails to comply with an arbitration ruling, draft Article 31 allows the other to suspend some obligations under the wider UK–EU trade agreement. That could affect other goods. Any suspension would have to be necessary and proportionate.",
+        "citations": ["food-treaty", "trade-agreement"]
+      }
+    ],
+    "cost-and-funding": [
+      {
+        "heading": "How many certificates could the deal remove?",
+        "id": "certificates-in-scope",
+        "text": "The government’s impact assessment cites 328,727 certificates issued in 2024. APHA recorded 243,915 in 2025 on the same series. Both figures cover all its commodity groups, including equine exports and other live animals. The total that would go depends on which certificates the agreement removes. Estimating savings also requires what exporters paid for those certificates.",
+        "citations": ["impact", "apha-certificates", "food-scope"]
+      },
+      {
+        "heading": "How the UK contribution would be calculated",
+        "id": "participation-fee",
+        "text": "The draft food treaty sets an annual operating contribution for shared systems and agencies, including the European Food Safety Authority. The starting formula uses UK GDP relative to EU GDP and the relevant budgets. A participation fee adds 4% of the operating contribution. The European Commission would issue an annual call for funds to the UK government. The impact assessment gives no final annual amount.",
+        "citations": [
+          "food-treaty",
+          "impact"
+        ]
+      },
+      {
+        "heading": "The carbon agreement uses a similar formula",
+        "id": "carbon-contribution",
+        "text": "A separate agreement would let UK and EU carbon-market operators use each other’s allowances while both systems continue. Its draft also sets an operating contribution plus 4% of that amount. The payments fund participation in the relevant arrangements. The Commission says linking could also form the basis for mutual exemptions from carbon border charges, subject to each side’s procedures.",
+        "citations": [
+          "carbon-treaty",
+          "eu-explainer"
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "heading": "How will future rules be scrutinised?",
+        "id": "check-parliament",
+        "text": "The European Partnership Bill was introduced on 26 November 2026. The government says it will publish draft regulations and give Parliament a chance to scrutinise the signed treaties. We’ll follow the Bill and compare the draft regulations with the powers it gives ministers and the checks Parliament can make.",
+        "citations": [
+          "bill",
+          "delegated-powers"
+        ]
+      },
+      {
+        "heading": "Will it cost less to send the same shipment?",
+        "id": "check-outcomes",
+        "text": "The UK and EU are aiming for 1 March 2028 for the food agreement. We’ll look for the final treaty, annual contribution and rules for each route. For a fair comparison, we’ll look for certificates used, shipment weights, fees and waiting times for similar goods on the same routes before and after it applies.",
+        "citations": [
+          "food-scope",
+          "food-treaty",
+          "hauliers"
+        ]
+      }
+    ],
+    "sources": []
+  }
+}
