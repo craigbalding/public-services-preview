@@ -40,6 +40,14 @@ Read each summary, finding, process step and caption for the questions it raises
 
 Where the detail matters and the evidence stops short, say exactly what is unknown. Cut vague wording that adds little. Keep the detail proportionate to what it changes for the reader.
 
+## Make material terms usable
+
+When a term changes entitlement, access, obligations, cost or the interpretation of a figure, explain how to apply it. Words such as “eligible”, “qualifying”, “vulnerable”, “reasonable” and “promptly” can carry decisive conditions. Check the current primary rule or guidance and state the relevant population, jurisdiction, conditions, exclusions, thresholds and time limits. Include only what can materially change the answer. Where judgement is required, explain who decides and what evidence matters; do not invent a bright-line test.
+
+Put the essentials at first material use or link directly to a visible explanation on the page. Expanding an acronym, substituting a synonym, citing the rule or giving one example is insufficient if readers still cannot apply it. Distinguish coverage from grounds for refusal and limits on the amount or outcome. Explain any remaining route when exclusion from one scheme does not settle the reader’s question.
+
+Test the page alone with a scenario that meets the condition, one that fails it and one with a decisive fact missing. A reader should be able to answer **yes**, **no** or **what information or judgement is still needed**, and explain why. Check the answers against the primary source; repair missing or misleading conditions before publication. Keep examples on the page where they improve understanding, rather than adding a checklist to every topic.
+
 ## Read for cuts
 
 Read the passage without the sentence in question. Keep it if the reader loses a fact, an explanation, a qualification that affects what the evidence means, or a next step. Cut sentences that simply repeat a nearby figure or example, announce what the page will do, or tell the reader what a passage illustrates without adding an inference.

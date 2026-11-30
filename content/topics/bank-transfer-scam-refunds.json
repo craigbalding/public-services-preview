@@ -5,6 +5,9 @@
   "category": "Money and fraud",
   "scope": "United Kingdom",
   "summary": "Your payment firm generally has to reimburse eligible UK bank transfer scams for payments made from 7 October 2024. The rules cover Faster Payments and CHAPS, usually up to £85,000 per claim. Report the scam to the firm promptly.",
+  "termLinks": {
+    "eligible": "what-is-app"
+  },
   "listingSummary": "The payments regulator says firms closed 82% of the Faster Payments scam claims it tracked in January to March 2026 within five business days. A quick refusal counts too. What makes the difference between a fast decision and getting your money back?",
   "citations": [
     "rules",
@@ -21,7 +24,7 @@
     "impersonation scam"
   ],
   "published": "2026-11-28T10:31:40Z",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "sources": {
     "rules": {
       "publisher": "Payment Systems Regulator",
@@ -65,6 +68,50 @@
       "title": "Decision DRN-5677203",
       "url": "https://www.financial-ombudsman.org.uk/decision/DRN-5677203.pdf",
       "reference": "Individual dispute about a payment to a trader and an APP scam refund"
+    },
+    "policy-detail": {
+      "publisher": "Payment Systems Regulator",
+      "title": "APP scams reimbursement requirement: consolidated policy statement (PS25/5)",
+      "url": "https://www.psr.org.uk/media/rhelv4op/ps25-5-app-scams-reimbursement-consolidated-policy-statement-may-2025.pdf",
+      "reference": "Sections 3.2–3.10 and 3.31–3.53: coverage, exclusions, limits, caution and vulnerability; publication dated May 2025"
+    },
+    "chaps-rules": {
+      "publisher": "Bank of England",
+      "title": "CHAPS reimbursement rules — Annex A to the CHAPS Reference Manual",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/payments/chaps/chaps-reimbursement--rules-annex-1.pdf",
+      "reference": "Glossary and sections 3.4–3.11: covered customers and accounts, account control, exclusions and the final-payment reporting deadline"
+    },
+    "ombudsman-rules": {
+      "publisher": "Financial Ombudsman Service",
+      "title": "APP fraud and other scams involving authorised payments or withdrawals",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/fraud-scams/app-fraud-scams-involving-authorised-payments",
+      "reference": "Scope, gross negligence, excess, cap and assessment where the reimbursement rules do not apply"
+    },
+    "fca-payment-routes": {
+      "publisher": "Financial Conduct Authority",
+      "title": "Fraudulent payments",
+      "url": "https://www.fca.org.uk/consumers/fraudulent-payments",
+      "date": "2026-05-15",
+      "reference": "Unauthorised payments, the former voluntary code and card chargeback routes"
+    },
+    "fps-rules": {
+      "publisher": "Pay.UK",
+      "title": "Faster Payments reimbursement rules — Schedule 4, version 4.0",
+      "url": "https://www.wearepay.uk/wp-content/uploads/2024/12/FPS-Reimbursement-Rules-Schedule-4-v4.0.pdf",
+      "date": "2026-05-01",
+      "reference": "Sections 3.3–3.11 and 4.9–4.15: scope, refusal, reporting, reimbursement timing and closure"
+    },
+    "complaint-deadlines": {
+      "publisher": "Financial Ombudsman Service",
+      "title": "Fraud and scams — resolving complaints",
+      "url": "https://www.financial-ombudsman.org.uk/businesses/resolving-complaint/complaints-deal/fraud-scams",
+      "reference": "Final or holding response within 15 business days; final response within 35 business days"
+    },
+    "ombudsman-time-limits": {
+      "publisher": "Financial Ombudsman Service",
+      "title": "Time limits",
+      "url": "https://www.financial-ombudsman.org.uk/consumers/complaints-can-help/expect/time-limits",
+      "reference": "Normally six months from the date on the firm’s final response to refer a complaint; exceptions"
     }
   },
   "actors": {
@@ -112,9 +159,9 @@
             "payment-customers",
             "sending-payment-firm"
           ],
-          "text": "Contact the sending bank or payment firm as soon as possible. There is a 13-month reporting limit under the rules. Explain what happened and keep evidence such as payment details and messages.",
+          "text": "Contact the sending bank or payment firm as soon as you discover or suspect the scam, and within 13 months of the final scam payment in the claim. Keep evidence such as payment details, messages and any circumstances that affected your ability to protect yourself.",
           "citations": [
-            "rules",
+            "policy-detail",
             "ombudsman"
           ]
         },
@@ -124,11 +171,11 @@
           "actors": [
             "sending-payment-firm"
           ],
-          "text": "The firm checks whether the customer was tricked into sending money, when the transfer happened and whether it used Faster Payments or CHAPS between UK accounts. A dispute with a genuine seller over faulty goods follows different rules. The Financial Ombudsman also handles complaints about scams involving other payments, including card payments.",
+          "text": "The firm checks whether the claim is eligible under the coverage and refusal rules above. It needs to establish the payment route, dates, account control and evidence of deception, and assess any relevant vulnerability. Ask it to identify the specific condition or exception behind a refusal.",
           "citations": [
-            "rules",
-            "dashboard",
-            "ombudsman"
+            "policy-detail",
+            "chaps-rules",
+            "ombudsman-rules"
           ]
         },
         {
@@ -138,10 +185,10 @@
             "sending-payment-firm",
             "receiving-payment-firm"
           ],
-          "text": "Eligible claims usually have a five-business-day timetable. The firm can pause the clock to gather information within the rules, with an overall decision limit of 35 business days. It should consider vulnerability when applying the rules.",
+          "text": "Eligible claims must normally be reimbursed within five business days of reporting. The firm can pause that clock while gathering information allowed by the rules, but must close the claim within 35 business days. An accepted claim must be reimbursed before it is closed.",
           "citations": [
-            "rules",
-            "policy"
+            "fps-rules",
+            "chaps-rules"
           ],
           "note": {
             "heading": "Why both firms bear the cost",
@@ -158,10 +205,11 @@
             "payment-customers",
             "financial-ombudsman"
           ],
-          "text": "Complain to the firm first and ask why it refused or limited the refund. If dissatisfied after the firm has had its chance to respond, the customer can take the case to the Financial Ombudsman Service.",
+          "text": "Complain to the firm first and ask which condition or exception led to the refusal or reduced refund. It must normally send a final response within 15 business days; exceptional delays require a holding response by then and a final response within 35 business days. These run from the complaint, separately from the reimbursement timetable. You can refer the complaint to the Ombudsman after a final response or a missed applicable deadline, normally within six months of the date on the final response.",
           "citations": [
             "ombudsman",
-            "rules"
+            "complaint-deadlines",
+            "ombudsman-time-limits"
           ]
         }
       ]
@@ -174,9 +222,10 @@
       "population": "Reported consumer Faster Payments scam claims that firms closed",
       "period": "January to March 2026",
       "type": "Regulator dashboard",
-      "basis": "Includes decisions to reimburse and decisions to reject a claim. It measures closure rather than when money arrived.",
+      "basis": "Includes refunded and rejected claims. Under the scheme rules, an accepted claim must be reimbursed before closure. This is not the percentage of claimants who received a refund within five days.",
       "citations": [
-        "dashboard"
+        "dashboard",
+        "fps-rules"
       ]
     },
     "amount": {
@@ -218,7 +267,7 @@
       "metrics": [
         "five-day"
       ],
-      "evidenceGap": "The decision-time dataset leaves out claims still open at the end of the reporting period. It does not report the date the customer could actually use a refund.",
+      "evidenceGap": "The closure statistic combines refunds and rejections and excludes claims still open at the end of the reporting period. It does not show refund timing separately by outcome.",
       "measure": "We’ll look for time from report to money returned by outcome, alongside open claims and time spent waiting for evidence.",
       "consequences": [
         {
@@ -292,9 +341,10 @@
         "takeaways": [
           {
             "label": "The claim",
-            "text": "For an eligible UK bank transfer scam, report it to the sending firm as soon as possible and within 13 months. Keep the evidence of what persuaded you to send the money.",
+            "text": "Check whether the claim is eligible: the customer, payment route, account control, dates and refusal grounds matter. Report promptly and within 13 months of the final scam payment in the claim.",
             "citations": [
-              "rules"
+              "policy-detail",
+              "chaps-rules"
             ]
           },
           {
@@ -319,16 +369,116 @@
     ],
     "how-it-works": [
       {
-        "visual": "journey"
+        "id": "what-is-app",
+        "heading": "Does the refund scheme cover me?",
+        "text": "Authorised push payment (APP) fraud means you were tricked into approving a transfer to someone you did not intend to pay, or for a purpose different from the one you were led to believe. All three coverage checks below must be met. The firm must then assess the exclusions and any grounds for refusal.",
+        "citations": [
+          "policy-detail",
+          "chaps-rules"
+        ]
       },
       {
-        "id": "what-is-app",
-        "heading": "Which scams this covers",
-        "text": "Authorised push payment fraud is the regulator’s name for a scam in which someone is tricked into sending the payment themselves. Raising a claim with the firm starts the reimbursement process. The Ombudsman’s guide explains separate routes for unauthorised payments and cards.",
-        "citations": [
-          "rules",
-          "ombudsman"
+        "takeaways": [
+          {
+            "label": "Who paid",
+            "text": "An individual; a microenterprise with fewer than 10 people and annual turnover or a balance-sheet total no greater than €2 million; or a charity with annual income below £1 million.",
+            "citations": [
+              "chaps-rules"
+            ]
+          },
+          {
+            "label": "Which payment",
+            "text": "A transfer on or after 7 October 2024, sent from a UK account to another UK account through Faster Payments or CHAPS. You must not control the receiving account. Being in your name alone does not establish control: the test is whether you can access it and make payments.",
+            "citations": [
+              "policy-detail",
+              "chaps-rules"
+            ]
+          },
+          {
+            "label": "Reporting deadline",
+            "text": "The claim must be reported within 13 months of the final scam payment included in it. For a series of payments, only those made on or after 7 October 2024 fall under these rules. Report as soon as you discover or suspect the scam; delay within that deadline is assessed under the refusal rules below.",
+            "citations": [
+              "policy-detail"
+            ]
+          }
         ]
+      },
+      {
+        "id": "outside-refund-scheme",
+        "heading": "What falls outside these rules?",
+        "text": "International transfers, card, cash, cheque and cryptocurrency payments follow other routes. A transfer into an account you control is outside this scheme; a later payment from it needs its own assessment. Payments for unlawful purposes and genuine civil disputes with suppliers, where there was no fraud, are excluded.",
+        "citations": [
+          "policy-detail",
+          "ombudsman-rules"
+        ]
+      },
+      {
+        "text": "Accounts provided by credit unions, municipal banks and national savings banks are excluded; CHAPS also excludes accounts provided by financial market infrastructures. A transfer between customers of the same firm may be processed internally rather than through Faster Payments or CHAPS. Such internal transfers fall outside the mandatory rules, although the PSR expects firms to treat them consistently. If the route is unclear, ask the firm which system carried the payment and which protection applies.",
+        "citations": [
+          "policy-detail",
+          "chaps-rules",
+          "ombudsman-rules"
+        ]
+      },
+      {
+        "id": "refund-refusal",
+        "heading": "When can the firm refuse a covered claim?",
+        "text": "It can refuse a fraudulent claim or one where the customer was complicit in the fraud. It can also refuse if it proves gross negligence in failing to consider a specific warning about the payment, report promptly, answer reasonable information requests, or cooperate with police reporting when asked. Ordinary carelessness is not enough; the firm must prove the exception applies.",
+        "citations": [
+          "policy-detail",
+          "ombudsman-rules"
+        ]
+      },
+      {
+        "text": "The gross-negligence exception and the optional excess cannot be applied if vulnerability materially affected your ability to protect yourself from this scam. The firm must assess your circumstances and their effect on the scam, rather than assume that a diagnosis or age alone settles the question. Explain any relevant vulnerability and evidence when reporting.",
+        "citations": [
+          "policy-detail",
+          "chaps-rules"
+        ]
+      },
+      {
+        "id": "refund-other-routes",
+        "heading": "If these rules do not cover me, can I still get a refund?",
+        "text": "Possibly. Payments made from 28 May 2019 to 6 October 2024 may fall under the former voluntary reimbursement code if your firm had signed up. Other payment types have different protections, and firms can reimburse voluntarily. If you did not authorise the payment, separate unauthorised-payment rules apply. Complain to the firm if you disagree with its decision. The Ombudsman can still consider whether the provider should have prevented the loss or done more to recover the money, even where these rules do not require a refund.",
+        "citations": [
+          "ombudsman",
+          "ombudsman-rules",
+          "fca-payment-routes"
+        ]
+      },
+      {
+        "id": "refund-examples",
+        "details": {
+          "title": "Three examples: covered, outside the scheme, or more information needed",
+          "blocks": [
+            {
+              "heading": "Covered payment",
+              "text": "An individual is tricked into paying a fake seller £1,000 by Faster Payments between ordinary UK bank accounts after 7 October 2024. They do not control the receiving account and report the scam the next day. The payment is within the scheme. If there is no valid refusal ground, reimbursement is due; an optional excess of up to £100 can reduce it unless the vulnerability protection applies.",
+              "citations": [
+                "policy-detail",
+                "ombudsman-rules"
+              ]
+            },
+            {
+              "heading": "Outside this scheme",
+              "text": "The same person pays the fake seller by debit card. That payment is outside these bank-transfer rules. The card provider may instead be able to pursue a chargeback. A claim being outside this scheme does not settle whether money can be recovered.",
+              "citations": [
+                "fca-payment-routes"
+              ]
+            },
+            {
+              "heading": "More information needed",
+              "text": "A customer pays a trader by UK Faster Payments but the goods never arrive. Non-delivery alone does not establish a scam. The firm needs evidence of what was promised, what the trader intended and what happened: a fake seller who intended to deceive is different from a genuine supplier failing to deliver. The customer can challenge that assessment through the complaints route.",
+              "citations": [
+                "rules",
+                "ombudsman-rules"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "visual": "journey"
       },
       {
         "details": {
@@ -378,9 +528,10 @@
       {
         "id": "refund-cost",
         "heading": "What the customer can be left to bear",
-        "text": "Firms may charge an excess of up to £100 on eligible claims. The PSR guidance excludes vulnerable consumers from that excess. The standard cap is £85,000 per claim, although firms can choose to reimburse more. The Ombudsman service is free for consumers.",
+        "text": "For eligible claims, the mandatory reimbursement cap is £85,000 per claim and the firm may deduct an excess of up to £100. That excess can leave a small claim with no payment; it cannot be applied where the vulnerability protection described above applies. The cap still applies to vulnerable consumers. Firms can choose to pay more, and the Ombudsman can consider whether the firm should have prevented additional loss. Its service is free for consumers.",
         "citations": [
-          "rules",
+          "policy-detail",
+          "ombudsman-rules",
           "ombudsman"
         ]
       },

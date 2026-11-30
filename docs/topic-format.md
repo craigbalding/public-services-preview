@@ -7,6 +7,7 @@ New topics use the [v7 template](../content/templates/topic-v7.json). Each topic
 | Material | Location and references |
 |---|---|
 | Title and scope | `id`, `title`, `category`, `scope`, `summary`, `published`, `reviewed`, `citations`. Use `summary` for a direct answer with its most important qualification. |
+| Material terms | Optional `termLinks` maps a word or phrase to an existing block or section ID, for example `"eligible": "what-is-app"`. It links whole-word matches, ignoring case, in the opening summary, takeaways, process-step text and text blocks. Keep the explanation visible and apply the playbook’s [scenario check](topic-playbook.md#make-material-terms-usable). The build rejects missing targets; text remains escaped. |
 | Topic cards | Optional `listingSummary` invites the reader to open the guide with a specific finding and a question the guide can help answer. The listings use `summary` when this field is absent. The guide should cite the evidence for the card’s claim. |
 | Finding other guides | Optional `searchTerms` lists terms readers may use that the title or summary does not contain. Optional `related` lists the IDs of live guides that answer a natural follow-up. |
 | Source record | `sources` keyed by source ID, with `title`, `publisher`, HTTPS `url` and available `date` and `reference`. Keep published source ordering stable so numbered references retain their targets. |

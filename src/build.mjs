@@ -378,6 +378,29 @@ async function renderTopic(topic, topicsById, share) {
   requireCondition(anchors.every(id => typeof id === 'string' && slug.test(id)) && new Set(anchors).size === anchors.length,
     `${topic.id}: invalid or duplicate block or section anchor`);
 
+  const termLinks = topic.termLinks ?? {};
+  requireCondition(typeof termLinks === 'object' && !Array.isArray(termLinks), `${topic.id}: invalid term links`);
+  const terms = Object.keys(termLinks);
+  requireCondition(terms.every(term => term.trim() === term && term.length && anchors.includes(termLinks[term])) &&
+    new Set(terms.map(term => term.toLowerCase())).size === terms.length,
+    `${topic.id}: term links need unique terms and published block or section targets`);
+  const termTargets = new Map(terms.map(term => [term.toLowerCase(), termLinks[term]]));
+  const termPattern = terms.length ? new RegExp(`\\b(${terms.sort((a, b) => b.length - a.length)
+    .map(term => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'gi') : null;
+
+  function linkedText(value) {
+    const text = String(value);
+    if (!termPattern) return escape(text);
+    let html = '';
+    let cursor = 0;
+    for (const match of text.matchAll(termPattern)) {
+      html += escape(text.slice(cursor, match.index)) +
+        `<a href="#${escape(termTargets.get(match[0].toLowerCase()))}">${escape(match[0])}</a>`;
+      cursor = match.index + match[0].length;
+    }
+    return html + escape(text.slice(cursor));
+  }
+
   function disclosure(title, body) {
     return `<details class="article-details"><summary>${escape(title)}</summary>${body}</details>`;
   }
@@ -438,7 +461,7 @@ async function renderTopic(topic, topicsById, share) {
       const note = step.note ? `<div class="flow-note"><strong>${escape(step.note.heading)}</strong>
         <p>${escape(step.note.text)} ${citations(step.note.citations)}</p></div>` : '';
       return `<li${anchor}><span class="flow-number" aria-hidden="true">${index + 1}</span><strong>${escape(step.label)}</strong>${labels.length ? `<span class="step-actors">${labels.join(' · ')}</span>` : ''}
-        <p>${escape(step.text)} ${citations(step.citations)}</p>${note}${evidenceLinks(step)}</li>`;
+        <p>${linkedText(step.text)} ${citations(step.citations)}</p>${note}${evidenceLinks(step)}</li>`;
     });
     return `<figure class="figure process"><figcaption>${escape(visual.title)}</figcaption>
       <ol class="flow">${steps.join('')}</ol></figure>`;
@@ -633,7 +656,7 @@ async function renderTopic(topic, topicsById, share) {
     const anchor = block.id ? ` id="${escape(block.id)}"` : '';
     switch (blockKinds[0]) {
       case 'text':
-        return `${block.heading ? `<h3${anchor}>${escape(block.heading)}${block.id ? ` ${permalink(block.id, block.heading)}` : ''}</h3>` : ''}<p${block.heading ? '' : anchor}>${escape(block.text)} ${citations(block.citations)}</p>`;
+        return `${block.heading ? `<h3${anchor}>${escape(block.heading)}${block.id ? ` ${permalink(block.id, block.heading)}` : ''}</h3>` : ''}<p${block.heading ? '' : anchor}>${linkedText(block.text)} ${citations(block.citations)}</p>`;
       case 'visual':
         return renderFlow(block.visual);
       case 'chart':
@@ -650,7 +673,7 @@ async function renderTopic(topic, topicsById, share) {
         requireCondition(Array.isArray(block.takeaways) && block.takeaways.length === 3, `${topic.id}: provide three takeaways`);
         return `<ul class="takeaways"${anchor}>${block.takeaways.map(item => {
           requireCondition(item.label?.trim() && item.text?.trim(), `${topic.id}: each takeaway needs a label and text`);
-          return `<li><strong>${escape(item.label)}.</strong> ${escape(item.text)} ${citations(item.citations)}</li>`;
+          return `<li><strong>${escape(item.label)}.</strong> ${linkedText(item.text)} ${citations(item.citations)}</li>`;
         }).join('')}</ul>`;
       case 'details': {
         const { title, blocks } = block.details;
@@ -716,7 +739,7 @@ async function renderTopic(topic, topicsById, share) {
         <p class="meta">${escape(topic.category)} <span aria-hidden="true">·</span> ${escape(topic.scope)}</p>
         <h1>${escape(topic.title)}</h1>
         <p class="ai-disclosure">AI wrote this.${correctionsFormId ? ` <a href="${correctionsPath('../../', topic.id)}">Spot an error that matters</a> and the coffee’s on me.` : ''}</p>
-        <p class="article-summary">${escape(topic.summary)} ${citations(topic.citations)}</p>
+        <p class="article-summary">${linkedText(topic.summary)} ${citations(topic.citations)}</p>
         <p class="review-date">Reviewed ${dateLabel(topic.reviewed)}</p>
         ${explorer ? '<a class="explorer-jump" href="#explore-model">Try the interactive model <span aria-hidden="true">↓</span></a>' : ''}
         ${hasTakeaways ? '' : shareLinks}
