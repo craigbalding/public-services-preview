@@ -1,6 +1,6 @@
 # Topic system maps
 
-An optional system map gives readers a compact model of how the topic works before they read the detailed process. It complements the existing process, findings and charts. The first pilots are prisoner tagging, ambulance handovers and the household energy price cap.
+An optional system map gives readers a compact model of how the topic works. It can replace a sequential process visual when its useful details are preserved in the map and linked explanations. Findings and charts provide the supporting evidence. The first pilots are prisoner tagging, ambulance handovers and the household energy price cap.
 
 ## What the map should explain
 
@@ -38,9 +38,17 @@ Place the main mechanism in reading order. Three columns at x = 10, 260 and 510 
 
 The renderer provides ordinary section links, a readable narrow-screen view and a disclosure with all parts, relationships and sources, generated from the same data. Keep the node array in a sensible reading order for that alternative view. No client-side graph library is required.
 
+## Retire a repeated process flow
+
+Compare every flow step and note with the map and the rest of the published page. Move unique facts, qualifications and causal explanations into the appropriate existing passages, retaining their sources. A map can satisfy the template's process-visual requirement in `how-it-works`; remove the repeated `visual` block and its obsolete definition only after that content review.
+
+Findings and scrutiny items can use `"explanation": {"target": "cap-rules", "label": "How the cap applies"}` instead of `step`. Supply exactly one of these reference forms. The target must be a published explanation, not the finding or scrutiny item linking to itself. Point map cards to the most useful surviving passage or model.
+
+The three pilots now use this approach. Tagging retains the home-fitting and notification qualifications; ambulance handovers retain the separate crew-readiness target, escalation mechanism and arrival details; energy retains supplier purchasing and cap scope. All links point directly to the surviving explanations. The retired step fragments have been removed from these pre-production pages.
+
 ## Review before publication
 
-Run `node src/build.mjs`. It rejects invalid references, unsupported node or edge types, disconnected nodes, out-of-bounds geometry and map links that do not resolve to a rendered fragment. A successful build checks structure; it cannot decide whether an arrow is editorially justified.
+Run `node src/build.mjs`. It rejects invalid references, unsupported node or edge types, disconnected nodes, out-of-bounds geometry, duplicate anchors and in-page links that do not resolve to a rendered fragment. A successful build checks structure; it cannot decide whether an arrow is editorially justified.
 
 Check the rendered map at desktop and phone widths. Read every arrow as a sentence: **source → relationship → destination**. Confirm that it means what the source establishes, that the arrows reach the correct cards, and that labels do not overlap. Follow each card link, including links into disclosures, and check keyboard focus. Keep jurisdiction and important exceptions visible. Recheck maps when the underlying process or sources change; avoid embedding a current headline statistic where a stable mechanism will do.
 

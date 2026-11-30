@@ -76,7 +76,7 @@
   },
   "actors": {
     "ambulance-trusts": {
-      "role": "Transport and care for the patient, communicate clinical information and return the crew to service after handover.",
+      "role": "Transport and care for the patient, identify them and communicate immediate risk on arrival, and transfer the patient and relevant clinical information at handover. Some patients have already been flagged to a specialist team before arrival. After handover, the crew prepares its vehicle and returns to service.",
       "citations": [
         "initial",
         "turnaround"
@@ -104,72 +104,6 @@
       ]
     }
   },
-  "visuals": {
-    "process": {
-      "title": "From hospital arrival to a crew ready for the next call",
-      "steps": [
-        {
-          "id": "arrive",
-          "label": "Arrive at the emergency department",
-          "actors": [
-            "ambulance-trusts",
-            "acute-trusts"
-          ],
-          "text": "The crew identifies the patient and communicates immediate risk. The hospital is responsible for clinical assessment and treatment from arrival at the department. Some patients have already been flagged to a specialist team before arrival.",
-          "citations": [
-            "initial"
-          ]
-        },
-        {
-          "id": "handover",
-          "label": "Transfer the patient and clinical information",
-          "actors": [
-            "ambulance-trusts",
-            "acute-trusts"
-          ],
-          "text": "The crew hands over the patient and relevant clinical details. Local processes should make that transfer possible promptly. Winter guidance expects handover within 15 minutes, with none exceeding 45 minutes.",
-          "citations": [
-            "initial",
-            "winter",
-            "parliament"
-          ]
-        },
-        {
-          "id": "flow",
-          "label": "Find a safe space and continue care",
-          "actors": [
-            "acute-trusts",
-            "nhs-england"
-          ],
-          "text": "Crowded departments and delayed transfers to wards can leave staff and space unavailable for incoming patients. The Release to Rescue approach asks hospitals to escalate delays so that a crew can transfer the patient and return to the road.",
-          "citations": [
-            "safety",
-            "programme",
-            "winter"
-          ],
-          "note": {
-            "heading": "Why the queue can begin farther inside the hospital",
-            "text": "Occupied beds, delayed discharge and reduced movement through wards can block new admissions from A&E. Pressure then reaches the handover point even when the ambulance trip itself was quick.",
-            "citations": [
-              "safety",
-              "cqc"
-            ]
-          }
-        },
-        {
-          "id": "clear",
-          "label": "Get the crew ready for another call",
-          "actors": [
-            "ambulance-trusts"
-          ],
-          "text": "The crew prepares its vehicle and becomes available again. The contract treats this as a separate interval and expects crews to be ready for new calls within 15 minutes of clinical handover.",
-          "citations": [
-            "turnaround"
-          ]
-        }
-      ]
-    }
-  },
   "charts": {
     "within-45": {
       "type": "rates",
@@ -185,13 +119,14 @@
   "issues": {
     "hospital-queue": {
       "title": "A national average obscures long waits and local variation",
-      "step": {
-        "visual": "process",
-        "id": "handover"
+      "explanation": {
+        "target": "handover-standard",
+        "label": "The handover standard"
       },
-      "text": "The Care Quality Commission reported that the England annual average fell from 34 minutes 57 seconds in 2024/25 to 29 minutes 52 seconds in 2025/26. Across England, 87.6% of handovers met the NHS plan’s 45-minute limit. In the lowest-performing integrated care board area, 62.5% did.",
+      "text": "Occupied beds and delayed discharge can prevent patients moving from A&E to wards. Crowded departments can then lack the staff and space to take new arrivals, even when the ambulance journey was quick. The Care Quality Commission reported that the England annual average fell from 34 minutes 57 seconds in 2024/25 to 29 minutes 52 seconds in 2025/26. Across England, 87.6% of handovers met the NHS plan’s 45-minute limit. In the lowest-performing integrated care board area, 62.5% did.",
       "citations": [
-        "cqc"
+        "cqc",
+        "safety"
       ],
       "consequences": [
         {
@@ -209,11 +144,11 @@
     },
     "ambulance-availability": {
       "title": "The wait can remove an ambulance from circulation",
-      "step": {
-        "visual": "process",
-        "id": "clear"
+      "explanation": {
+        "target": "handover-responsibilities",
+        "label": "Handover responsibilities"
       },
-      "text": "A crew waiting at the hospital cannot take another call. The handover timer and the post-handover time to make the crew available measure two different stages.",
+      "text": "A crew waiting at the hospital cannot take another call. The handover timer and the post-handover time to make the crew available measure two different stages. The NHS contract expects crews to be ready for new calls within 15 minutes of clinical handover.",
       "citations": [
         "safety",
         "turnaround",
@@ -234,9 +169,9 @@
   },
   "scrutiny": {
     "winter-answer": {
-      "step": {
-        "visual": "process",
-        "id": "handover"
+      "explanation": {
+        "target": "handover-standard",
+        "label": "The handover standard"
       },
       "question": "What standard are hospitals expected to meet this winter?",
       "record": "parliament",
@@ -252,6 +187,7 @@
   "sections": {
     "at-a-glance": [
       {
+        "id": "handover-standard",
         "takeaways": [
           {
             "label": "The handover",
@@ -282,9 +218,7 @@
     ],
     "how-it-works": [
       {
-        "visual": "process"
-      },
-      {
+        "id": "handover-responsibilities",
         "details": {
           "title": "Who does what",
           "blocks": [
@@ -319,6 +253,7 @@
         ]
       },
       {
+        "id": "care-after-handover",
         "heading": "Check both people waiting",
         "text": "A policy can free crews earlier. A review should also check where patients wait after transfer, whether hospital staff can assess them promptly and whether the time to reach the next urgent caller improves.",
         "citations": [
@@ -350,13 +285,15 @@
     ],
     "whats-changing": [
       {
+        "id": "winter-handover-plan",
         "heading": "Are winter handovers getting quicker?",
-        "text": "We’ll compare monthly handovers and 999 response times through winter with the same months a year earlier. We’ll look at which hospitals still have long waits and whether patients receive timely care during escalation.",
+        "text": "Release to Rescue asks hospitals to escalate handover delays so a crew can transfer the patient and return to the road. We’ll compare monthly handovers and 999 response times through winter with the same months a year earlier. We’ll look at which hospitals still have long waits and whether patients receive timely care during escalation.",
         "citations": [
           "winter",
           "monthly",
           "data",
-          "safety"
+          "safety",
+          "programme"
         ]
       },
       {

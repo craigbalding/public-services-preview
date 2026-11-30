@@ -48,7 +48,7 @@
       "label": "Ofgem’s cost model",
       "detail": "Updates the cap using allowed costs each quarter.",
       "kind": "oversight",
-      "target": "step-journey--set-cap",
+      "target": "cap-rules",
       "citations": [
         "cap-mechanics",
         "cap-update"
@@ -61,7 +61,7 @@
       "label": "Maximum tariff rates",
       "detail": "Limits capped unit rates and standing charges.",
       "kind": "output",
-      "target": "step-journey--set-cap",
+      "target": "cap-rules",
       "citations": [
         "cap-mechanics",
         "cap-rates"
@@ -74,7 +74,7 @@
       "label": "Energy supplier",
       "detail": "Bills using tariff rates that meet the cap rules.",
       "kind": "delivery",
-      "target": "step-journey--bill",
+      "target": "annualised-cap",
       "citations": [
         "cap-mechanics",
         "exchequer-scheme"

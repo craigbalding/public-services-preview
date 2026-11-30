@@ -9,7 +9,7 @@
       "label": "NHS England",
       "detail": "Sets standards and organises improvement programmes.",
       "kind": "oversight",
-      "target": "whats-changing",
+      "target": "winter-handover-plan",
       "citations": [
         "programme",
         "winter"
@@ -22,7 +22,7 @@
       "label": "Ward beds & discharge",
       "detail": "Blocked flow can leave A&E unable to accept patients.",
       "kind": "driver",
-      "target": "step-process--flow",
+      "target": "finding-hospital-queue",
       "citations": [
         "safety",
         "cqc"
@@ -48,7 +48,7 @@
       "label": "Patient and crew arrive",
       "detail": "Hospital responsibility starts on arrival.",
       "kind": "input",
-      "target": "step-process--arrive",
+      "target": "handover-responsibilities",
       "citations": [
         "initial"
       ],
@@ -60,7 +60,7 @@
       "label": "Clinical handover",
       "detail": "Patient and clinical details transfer to hospital staff.",
       "kind": "delivery",
-      "target": "step-process--handover",
+      "target": "handover-responsibilities",
       "citations": [
         "initial",
         "turnaround"
@@ -73,7 +73,7 @@
       "label": "Patient’s hospital care",
       "detail": "Assessment, treatment and onward care continue.",
       "kind": "delivery",
-      "target": "step-process--flow",
+      "target": "care-after-handover",
       "citations": [
         "initial",
         "safety"
@@ -99,7 +99,7 @@
       "label": "Crew returns to service",
       "detail": "Prepare the vehicle; become ready for another call.",
       "kind": "output",
-      "target": "step-process--clear",
+      "target": "finding-ambulance-availability",
       "citations": [
         "initial",
         "turnaround"

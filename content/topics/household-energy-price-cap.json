@@ -179,66 +179,6 @@
       ]
     }
   },
-  "visuals": {
-    "journey": {
-      "title": "How a cost reaches a household energy bill",
-      "steps": [
-        {
-          "id": "buy-energy",
-          "label": "Buy energy and pay for the network",
-          "actors": [
-            "energy-suppliers",
-            "network-operators"
-          ],
-          "text": "Suppliers buy energy in wholesale markets. Network charges pay for the wires, pipes and work needed to deliver energy. Changes in both costs can feed into the retail tariff.",
-          "citations": [
-            "cap-mechanics",
-            "cap-update",
-            "lords-costs"
-          ]
-        },
-        {
-          "id": "fund-schemes",
-          "label": "Collect charges for schemes",
-          "actors": [
-            "energy-suppliers",
-            "desnz"
-          ],
-          "text": "Electricity suppliers help fund accredited renewable generators under the Renewables Obligation. Since April 2026, government grants have covered 75% of the household share of that cost. Suppliers must pass the reduction on in domestic electricity tariffs.",
-          "citations": [
-            "exchequer-scheme",
-            "lords-costs"
-          ]
-        },
-        {
-          "id": "set-cap",
-          "label": "Set the maximum tariff rates",
-          "actors": [
-            "ofgem"
-          ],
-          "text": "Ofgem applies its cost model every three months. The cap limits unit rates and standing charges on standard variable tariffs. It varies by region, payment method and meter type.",
-          "citations": [
-            "cap-mechanics",
-            "cap-update",
-            "cap-rates"
-          ]
-        },
-        {
-          "id": "bill",
-          "label": "Apply the rates to household use",
-          "actors": [
-            "energy-suppliers",
-            "energy-customers"
-          ],
-          "text": "The supplier charges for the energy used and adds the standing charge. Ofgem illustrates rates using typical annual consumption. A household’s actual bill depends on its tariff, energy use and the length of the billing period.",
-          "citations": [
-            "cap-mechanics",
-            "cap-rates"
-          ]
-        }
-      ]
-    }
-  },
   "charts": {
     "cap-comparison": {
       "title": "Wholesale costs account for most of the January rise",
@@ -254,9 +194,9 @@
   },
   "issues": {
     "wholesale-shock": {
-      "step": {
-        "visual": "journey",
-        "id": "buy-energy"
+      "explanation": {
+        "target": "explore-model",
+        "label": "How costs reach the bill"
       },
       "title": "A gas price shock reached electricity bills too",
       "text": "Ofgem traced the January rise mainly to the wholesale market. It pointed to conflict in the Middle East and low gas storage in Europe. Electricity prices followed gas prices, with periods of low wind adding pressure when more gas-fired generation was needed. The wholesale allowance, including the Capacity Market, rose from about £812 to £1,216. The total cap rose by £443.",
@@ -281,9 +221,9 @@
       ]
     },
     "who-pays": {
-      "step": {
-        "visual": "journey",
-        "id": "fund-schemes"
+      "explanation": {
+        "target": "grant-route",
+        "label": "How the grant reaches suppliers"
       },
       "title": "The government moved 75% of the household renewables charge off bills",
       "text": "Under the Renewables Obligation, accredited generators such as onshore wind farms earn certificates for the electricity they generate and can sell them to suppliers. Since April 2026, government grants have replaced 75% of the domestic share of the scheme’s cost. Suppliers must pass that reduction through in their tariffs. The grants are due to run to 31 March 2029.",
@@ -305,9 +245,9 @@
       "measure": "We’ll check whether suppliers pass through the discounts and whether published grant payments match the costs shifted off bills."
     },
     "what-counts": {
-      "step": {
-        "visual": "journey",
-        "id": "set-cap"
+      "explanation": {
+        "target": "explore-model",
+        "label": "Explore the cost allowances"
       },
       "title": "The policy allowance is one line in the calculation",
       "text": "Ofgem’s named policy allowance stays at about £96 across the two periods. The House of Lords Library breaks that down as £72 for electricity and £24 for gas. Its share of the dual-fuel cap falls from about 6% to 4% because the total rises. Ofgem counts two other schemes in the wholesale figure. Contracts for Difference stabilise prices for low-carbon generators. The Capacity Market pays for reliable supply to be available when needed.",
@@ -331,9 +271,9 @@
   },
   "scrutiny": {
     "moving-levies": {
-      "step": {
-        "visual": "journey",
-        "id": "fund-schemes"
+      "explanation": {
+        "target": "finding-who-pays",
+        "label": "How public funding replaces bill charges"
       },
       "question": "Would moving levies onto gas make electricity cheaper?",
       "answer": "In October 2026 the Commons Energy Security and Net Zero Committee recommended moving remaining policy costs from electricity to gas. It also called for an assessment of funding support from general taxation for gas users least able to afford the shift. That would change who pays, particularly for households that depend on gas for heating.",
@@ -390,7 +330,13 @@
     ],
     "how-it-works": [
       {
-        "visual": "journey"
+        "id": "cap-rules",
+        "text": "Suppliers buy wholesale energy and pay for the networks that deliver it. Every three months, Ofgem updates the maximum unit rates and standing charges on standard variable tariffs. The limits vary by region, payment method and meter type.",
+        "citations": [
+          "cap-mechanics",
+          "cap-update",
+          "cap-rates"
+        ]
       }
     ],
     "what-needs-fixing": [
