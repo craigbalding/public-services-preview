@@ -1,0 +1,550 @@
+{
+  "id": "english-council-audits",
+  "template": "topic-v7",
+  "title": "Your council published its accounts. What could the auditors actually verify?",
+  "category": "Public finances",
+  "scope": "England · Council accounts and independent local audit",
+  "summary": "The Treasury used audited figures for just 21 of 408 English local authorities when it compiled the UK’s 2024/25 accounts. The local audit backlog was a major reason the national auditor couldn’t give an opinion on the combined accounts. Some councils received clean opinions after the Treasury’s cut-off. Your council’s own audit report tells you what the auditor was able to conclude and why.",
+  "listingSummary": "The Treasury used audited figures for just 21 of 408 English local authorities when it compiled the UK’s 2024/25 accounts. Why were so few ready, and what can your own council’s audit report tell you?",
+  "published": "2026-11-30",
+  "reviewed": "2026-11-30",
+  "citations": [
+    "wga",
+    "wga-audit",
+    "audit-opinions"
+  ],
+  "searchTerms": [
+    "council accounts",
+    "audit disclaimer",
+    "backstop dates",
+    "local audit office",
+    "inspection rights",
+    "council spending"
+  ],
+  "related": [
+    "uk-government-debt",
+    "pothole-repairs"
+  ],
+  "sources": {
+    "resident-rights": {
+      "title": "Local authority accounts – a guide to your rights",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/insights/local-authority-accounts-a-guide-to-your-rights/",
+      "reference": "Guide to inspection, questions and objections, with a link to the NAO’s local audit report finder. Check which rights depend on being a local elector and confirm dates against the council’s current public inspection notice."
+    },
+    "resident-law": {
+      "title": "Local Audit and Accountability Act 2014",
+      "publisher": "UK Parliament",
+      "url": "https://www.legislation.gov.uk/ukpga/2014/2/contents",
+      "reference": "Sections 26 and 27 on inspection, questions to the auditor and objections."
+    },
+    "backstop-rules": {
+      "title": "The Accounts and Audit (Amendment) Regulations 2024",
+      "publisher": "UK legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2024/907/made",
+      "reference": "Regulation 2, especially the amendments on publishing an auditor’s opinion and the transitional publication dates. Check the in-force text for any later amendments or exemptions."
+    },
+    "camden-audit": {
+      "title": "Camden Council Statement of Accounts",
+      "publisher": "London Borough of Camden",
+      "url": "https://www.camden.gov.uk/statement-of-accounts",
+      "reference": "2024/25 Statement of Accounts, independent auditor’s report, printed page 17, Disclaimer of opinion and Basis for disclaimer. The auditor describes earlier disclaimers and the time needed to rebuild assurance. The separately audited pension fund received an unqualified opinion."
+    },
+    "camden-report": {
+      "title": "Camden statement of accounts 2024/25",
+      "publisher": "London Borough of Camden",
+      "url": "https://www.camden.gov.uk/documents/d/guest/audited-statement-of-accounts-2024-to-25",
+      "date": "2026-02-25",
+      "reference": "Independent auditor’s report, printed page 17 onwards, including the basis for disclaimer and signature. Pages 43–44 cover property valuation and pages 54–55 explain the 2025/26 code change."
+    },
+    "camden-notice": {
+      "title": "Camden public inspection notice for 2025/26",
+      "publisher": "London Borough of Camden",
+      "url": "https://www.camden.gov.uk/documents/d/guest/public-inspection-notice-2025-26-accounts",
+      "date": "2026-06-30",
+      "reference": "The 1 July to 11 August 2026 inspection window, questions and objections and applicable exceptions."
+    },
+    "historical-timeliness": {
+      "title": "Progress update on timeliness of local auditor reporting on local government in England",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/progress-update-timeliness-of-local-auditor-reporting/",
+      "reference": "Summary and figures on publication timeliness against the applicable deadlines. The report records 97% for 2015/16 and 12% for 2021/22 and describes the changes in timetable and audit market."
+    },
+    "backlog-causes": {
+      "title": "Timeliness of local auditor reporting on local government in England, 2020",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/timeliness-of-local-auditor-reporting/",
+      "reference": "Summary paragraphs 9–14 on the pre-pandemic decline, pressures on council and auditor staffing, and increased work on asset and pension valuations."
+    },
+    "wga": {
+      "title": "Whole of Government Accounts 2024 to 2025",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/whole-of-government-accounts-2024-25/whole-of-government-accounts-2024-25",
+      "reference": "Section 3.2, Trends in Missing Data in 2024-25 and At the point of the local government backstop date. Of 280 English bodies submitting unaudited data at compilation, 114 subsequently received clean opinions and 127 received disclaimers by the backstop. Section 7.1 gives the separate 408-body denominator and 107 missing returns."
+    },
+    "wga-audit": {
+      "title": "Whole of Government Accounts 2024–25",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/whole-of-government-accounts-2024-25/",
+      "reference": "Audit findings on the third consecutive disclaimer, including missing submissions and use of unaudited figures."
+    },
+    "reform": {
+      "title": "Local audit reform",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/guidance/local-audit-reform",
+      "reference": "Overview, the planned functions of the Local Audit Office and the backstop timetable. The 2025/26 publication deadline is 31 January 2027."
+    },
+    "transition": {
+      "title": "Local audit reform transition plan",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://assets.publishing.service.gov.uk/media/6ad89d5c6ac759576e3bd36f/Local_Audit_Transition_Plan.pdf",
+      "reference": "Planned phased transfer of functions and the indicative spring 2027 timetable."
+    },
+    "psaa-feedback": {
+      "title": "PSAA client feedback survey on the 2024/25 audits",
+      "publisher": "Public Sector Audit Appointments",
+      "url": "https://www.psaa.co.uk/managing-audit-quality/contract-monitoring-2023-24-to-2027-28/contract-monitoring-2024-25/psaa-client-feedback-survey-on-the-2024-25-audits/",
+      "reference": "Survey of finance directors and audit committee chairs, with responses from 245 of 427 eligible opted-in bodies. Use reported experience of audit delivery and rebuilding assurance with the response rate and scope."
+    },
+    "non-compliance": {
+      "title": "Addressing the local audit backlog in England: Non-compliance lists",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/publications/addressing-the-local-audit-backlog-in-england-non-compliance-lists",
+      "reference": "Public lists of bodies that missed a backstop, including the 2024/25 list. Check for the list covering the January 2027 deadline once results are available."
+    },
+    "grant": {
+      "title": "Audit build-back grant 2024 to 2025 technical note",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/publications/audit-build-back-grant-2024-to-2025-technical-note/audit-build-back-grant-2024-to-2025-technical-note",
+      "reference": "Funding ceiling, eligible costs and allocations to individual bodies."
+    },
+    "islington-report": {
+      "title": "Islington statement of accounts 2024/25",
+      "publisher": "London Borough of Islington",
+      "url": "https://www.islington.gov.uk/-/media/sharepoint-lists/public-records/finance/information/adviceandinformation/20242025/202425-statement-of-accounts-audited-270226.pdf?la=en&hash=D5B8466E38C70382C6286F356AA1C39A64FDB334",
+      "date": "2026-02-26",
+      "reference": "Independent auditor’s report on the Council’s Statement of Accounts, pages 202–206. Opinion, basis and discussion of the separate completion certificate."
+    },
+    "islington-notice": {
+      "title": "Islington notice of conclusion of audit for 2024/25",
+      "publisher": "London Borough of Islington",
+      "url": "https://www.islington.gov.uk/-/media/sharepoint-lists/public-records/finance/qualityandperformance/monitoring/20242025/notice-of-conclusion-of-audit-202425.pdf?la=en&hash=75D9376FC367CF5276CA6C7D54AFD7F53D50ECB0",
+      "reference": "Dates of the opinion and completion certificate. The Statement of Accounts page also lists both documents."
+    },
+    "audit-opinions": {
+      "title": "ISA (UK) 705, modifications to the opinion",
+      "publisher": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/standards-codes-policy/audit-assurance-and-ethics/auditing-standards/isa-uk-705/",
+      "reference": "September 2025 update, paragraphs 7–10 on qualified opinions, adverse opinions and disclaimers."
+    },
+    "carillion-collapse": {
+      "title": "Investigation into the government’s handling of the collapse of Carillion",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/investigation-into-the-governments-handling-of-the-collapse-of-carillion/",
+      "reference": "The liquidation on 15 January 2018 and the scale of the company’s public-sector contracts."
+    },
+    "audit-estimates": {
+      "title": "ISA (UK) 540, auditing accounting estimates and related disclosures",
+      "publisher": "Financial Reporting Council",
+      "url": "https://www.frc.org.uk/library/standards-codes-policy/audit-assurance-and-ethics/auditing-standards/isa-uk-540/",
+      "reference": "December 2018 revision, effective for periods beginning on or after 15 December 2019. Paragraphs 16 and 22–25 cover risk, methods, assumptions and data."
+    },
+    "audit-inspections": {
+      "title": "Major local audits, audit quality inspection",
+      "publisher": "Financial Reporting Council",
+      "url": "https://media.frc.org.uk/documents/Major_Local_Audits_Audit_Quality_Inspection_October_2020.pdf",
+      "reference": "October 2020 report, section 1.1, on testing property valuations and defined benefit pension arrangements."
+    },
+    "redmond-review": {
+      "title": "Independent review of local authority financial reporting and external audit",
+      "publisher": "Redmond Review",
+      "url": "https://assets.publishing.service.gov.uk/media/5f58b7cd8fa8f5106d15633b/Redmond_Review.pdf",
+      "reference": "September 2020, paragraphs 4.3.14–15 on additional testing and the use of audit firms’ own expert valuers."
+    },
+    "pension-accounting": {
+      "title": "IAS 19 Employee Benefits",
+      "publisher": "IFRS Foundation",
+      "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-19-employee-benefits/",
+      "reference": "Estimating the value today of defined benefits earned to date and deducting the fair value of plan assets."
+    },
+    "camden-draft-2025-26": {
+      "title": "Camden unaudited statement of accounts 2025/26",
+      "publisher": "London Borough of Camden",
+      "url": "https://www.camden.gov.uk/documents/d/guest/annual-financial-report-25-26-draft-30-06-2026",
+      "reference": "Printed pages 76–77 on how Camden used indices in 2025/26. Its 2024/25 accounts describe the code change on pages 54–55."
+    }
+  },
+  "actors": {
+    "local-councils": {
+      "role": "Prepare the accounts, open the statutory inspection period and publish the accounts and audit report.",
+      "citations": [
+        "resident-rights",
+        "backstop-rules"
+      ]
+    },
+    "local-auditors": {
+      "role": "Examine the financial statements and assess arrangements to secure value for money. The report explains the basis of the opinion.",
+      "citations": [
+        "camden-report",
+        "resident-rights"
+      ]
+    },
+    "local-electors": {
+      "role": "Can question the auditor about the accounts and raise a formal objection during the inspection period.",
+      "citations": [
+        "resident-law",
+        "camden-notice"
+      ]
+    },
+    "mhclg": {
+      "role": "Sets the publication rules and leads the plans for the Local Audit Office.",
+      "citations": [
+        "reform",
+        "transition"
+      ]
+    },
+    "hm-treasury": {
+      "role": "Collects information for the Whole of Government Accounts, which include local bodies.",
+      "citations": [
+        "wga"
+      ]
+    }
+  },
+  "visuals": {
+    "journey": {
+      "title": "From draft accounts to the published audit report",
+      "steps": [
+        {
+          "id": "prepare",
+          "label": "Prepare and publish draft accounts",
+          "actors": [
+            "local-councils"
+          ],
+          "text": "After the financial year ends, the finance team prepares the statement of accounts. Search the council website for Statement of Accounts and find the financial year and public inspection notice. Look for both the draft and the version with the auditor’s report.",
+          "citations": [
+            "resident-rights",
+            "camden-audit"
+          ]
+        },
+        {
+          "id": "inspect",
+          "label": "Open the public inspection period",
+          "actors": [
+            "local-councils",
+            "local-electors"
+          ],
+          "text": "Interested people and journalists can inspect relevant records during a 30-working-day window, subject to limits including personal and commercially confidential information. Local electors can also question the auditor or object about a qualifying matter in the accounts.",
+          "citations": [
+            "resident-rights",
+            "resident-law"
+          ]
+        },
+        {
+          "id": "audit",
+          "label": "Examine the evidence and report",
+          "actors": [
+            "local-auditors"
+          ],
+          "text": "The external auditor tests the accounts and sets out the opinion and its basis. The auditor also reports on how the council arranges to secure value for money. The two questions are covered separately in the audit reporting.",
+          "citations": [
+            "resident-rights",
+            "camden-report"
+          ]
+        },
+        {
+          "id": "publish",
+          "label": "Publish the accounts and auditor’s report",
+          "actors": [
+            "local-councils",
+            "local-auditors"
+          ],
+          "text": "The accounts and audit report go on the council’s website. If the auditor lacks enough evidence for an opinion by the statutory cut-off, the published report may carry a disclaimer. The cut-off is known as the backstop.",
+          "citations": [
+            "backstop-rules",
+            "reform",
+            "camden-report"
+          ]
+        },
+        {
+          "id": "consolidate",
+          "label": "Supply figures for the government-wide accounts",
+          "actors": [
+            "local-councils",
+            "hm-treasury"
+          ],
+          "text": "The Treasury has its own timetable for collecting figures. Which returns arrive and how much audit evidence backs them can affect the auditor’s ability to give an opinion on the combined UK accounts.",
+          "citations": [
+            "wga",
+            "wga-audit"
+          ]
+        }
+      ]
+    }
+  },
+  "charts": {
+    "audit-timeliness": {
+      "title": "On-time audit opinions fell sharply before the backstop rules",
+      "type": "rates",
+      "data": "english-local-audit-timeliness.json",
+      "description": "Share of English local government bodies that received an audit opinion in time to publish their accounts by that year’s deadline.",
+      "note": "The chart uses the deadline that applied each year. The government extended the 2019/20 deadline to 30 November 2020 during the pandemic. The newer backstop deadlines operate under different rules.",
+      "citations": [
+        "historical-timeliness",
+        "backlog-causes"
+      ]
+    }
+  },
+  "issues": {
+    "audit-backlog": {
+      "step": {
+        "visual": "journey",
+        "id": "audit"
+      },
+      "title": "Less time and heavier audit work left opinions piling up",
+      "text": "The government shortened the timetable from 2017/18 and oversight was spread across several bodies after the Audit Commission closed. Council finance teams and audit firms were short of experienced staff. Carillion went into liquidation in January 2018. It held around 420 UK public-sector contracts, including services for hospitals and schools. The National Audit Office heard from councils and audit firms that higher expectations from the audit regulator after failures such as Carillion, together with international accounting requirements, meant more work checking property and pension valuations. Covid added to the delays.",
+      "citations": [
+        "historical-timeliness",
+        "backlog-causes",
+        "carillion-collapse"
+      ],
+      "consequences": [
+        {
+          "text": "Only 12% received opinions by the 2021/22 deadline, up from 9% a year earlier. By November 2022, 632 audit opinions were outstanding across years. Older audits could absorb time needed for newer ones.",
+          "citations": [
+            "historical-timeliness",
+            "wga"
+          ]
+        }
+      ],
+      "measure": "We’ll check whether opinions are issued earlier and whether the mix of clean, qualified and disclaimed opinions improves.",
+      "charts": [
+        "audit-timeliness"
+      ]
+    },
+    "published-disclaimer": {
+      "step": {
+        "visual": "journey",
+        "id": "publish"
+      },
+      "title": "Two audit reports signed before the same deadline gave different results",
+      "text": "Camden and Islington are neighbouring London boroughs reporting on the same year, 2024/25, with the same 27 February 2026 deadline. Camden’s auditor signed a disclaimer on 25 February, citing a lack of time to rebuild assurance after earlier disclaimers. Islington’s auditor signed a clean opinion on its main accounts on 26 February and said it had obtained enough evidence to support it.",
+      "citations": [
+        "camden-report",
+        "islington-report",
+        "reform"
+      ],
+      "consequences": [
+        {
+          "text": "Check which document and statements the opinion covers. Camden’s separately audited pension fund received a clean opinion. Islington’s auditor gave its opinion on the council accounts in February and raised outstanding work on the Treasury return. The separate certificate closing the audit was dated 19 August.",
+          "citations": [
+            "camden-audit",
+            "islington-report",
+            "islington-notice"
+          ]
+        }
+      ],
+      "measure": "We’ll check whether Camden’s opinion changes and compare the mix of published opinions across English local bodies at the next deadline.",
+      "evidenceGap": "These reports illustrate how to read the same year’s accounts in two boroughs. The pattern for England comes from the national records."
+    },
+    "missing-returns": {
+      "step": {
+        "visual": "journey",
+        "id": "consolidate"
+      },
+      "title": "An audit that finishes later can miss the Treasury’s cut-off",
+      "text": "For the 2024/25 Whole of Government Accounts, only 21 of 408 English local authorities were included on the basis of audited data. A further 280 were included using unaudited information and 107 were missing. Of the 280, 114 later had clean opinions and 127 had disclaimers by the February 2026 local backstop. Another 35 had qualified opinions and four were still unaudited.",
+      "citations": [
+        "wga",
+        "wga-audit"
+      ],
+      "consequences": [
+        {
+          "text": "The missing and unaudited figures were a major reason the national auditor could not give an opinion on the government-wide accounts as a whole for a third successive year. Better local timeliness can help close that gap.",
+          "citations": [
+            "wga",
+            "wga-audit"
+          ]
+        }
+      ],
+      "measure": "We’ll check how many English local bodies are included using audited figures in the next set of government-wide accounts.",
+      "evidenceGap": "The Treasury’s counts describe its own compilation. The later opinion breakdown covers the 280 whose information was unaudited at that point."
+    }
+  },
+  "scrutiny": {
+    "audit-recovery": {
+      "step": {
+        "visual": "journey",
+        "id": "publish"
+      },
+      "question": "Will the next deadline restore audit assurance?",
+      "answer": "The ministry has set 31 January 2027 as the 2025/26 backstop and is planning a Local Audit Office to bring several oversight functions together in stages. In a PSAA survey of finance directors and audit committee chairs, 245 of 427 eligible opted-in bodies responded. PSAA reported improved satisfaction with completion and called for faster rebuilding of assurance and stronger resources and planning.",
+      "record": "reform",
+      "citations": [
+        "reform",
+        "transition",
+        "psaa-feedback"
+      ],
+      "watch": "After the backstop we’ll check the ministry’s list of late accounts and any published breakdown of audit opinions. We’ll check the two boroughs’ reports for changes and when the new office takes responsibility for each function."
+    },
+    "national-assurance": {
+      "step": {
+        "visual": "journey",
+        "id": "consolidate"
+      },
+      "question": "Will more audited council figures reach the Treasury in time?",
+      "answer": "The Comptroller and Auditor General disclaimed an opinion on the 2024/25 Whole of Government Accounts. Evidence gaps from English local bodies were a major part of the problem.",
+      "record": "wga-audit",
+      "citations": [
+        "wga-audit",
+        "wga"
+      ],
+      "watch": "We’ll compare audited, unaudited and missing council returns in the next accounts and check whether the national auditor can give an opinion."
+    }
+  },
+  "sections": {
+    "at-a-glance": [
+      {
+        "takeaways": [
+          {
+            "label": "Why the audits fell behind",
+            "text": "After Carillion’s collapse in 2018, auditors faced tougher scrutiny of how they checked property and pension valuations. Council finance teams and audit firms had fewer experienced staff than they needed, deadlines had tightened and Covid later added to the delays.",
+            "citations": [
+              "historical-timeliness",
+              "backlog-causes",
+              "carillion-collapse"
+            ]
+          },
+          {
+            "label": "What happened after the Treasury’s cut-off",
+            "text": "The Treasury used unaudited figures from 280 authorities and received none from 107. By the later local publication deadline in February 2026, 114 of those 280 had a clean opinion and 127 had a disclaimer.",
+            "citations": [
+              "wga"
+            ]
+          },
+          {
+            "label": "What your council’s report can tell you",
+            "text": "Open the independent auditor’s report and look for the opinion and the section that explains its basis. A clean opinion means the auditor found the accounts gave a true and fair view in all material respects. A disclaimer explains why the auditor couldn’t give an opinion.",
+            "citations": [
+              "audit-opinions",
+              "islington-report",
+              "camden-report"
+            ]
+          }
+        ]
+      }
+    ],
+    "how-it-works": [
+      {
+        "visual": "journey"
+      },
+      {
+        "heading": "How to read the opinion",
+        "id": "read-the-opinion",
+        "text": "A clean or unmodified opinion means the auditor considers the statements give a true and fair view in all material respects. A qualified opinion identifies specific exceptions. An adverse opinion means the auditor concludes the accounts contain material and widespread errors. A disclaimer means the auditor could not form an opinion, as in Camden where evidence was insufficient. Read the basis for the opinion to see which applies and why.",
+        "citations": [
+          "audit-opinions",
+          "islington-report",
+          "camden-report"
+        ]
+      },
+      {
+        "heading": "Questions and formal objections",
+        "id": "inspection-rights",
+        "text": "Camden’s 2025/26 notice gave 1 July to 11 August 2026 for public inspection. To use the formal objection route, a local elector must write to the auditor, explain their grounds and copy the council. The objection must concern a matter the auditor can consider under the Act, such as a potentially unlawful item of account or a matter that could warrant a public interest report. The council’s notice gives the auditor’s details.",
+        "citations": [
+          "camden-notice",
+          "resident-law",
+          "resident-rights"
+        ]
+      }
+    ],
+    "what-needs-fixing": [
+      {
+        "issues": [
+          "audit-backlog"
+        ]
+      },
+      {
+        "heading": "What auditors had to check",
+        "id": "checking-valuations",
+        "text": "A revised audit standard applied to most council accounts from 2020/21. It gave auditors more explicit requirements for assessing how uncertain and complex an estimate was and checking the methods, assumptions and data behind it. The Redmond Review found that audit firms were increasingly using their own expert valuers to assess the valuations supplied by councils.",
+        "citations": [
+          "audit-estimates",
+          "redmond-review"
+        ]
+      },
+      {
+        "heading": "Property valuations",
+        "id": "property-valuations",
+        "text": "A council home can be valued on the basis that it stays in social housing. For a specialist building with no useful market comparison, a valuer can estimate what it would cost to replace, adjusted for age and condition. The Financial Reporting Council called for auditors to verify the data councils gave their valuers, challenge assumptions and check whether properties last valued in an earlier year were still fairly stated.",
+        "citations": [
+          "camden-report",
+          "audit-inspections"
+        ]
+      },
+      {
+        "heading": "Pension valuations",
+        "id": "pension-valuations",
+        "text": "A council estimates what the pension benefits its staff have earned are worth today and deducts its share of the fund’s assets. The regulator called for better checks of the data behind the liability, closer scrutiny of the pension fund auditor’s work and more challenge on the value of investments with no readily observable price.",
+        "citations": [
+          "pension-accounting",
+          "audit-inspections"
+        ]
+      },
+      {
+        "issues": [
+          "published-disclaimer",
+          "missing-returns"
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "heading": "What the backstops achieved",
+        "id": "backstop-results",
+        "text": "The Treasury reported that 91% of local audit opinions were published by the February 2026 backstop. The national total measures timeliness. The mix of opinions for the 280 initially unaudited Treasury returns shows how much the content can vary. Rebuilding assurance means gathering evidence on balances inherited from earlier years as well as the current year.",
+        "citations": [
+          "wga",
+          "camden-report"
+        ]
+      },
+      {
+        "heading": "What value-for-money reporting covers",
+        "id": "value-for-money",
+        "text": "An audit opinion deals with the financial statements. External auditors also report on whether the council has proper arrangements to secure economy, efficiency and effectiveness in how it uses resources. Look for the separate value-for-money findings and any recommendations if your question is about how the council runs a service or acts on known risks.",
+        "citations": [
+          "resident-rights",
+          "camden-report"
+        ]
+      }
+    ],
+    "cost-and-funding": [
+      {
+        "heading": "Who pays to rebuild assurance",
+        "id": "audit-costs",
+        "text": "Local bodies pay audit fees. In April 2025 the government made up to £49 million in grant funding available for additional costs of clearing the backlog, split into up to £18 million for 2024/25 and £31 million for 2025/26. The grant is based on estimated additional audit fees for restoring assurance, accounting for savings on disclaimed audits. The ministry publishes eligible allocations. The £49 million is a funding ceiling.",
+        "citations": [
+          "grant"
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "heading": "How the property valuation rules changed in 2025/26",
+        "id": "property-valuation-rules",
+        "text": "The accounting code gave councils the option of a full revaluation every five years for eligible assets, with annual checks for a loss of value and updates using a suitable index where one exists. Camden’s unaudited 2025/26 accounts show it applying indices to some land and buildings that did not receive a full revaluation that year. We’ll look for evidence of whether the change reduces the work and time needed to complete audits.",
+        "citations": [
+          "camden-report",
+          "camden-draft-2025-26"
+        ]
+      },
+      {
+        "scrutiny": [
+          "audit-recovery",
+          "national-assurance"
+        ]
+      }
+    ],
+    "sources": []
+  }
+}

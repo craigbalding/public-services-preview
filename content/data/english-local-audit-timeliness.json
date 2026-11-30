@@ -1,0 +1,30 @@
+{
+  "groupLabel": "Financial year for the accounts",
+  "period": "England · 2015/16 to 2021/22 · selected years",
+  "series": [
+    {
+      "label": "2015/16",
+      "value": 97
+    },
+    {
+      "label": "2017/18",
+      "value": 87
+    },
+    {
+      "label": "2018/19",
+      "value": 57
+    },
+    {
+      "label": "2019/20",
+      "value": 45
+    },
+    {
+      "label": "2020/21",
+      "value": 9
+    },
+    {
+      "label": "2021/22",
+      "value": 12
+    }
+  ]
+}
