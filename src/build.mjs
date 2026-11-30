@@ -204,7 +204,7 @@ function renderCorrections(formId, topics) {
         <div>
           <p>I’m Craig Balding. I started Proper State to fill the gap between a news story and a three-hour select committee hearing. The guides aim to join the dots between what the state says it does, what happens in practice and how it’s held to account. I hope they help us all get a bit savvier about what to expect, what to question and where to look for answers.</p>
           <p>I publish the site in a personal capacity. The guides take a non-partisan approach and link to sources so you can check the facts for yourself.</p>
-          <p>I’ve been putting AI to work since the early days, and it’s improved enough to make a project this size possible for me. Keeping <strong>What we’re tracking</strong> up to date with new figures, reports and decisions would be a full-time job on its own, before writing a single guide. I use AI to find sources, write and check the guides, and I review a sample myself.</p>
+          <p>I’ve been putting AI to work since the early days, and it’s improved enough to make a project this size possible for me. Keeping each topic’s <strong>What we’re tracking</strong> section up to date with new figures, reports and decisions would be a full-time job on its own, before writing a single guide. I use AI to find sources, write and check the guides, and I review a sample myself.</p>
         </div>
       </div>
       <section class="contact-report" id="report-an-error">
