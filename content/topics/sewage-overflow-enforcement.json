@@ -4,11 +4,11 @@
   "title": "What happens after a sewage overflow is recorded?",
   "category": "Environment",
   "scope": "England",
-  "summary": "A storm overflow monitor records when a spill starts and stops. In England, the water company and Environment Agency use that evidence alongside permit conditions and other information to determine whether enforcement or corrective work is needed.",
+  "summary": "A storm overflow monitor records when a spill starts and stops. In England, the Environment Agency checks that record against permit conditions and evidence such as local rainfall and how long runoff takes to reach the overflow. It can then decide whether the discharge breached the permit.",
   "listingSummary": "Recorded storm overflow spills in England fell by about 35% in 2025. It was also a much drier year. How much of the fall can we credit to fixes to the sewers, and how much to the weather?",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-27",
-  "citations": ["rules", "performance", "committee"],
+  "citations": ["rules", "dry", "performance", "committee"],
   "searchTerms": ["sewage spills", "storm overflows", "river pollution", "water companies", "Environment Agency"],
   "sources": {
     "rules": {

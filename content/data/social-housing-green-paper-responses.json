@@ -1,0 +1,19 @@
+{
+  "groupLabel": "Answer to Question 31",
+  "unit": "Responses",
+  "asOf": "2018-11-06",
+  "series": [
+    {
+      "label": "Threshold inappropriate",
+      "value": 244
+    },
+    {
+      "label": "Threshold appropriate",
+      "value": 156
+    },
+    {
+      "label": "Not sure",
+      "value": 91
+    }
+  ]
+}

@@ -124,7 +124,7 @@
           "actors": [
             "sending-payment-firm"
           ],
-          "text": "The firm checks whether this was a scam, which payment system was used, the recipient and other scope rules. An ordinary dispute about goods or services follows a different route. Older payments, card payments and some other transfers have other routes for complaints.",
+          "text": "The firm checks whether the customer was tricked into sending money, when the transfer happened and whether it used Faster Payments or CHAPS between UK accounts. A dispute with a genuine seller over faulty goods follows different rules. The Financial Ombudsman also handles complaints about scams involving other payments, including card payments.",
           "citations": [
             "rules",
             "dashboard",

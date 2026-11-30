@@ -4,7 +4,7 @@
   "title": "What happens to your driving licence when you report a medical condition?",
   "category": "Driving",
   "scope": "Great Britain",
-  "summary": "The DVLA checks whether you meet the medical standards for driving and may seek evidence from a clinician. Whether you can drive while waiting depends on your circumstances. If your licence expires during a renewal, check all the conditions under Section 88 before driving. Seek advice if your entitlement is unclear.",
+  "summary": "The DVLA checks whether you meet the medical standards for driving and may seek evidence from a clinician. Section 88 can let you keep driving if your licence expires while DVLA considers a qualifying application. Check all the conditions before driving. A previous medical revocation or advice that you are unfit to drive can prevent you from driving.",
   "listingSummary": "On 12 October 2026, nearly 25,000 DVLA medical applications had been open for at least six months. The agency is aiming to decide cases in an average of 45 working days by March 2027. If your licence expires while you wait, what decides whether you can still drive?",
   "citations": [
     "after",
@@ -268,7 +268,7 @@
       "improvement": {
         "owner": "dvla",
         "title": "Move to a new casework system and expand online reporting",
-        "status": "DVLA introduced a new system and expanded the online route. It says some applicants can save up to ten days by applying online rather than by post. That estimate compares online and postal applications and applies to some applicants.",
+        "status": "DVLA introduced a new casework system and expanded online reporting. Drivers with multiple conditions could renew online for the first time. DVLA says applicants can save up to ten days by using the online service instead of post.",
         "citations": [
           "digital-route",
           "accounts",

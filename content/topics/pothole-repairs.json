@@ -353,9 +353,10 @@
     "cost-and-funding": [
       {
         "heading": "Central grants and local spending",
-        "text": "The National Audit Office puts Department for Transport local roads funding at £1.2 billion in 2024/25, rising to up to £1.6 billion in 2026/27. These are central grants. Maintenance spending by authorities also draws on other funding and uses accounting categories that differ from the transparency reports.",
+        "text": "The National Audit Office puts Department for Transport local roads funding at £1.2 billion in 2024/25, rising to up to £1.6 billion in 2026/27. These are central grants. Councils can also spend income from council tax or retained business rates on roads. Their accounts use different categories from the grant transparency reports.",
         "citations": [
           "follow",
+          "audit",
           "transparency"
         ]
       },

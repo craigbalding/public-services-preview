@@ -6,12 +6,13 @@ const integer = value => Number.isSafeInteger(value) && value >= 0;
 export function renderBars(chart, data) {
   const rates = chart.type === 'rates';
   const validValue = rates ? value => Number.isFinite(value) && value >= 0 && value <= 100 : integer;
-  requireCondition(data.series.length && data.series.every(row =>
-    typeof row.label === 'string' && validValue(row.value)), `${chart.data}: invalid series`);
+  requireCondition(data.series.length && data.series.every(({ label, value, annotation }) =>
+    typeof label === 'string' && validValue(value) &&
+    (annotation === undefined || (typeof annotation === 'string' && annotation.trim()))), `${chart.data}: invalid series`);
   if (rates) requireCondition(typeof data.period === 'string' && data.period.trim(), `${chart.data}: rates need a period`);
   const max = rates ? 100 : Math.max(1, ...data.series.map(row => row.value));
-  const rows = data.series.map(({ label, value }) => `<tr>
-    <th scope="row">${escape(label)}</th>
+  const rows = data.series.map(({ label, value, annotation }) => `<tr${annotation ? ' class="bar-row--annotated"' : ''}>
+    <th scope="row">${escape(label)}${annotation ? `<span class="bar-annotation">${escape(annotation)}</span>` : ''}</th>
     <td><span class="bar-track" aria-hidden="true"><span class="bar" style="--value:${100 * value / max}%"></span></span></td>
     <td>${rates ? percent.format(value / 100) : number.format(value)}</td>
   </tr>`).join('');

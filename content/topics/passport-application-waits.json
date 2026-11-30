@@ -239,7 +239,7 @@
         "id": "check"
       },
       "title": "The headline processing figure leaves complex cases out",
-      "text": "The fee announcements show 99.7% processed within three weeks in each of 2024 and 2025, where no further information was required. Additional evidence, interviews or other checks can change how long an application takes.",
+      "text": "The fee announcements show 99.7% processed within three weeks in each of 2024 and 2025, where no further information was required. If HM Passport Office needs evidence to confirm your identity or asks you to attend an interview, the application can take longer.",
       "citations": [
         "standard",
         "performance",
@@ -444,7 +444,7 @@
       {
         "id": "unit-cost",
         "heading": "What the Home Office estimates it costs to deliver",
-        "text": "The Home Office’s June 2026 transparency tables put the estimated full financial cost of a standard online adult UK passport at £121.66 against the £102 fee. That estimate includes attributable processing, overheads and other allocated costs. It is an estimate at service level, and a single fee-minus-cost comparison does not show the overall balance across passport products.",
+        "text": "The Home Office’s June 2026 transparency tables put the estimated full financial cost of a standard online adult UK passport at £121.66 against the £102 fee. The estimate includes processing applications, overheads such as accommodation and IT, and a share of the cost of processing British nationals at the UK border. The estimate is specific to this passport service.",
         "citations": [
           "cost-data"
         ]

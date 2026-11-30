@@ -4,7 +4,7 @@
   "title": "What happens when child maintenance goes unpaid?",
   "category": "Family support",
   "scope": "Great Britain",
-  "summary": "If a Direct Pay payment is missed, the receiving parent may need to tell the Child Maintenance Service, which can move the case to Collect and Pay. There, the service tracks payments and can take enforcement action. Recovery can still be partial, leaving some or all of the money unpaid.",
+  "summary": "If a child maintenance payment is missed under Direct Pay, the receiving parent may need to tell the Child Maintenance Service. It can move the case to Collect and Pay, where it collects the money and can take enforcement action, such as deducting arrears from a bank account. Recovery can still be partial.",
   "listingSummary": "DWP arranged £306 million in child maintenance through Direct Pay in the quarter to June 2026. The money moves between parents, so a missed payment can go unnoticed by the service until a parent reports it. What changes when the state collects the money itself?",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-30",
@@ -155,7 +155,7 @@
             "cms",
             "paying-parents"
           ],
-          "text": "CMS can collect regular payments, including through deductions from wages or benefits. Enforcement for arrears can include deductions from accounts or, where appropriate, civil action. The action depends on the circumstances and what is likely to recover the money.",
+          "text": "CMS can collect regular payments through deductions from wages or benefits. To recover arrears it can deduct money from a bank or building society account or seek a liability order. A liability order can allow enforcement agents to seize and sell goods to pay the debt.",
           "citations": [
             "method",
             "enforcement",

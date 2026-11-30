@@ -4,7 +4,7 @@
   "title": "What happens when you raise a concern about a charity?",
   "category": "Charities and voluntary organisations",
   "scope": "England and Wales",
-  "summary": "The Charity Commission assesses whether a concern about a charity points to a serious risk to beneficiaries, assets or the way trustees run it. It can offer guidance, take regulatory action or open a statutory inquiry. Everyday complaints often go to the charity itself, and fundraising or criminal concerns can have their own routes.",
+  "summary": "The Charity Commission assesses whether a concern about a charity points to a serious risk to beneficiaries, assets or the way trustees run it. It can offer guidance, issue an official warning or open a statutory inquiry. Everyday complaints often go to the charity itself. Allegations of crime should go to the police.",
   "listingSummary": "The Charity Commission’s active regulatory concern caseload rose from 2,415 to 2,999 over the three months to September 2026. What happens between raising the alarm and seeing action that protects the people a charity serves?",
   "citations": [
     "report",
@@ -155,10 +155,9 @@
             "charity-commission",
             "charity-trustees"
           ],
-          "text": "A statutory inquiry allows formal investigation and protective powers. Other cases can be dealt with through guidance or other action. Trustees may have to make changes, and inquiry reports can explain the findings and action taken.",
+          "text": "The Commission can give trustees an action plan and monitor their progress. A statutory inquiry lets it investigate formally and use protective powers, such as freezing a charity’s bank account. The inquiry report can explain the findings and the action taken.",
           "citations": [
-            "quarter",
-            "annual",
+            "framework",
             "case"
           ]
         }

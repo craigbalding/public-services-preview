@@ -4,7 +4,7 @@
   "title": "When can an energy supplier put a household on prepayment?",
   "category": "Energy",
   "scope": "Great Britain",
-  "summary": "In Great Britain, an energy supplier must try other repayment options and assess household risk before moving a customer in debt to prepayment without consent. If credit runs out after the switch, the household can lose heat or power until it tops up or receives support.",
+  "summary": "In Great Britain, an energy supplier must try to agree another way to repay a debt and visit the home before moving a customer to prepayment without consent. It cannot make the switch if someone relies on powered medical equipment and needs a continuous supply. Once on prepayment, a household can lose heat or power when credit runs out.",
   "listingSummary": "A prepayment meter can collect an energy debt and leave a household without heat or power when the credit runs out. After Ofgem’s investigation, British Gas agreed to write off up to £70 million of debt for vulnerable customers. Which checks are meant to protect a household before the switch?",
   "published": "2026-11-27T23:23:03Z",
   "reviewed": "2026-11-30",
@@ -285,7 +285,7 @@
         "takeaways": [
           {
             "label": "Last resort",
-            "text": "The supplier must try other repayment options and assess household risk before using involuntary prepayment.",
+            "text": "A supplier must try to agree another way to repay the debt and visit to assess safety. That includes checking whether anyone depends on a continuous supply for medical equipment.",
             "citations": [
               "guide",
               "code"

@@ -1,0 +1,31 @@
+{
+  "asOf": "2026-11-25",
+  "unit": "Pounds per year",
+  "groupLabel": "Cap or allowance",
+  "series": [
+    {
+      "label": "Total cap · Oct–Dec 2026",
+      "value": 1723
+    },
+    {
+      "label": "Total cap · Jan–Mar 2027",
+      "value": 2166
+    },
+    {
+      "label": "Wholesale · Oct–Dec 2026",
+      "value": 812
+    },
+    {
+      "label": "Wholesale · Jan–Mar 2027",
+      "value": 1216
+    },
+    {
+      "label": "Policy allowance · Oct–Dec 2026",
+      "value": 96
+    },
+    {
+      "label": "Policy allowance · Jan–Mar 2027",
+      "value": 96
+    }
+  ]
+}

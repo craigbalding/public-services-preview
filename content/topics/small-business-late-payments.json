@@ -4,7 +4,7 @@
   "title": "What can a small business do when a big customer pays late?",
   "category": "Small business",
   "scope": "United Kingdom",
-  "summary": "Start by checking the payment terms and chasing the invoice in writing. A UK small business with an unresolved payment problem with a larger private-sector customer can ask the Small Business Commissioner for free help. The Commissioner can intervene or make recommendations. Enforcing a debt may require a separate legal route.",
+  "summary": "Start by checking the payment terms and chasing the invoice in writing. A UK business with fewer than 50 staff can ask the Small Business Commissioner for free help with a payment dispute with a larger private-sector customer. The Commissioner can investigate and recommend a resolution. A court can issue an enforceable judgment.",
   "listingSummary": "Government-commissioned research puts the annual cost of late payments to the UK economy at almost £11 billion. The Small Business Commissioner can intervene for free, with powers to make non-binding recommendations. What leverage does that give a small supplier whose invoice is still unpaid?",
   "citations": [
     "chase",
@@ -57,8 +57,8 @@
     "charges": {
       "publisher": "GOV.UK",
       "title": "Late commercial payments: interest and debt recovery",
-      "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery",
-      "reference": "Statutory payment rights and fixed recovery costs"
+      "url": "https://www.gov.uk/late-commercial-payments-interest-debt-recovery/claim-debt-recovery-costs",
+      "reference": "Fixed recovery charges per late payment and the right to charge interest."
     },
     "accounts": {
       "publisher": "Office of the Small Business Commissioner",
@@ -402,7 +402,7 @@
       {
         "id": "supplier-costs",
         "heading": "What the supplier can face",
-        "text": "The Commissioner’s service is free to eligible suppliers. There may be a statutory right to interest and fixed charges for recovering a late payment. Litigation can bring separate court costs and depends on jurisdiction, amount and enforceability.",
+        "text": "The Commissioner’s service is free to eligible suppliers. Statutory debt recovery charges are £40 per late payment below £1,000, £70 from £1,000 to £9,999.99 and £100 from £10,000. A supplier may also be able to claim interest. Court fees depend on the amount and jurisdiction.",
         "citations": [
           "remit",
           "charges",
@@ -412,7 +412,7 @@
       {
         "id": "office-funding",
         "heading": "What the Office costs and who gets the money",
-        "text": "The office’s accounts show net expenditure of £1,074,914 in 2024–25. The Commissioner reported a budget of £1.23 million in 2025–26 and £1.55 million recovered that year. Money recovered went to suppliers, and the budget covered work beyond dispute recovery. A cost-benefit calculation would also require the costs and outcomes of the other work, and evidence of what would have happened without the service.",
+        "text": "The office’s accounts show net expenditure of £1,074,914 in 2024–25. The Commissioner reported a budget of £1.23 million in 2025–26 and £1.55 million recovered that year. The money went to suppliers. The office also promotes prompt payment through the Fair Payment Code, which recognises businesses that pay suppliers within defined time limits. Evaluating the whole budget would require the costs and outcomes of both activities and an estimate of what would have happened without the service.",
         "citations": [
           "accounts",
           "budget"

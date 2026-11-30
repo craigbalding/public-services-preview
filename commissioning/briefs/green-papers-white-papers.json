@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "id": "green-papers-white-papers",
+  "topic": "green-papers-white-papers",
+  "kind": "new",
+  "status": "complete",
+  "commissionedOn": "2026-11-29",
+  "checkedOn": "2026-11-29",
+  "title": "When can you have a say before a government proposal becomes law?",
+  "category": "Government",
+  "scope": "UK Parliament and UK government public Bills, with social housing regulation in England as a worked example",
+  "reader": "A reader who sees a Green Paper, White Paper or Bill in the news and wants to know how far the proposal has got, whether they can still influence it and when it takes effect.",
+  "primaryAngle": "Trace one proposal from draft policy to a consultation, a White Paper, a Bill, an Act and implementation. Put the public entry points at the relevant steps.",
+  "secondaryAngle": "Follow the change to England’s social housing regulation from the 2018 consultation on the serious detriment threshold to inspections under the new regime. Use the BBC Charter review as a short example of a Green Paper and White Paper leading to a different kind of decision.",
+  "lastingValue": "Gives readers a way to locate the original documents, find a live route to respond or contact an MP, and check whether the law or policy is in force.",
+  "signals": [
+    {
+      "kind": "recurring-need",
+      "observedOn": "2026-11-29",
+      "detail": "A reader asked what Green and White Papers mean and how the public can contribute directly or through an MP.",
+      "sources": [
+        "green-paper",
+        "white-paper",
+        "have-your-say"
+      ]
+    },
+    {
+      "kind": "scrutiny",
+      "observedOn": "2026-11-29",
+      "detail": "The social housing response records the views on the serious detriment test. The White Paper, Bill and Act make it possible to trace the proposal through successive decisions.",
+      "sources": [
+        "housing-responses",
+        "housing-white",
+        "housing-bill",
+        "housing-act"
+      ]
+    },
+    {
+      "kind": "policy",
+      "observedOn": "2026-11-29",
+      "detail": "The BBC Charter review Green Paper sets out a 2026 White Paper and a separate Charter process.",
+      "sources": [
+        "bbc-charter"
+      ]
+    }
+  ],
+  "sources": {
+    "green-paper": {
+      "title": "Green Papers",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/site-information/glossary/green-papers/",
+      "role": "process",
+      "locator": "Definition of a government consultation paper.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "white-paper": {
+      "title": "White Papers",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/site-information/glossary/white-paper/",
+      "role": "process",
+      "locator": "Policy proposals, possible draft Bill and scope for further discussion.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "bill-stages": {
+      "title": "How does a bill become a law?",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/how/laws/passage-bill/",
+      "role": "process",
+      "locator": "Normal stages in both Houses, agreement on the text and Royal Assent.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "making-legislation": {
+      "title": "Guide to making legislation",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/guide-to-making-legislation",
+      "role": "process",
+      "locator": "The department’s work from bidding for a slot in the legislative programme to Royal Assent.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "have-your-say": {
+      "title": "Share your views on a proposed new law",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/get-involved/have-your-say-on-laws/input-into-legislation/",
+      "role": "process",
+      "locator": "Contacting an MP and sending written evidence when a Commons public bill committee calls for it.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "consultation-principles": {
+      "title": "Consultation principles",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/consultation-principles-guidance/consultation-principles-2018",
+      "role": "process",
+      "locator": "Formative-stage consultation, reporting how input informed policy and the 12-week response expectation.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "housing-green": {
+      "title": "A new deal for social housing",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/consultations/a-new-deal-for-social-housing",
+      "role": "delivery",
+      "locator": "August to November 2018 consultation, including how the regulator should intervene.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "housing-responses": {
+      "title": "Social housing green paper and call for evidence, summary of responses",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/consultations/a-new-deal-for-social-housing/outcome/a-new-deal-for-social-housing-and-call-for-evidence-on-social-housing-regulation-summary-of-responses",
+      "role": "delivery",
+      "locator": "17 November 2020 response. Question 31 and the numbers for the intervention threshold.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "housing-white": {
+      "title": "The charter for social housing residents",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/publications/the-charter-for-social-housing-residents-social-housing-white-paper/the-charter-for-social-housing-residents-social-housing-white-paper",
+      "role": "delivery",
+      "locator": "Chapter 4, which sets out the removal of the serious detriment test and proposals for routine inspections.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "housing-bill": {
+      "title": "Social Housing (Regulation) Act 2023 stages",
+      "publisher": "UK Parliament",
+      "url": "https://bills.parliament.uk/bills/3177/stages",
+      "role": "delivery",
+      "locator": "The Lords first reading on 8 June 2022, both Houses’ stages and Royal Assent on 20 July 2023.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "housing-act": {
+      "title": "Social Housing (Regulation) Act 2023",
+      "publisher": "UK Parliament",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/36/contents",
+      "role": "delivery",
+      "locator": "Section 2 and Schedule 3 on repeal of the serious detriment test, section 29 on inspection plans and section 37 on commencement.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "lords-scrutiny": {
+      "title": "The Legislative Process: Preparing Legislation for Parliament",
+      "publisher": "House of Lords Constitution Committee",
+      "url": "https://publications.parliament.uk/pa/ld201719/ldselect/ldconst/27/27.pdf",
+      "role": "scrutiny",
+      "locator": "Chapter 3, evidence and recommendations on consultation and scrutiny of draft Bills.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "bbc-charter": {
+      "title": "BBC Royal Charter review Green Paper",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation/britains-story-the-next-chapter-bbc-royal-charter-review-green-paper-and-public-consultation",
+      "role": "calendar",
+      "locator": "The stated plan for a White Paper in 2026, to inform a new Charter from January 2028.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    },
+    "housing-inspections": {
+      "title": "Regulator of Social Housing annual report and accounts 2025/26",
+      "publisher": "Regulator of Social Housing",
+      "url": "https://www.gov.uk/government/publications/regulator-of-social-housing-annual-report-and-accounts-2025-26/annual-report-and-accounts-2025-26",
+      "role": "delivery",
+      "locator": "KPI 1, published judgements following inspections of large landlords at March 2025 and March 2026.",
+      "access": "publisher",
+      "checkedOn": "2026-11-29"
+    }
+  },
+  "ratings": {
+    "usefulness": {
+      "level": "high",
+      "reason": "Readers can identify the stage of a proposal and find the relevant point of contact or deadline."
+    },
+    "urgency": {
+      "level": "medium",
+      "reason": "The BBC Charter review makes the terminology timely. The main explanation has a year-round purpose."
+    },
+    "coverage": {
+      "level": "high",
+      "reason": "Existing guides cite consultations and legislation without explaining how the stages fit together."
+    },
+    "evidence": {
+      "level": "high",
+      "reason": "Official procedure and a traceable record from consultation through Act and implementation support the guide."
+    }
+  },
+  "evidenceGap": "The social housing response records views from those who took part. It cannot establish public opinion or isolate whether a particular submission caused a decision.",
+  "draftingChecks": [
+    "Explain that a department can consult without publishing a Green Paper and that a White Paper is a policy document. Show which routes are conditional and check the exact commencement of an Act or provision.",
+    "Use Question 31 and Chapter 4 to trace one concrete proposal. Recalculate the consultation share and distinguish the respondent count, legal change, inspection activity and tenant outcomes.",
+    "Give readers live official routes to consultations, their MP, Bill stages and Commons public bill committee evidence. Distinguish this case from the BBC Charter process.",
+    "Compare the Cabinet Office’s response guidance with the social housing record and record what Proper State will look for in the next published stages."
+  ],
+  "nextCheck": {
+    "when": "2026-12-15",
+    "what": "Check the official BBC Charter review for its promised 2026 White Paper and any account of how consultation responses affected its choices."
+  },
+  "decisionReason": "Published after checking the consultation response, legislation, commencement and inspection evidence."
+}

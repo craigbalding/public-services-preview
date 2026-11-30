@@ -4,11 +4,11 @@
   "title": "What happens after the Home Office refuses an asylum claim?",
   "category": "Immigration",
   "scope": "United Kingdom",
-  "summary": "A first asylum refusal can be appealed. Once appeal rights end, people with no other permission to stay are expected to leave the UK. Published figures give some historic counts, but leave unanswered how many remain after a final refusal and for how long.",
+  "summary": "A first asylum refusal can be appealed. Once appeal rights end, people with no other permission to stay are expected to leave the UK. The Home Office counts departures by people with an asylum history. Its regular figures leave open how many remain after a final refusal and for how long.",
   "listingSummary": "The Home Office made more than four times as many initial asylum decisions in 2023 as in 2022. Asylum and protection appeals closed in April to June 2026 had taken 72 weeks on average. What happens when the pressure shifts from the Home Office to the tribunal?",
   "published": "2026-11-27T22:47:17Z",
   "reviewed": "2026-11-30",
-  "citations": ["asylum-guide", "appeal-rights", "asylum-system", "october-letter"],
+  "citations": ["asylum-guide", "appeal-rights", "returns", "october-letter"],
   "searchTerms": ["refused asylum seekers", "failed asylum", "asylum appeals", "removals", "returns", "immigration enforcement"],
   "related": ["prisoner-tagging"],
   "sources": {
@@ -530,7 +530,7 @@
       { "metrics": ["appeals-allowed"] },
       {
         "heading": "More departures are recorded",
-        "text": "In the year to September 2026 recorded asylum-related returns rose 10% year on year. The Home Office’s series includes people with withdrawn claims, some who were returned to a third country, and a small number previously granted protection. It records activity throughout the year across those groups.",
+        "text": "The Home Office recorded 13,039 asylum-related returns in the year to September 2026, up 10% and the highest since the series began in 2010. The figures cover people with an asylum history, including those who withdrew a claim or were returned to a third country. They do not tell us how many people left after a final refusal in that year.",
         "citations": ["returns", "returns-tables"]
       },
       { "chart": "returns-trend" },

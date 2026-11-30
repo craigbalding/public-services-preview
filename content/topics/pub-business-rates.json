@@ -173,7 +173,7 @@
           "actors": [
             "local-councils"
           ],
-          "text": "The council checks transitional support and other reliefs. For 2026–27 an eligible pub receives a further 15% discount after applicable reliefs, in the order specified by the guidance.",
+          "text": "The council checks which reliefs apply, including any transitional cap on the increase after revaluation. In 2026/27 it applies the 15% pub discount after mandatory reliefs and centrally funded discounts, and before any locally funded discretionary relief.",
           "citations": [
             "relief",
             "example"
@@ -271,7 +271,7 @@
       "improvement": {
         "owner": "hm-treasury",
         "title": "Increase the pub relief from April 2027",
-        "status": "The October Budget announced a 35% discount from April 2027 for eligible pubs and other covered properties, up from 15%. The detailed package includes further changes to support and multipliers.",
+        "status": "The October Budget announced 35% relief for 2027/28 and 2028/29 for eligible pubs, social clubs and all but the largest live music venues. The 2026/27 relief is 15% for eligible pubs and live music venues.",
         "citations": [
           "budget",
           "implementing"

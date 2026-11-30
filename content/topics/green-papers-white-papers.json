@@ -1,0 +1,522 @@
+{
+  "id": "green-papers-white-papers",
+  "template": "topic-v7",
+  "title": "When can you have a say before a government proposal becomes law?",
+  "category": "Government",
+  "scope": "UK Parliament · Government public Bills, with an England housing example",
+  "summary": "Respond to the department while a consultation is open. Once a Bill is in Parliament, you can ask your MP to raise a concern and submit evidence if a Commons public bill committee invites it. A Green Paper invites views. A White Paper sets out the government’s proposals. The Bill, the final Act and its start dates tell you what happens next.",
+  "listingSummary": "England’s social housing Green Paper asked when the regulator should step in. Nearly five years later Parliament changed the law. Where could tenants have a say, and when did the rules actually change?",
+  "published": "2026-11-30T08:26:00Z",
+  "reviewed": "2026-11-29",
+  "citations": [
+    "green-paper",
+    "white-paper",
+    "have-your-say",
+    "bill-stages"
+  ],
+  "searchTerms": [
+    "green paper",
+    "white paper",
+    "public consultation",
+    "bill stages",
+    "contact your MP",
+    "royal assent",
+    "commencement",
+    "statutory instrument"
+  ],
+  "related": [
+    "social-housing-repairs",
+    "bbc-funding-and-tv-licence"
+  ],
+  "sources": {
+    "green-paper": {
+      "title": "Green Papers",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/site-information/glossary/green-papers/",
+      "reference": "Definition of a government consultation paper."
+    },
+    "white-paper": {
+      "title": "White Papers",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/site-information/glossary/white-paper/",
+      "reference": "Policy proposals, possible draft Bill and scope for further discussion."
+    },
+    "consultation-principles": {
+      "title": "Consultation principles",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/consultation-principles-guidance/consultation-principles-2018",
+      "reference": "Formative-stage consultation, reporting how input informed policy and the 12-week response expectation."
+    },
+    "making-legislation": {
+      "title": "Guide to making legislation",
+      "publisher": "Cabinet Office",
+      "url": "https://www.gov.uk/government/publications/guide-to-making-legislation",
+      "reference": "The department’s work from bidding for a slot in the legislative programme to Royal Assent."
+    },
+    "bill-stages": {
+      "title": "How does a bill become a law?",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/how/laws/passage-bill/",
+      "reference": "Normal stages in both Houses, agreement on the text and Royal Assent."
+    },
+    "have-your-say": {
+      "title": "Share your views on a proposed new law",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/get-involved/have-your-say-on-laws/input-into-legislation/",
+      "reference": "Contacting an MP and sending written evidence when a Commons public bill committee calls for it."
+    },
+    "open-consultations": {
+      "title": "Open UK government consultations",
+      "publisher": "GOV.UK",
+      "url": "https://www.gov.uk/search/policy-papers-and-consultations?content_store_document_type%5B%5D=open_consultations",
+      "reference": "Filter by topic or department, then check the document, scope and response deadline."
+    },
+    "find-your-mp": {
+      "title": "Find your MP",
+      "publisher": "UK Parliament",
+      "url": "https://members.parliament.uk/FindYourMP",
+      "reference": "Search by postcode or constituency."
+    },
+    "draft-bills": {
+      "title": "Draft Bills",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/business/bills-and-legislation/draft-bills/",
+      "reference": "Draft bills published for consultation or referred to a committee for pre-legislative scrutiny."
+    },
+    "secondary-legislation": {
+      "title": "What is secondary legislation?",
+      "publisher": "UK Parliament",
+      "url": "https://www.parliament.uk/about/how/laws/secondary-legislation/",
+      "reference": "The powers in an Act, statutory instruments and the different parliamentary procedures."
+    },
+    "housing-green": {
+      "title": "A new deal for social housing",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/consultations/a-new-deal-for-social-housing",
+      "date": "2018-08-14",
+      "reference": "August to November 2018 consultation, including how the regulator should intervene."
+    },
+    "housing-responses": {
+      "title": "Social housing green paper and call for evidence, summary of responses",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/consultations/a-new-deal-for-social-housing/outcome/a-new-deal-for-social-housing-and-call-for-evidence-on-social-housing-regulation-summary-of-responses",
+      "date": "2020-11-17",
+      "reference": "17 November 2020 response. Question 31 and the numbers for the intervention threshold."
+    },
+    "housing-white": {
+      "title": "The charter for social housing residents",
+      "publisher": "Ministry of Housing, Communities and Local Government",
+      "url": "https://www.gov.uk/government/publications/the-charter-for-social-housing-residents-social-housing-white-paper/the-charter-for-social-housing-residents-social-housing-white-paper",
+      "date": "2020-11-17",
+      "reference": "Chapter 4, which sets out the removal of the serious detriment test and proposals for routine inspections."
+    },
+    "housing-bill": {
+      "title": "Social Housing (Regulation) Act 2023 stages",
+      "publisher": "UK Parliament",
+      "url": "https://bills.parliament.uk/bills/3177/stages",
+      "reference": "The Lords first reading on 8 June 2022, both Houses’ stages and Royal Assent on 20 July 2023."
+    },
+    "housing-act": {
+      "title": "Social Housing (Regulation) Act 2023",
+      "publisher": "UK Parliament",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/36/contents",
+      "date": "2023-07-20",
+      "reference": "Section 2 and Schedule 3 on repeal of the serious detriment test, section 29 on inspection plans and section 37 on commencement."
+    },
+    "housing-standards": {
+      "title": "Regulatory standards for landlords",
+      "publisher": "Regulator of Social Housing",
+      "url": "https://www.gov.uk/government/collections/regulatory-standards-for-landlords",
+      "reference": "The Safety and Quality, Neighbourhood and Community, and Tenancy standards from April 2024. The collection also lists later changes."
+    },
+    "housing-inspections": {
+      "title": "Regulator of Social Housing annual report and accounts 2025/26",
+      "publisher": "Regulator of Social Housing",
+      "url": "https://www.gov.uk/government/publications/regulator-of-social-housing-annual-report-and-accounts-2025-26/annual-report-and-accounts-2025-26",
+      "date": "2026-11-13",
+      "reference": "Performance analysis and KPI 1. The share of large landlords with published judgements following an inspection was 16.1% at March 2025 and 45.2% at March 2026."
+    },
+    "lords-scrutiny": {
+      "title": "The Legislative Process: Preparing Legislation for Parliament",
+      "publisher": "House of Lords Constitution Committee",
+      "url": "https://publications.parliament.uk/pa/ld201719/ldselect/ldconst/27/27.pdf",
+      "date": "2017-10-25",
+      "reference": "Chapter 3, evidence and recommendations on consultation and scrutiny of draft Bills."
+    },
+    "bbc-charter": {
+      "title": "BBC Royal Charter review Green Paper",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/consultations/britains-story-the-next-chapter-the-bbc-royal-charter-review-green-paper-and-public-consultation/britains-story-the-next-chapter-bbc-royal-charter-review-green-paper-and-public-consultation",
+      "date": "2025-12-16",
+      "reference": "The stated plan for a White Paper in 2026, to inform a new Charter from January 2028."
+    },
+    "bbc-publications": {
+      "title": "BBC Charter Review 2025 to 2027",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://www.gov.uk/government/collections/bbc-charter-review-2025-to-2027",
+      "reference": "Official collection for documents published during the review. Checked 29 November 2026."
+    }
+  },
+  "actors": {
+    "uk-government-departments": {
+      "role": "Develop proposals, run consultations and prepare government Bills.",
+      "citations": [
+        "consultation-principles",
+        "making-legislation"
+      ]
+    },
+    "constituency-mps": {
+      "role": "Can raise concerns, propose amendments or speak and vote as a Bill moves through the Commons.",
+      "citations": [
+        "have-your-say",
+        "find-your-mp"
+      ]
+    },
+    "uk-parliament-houses": {
+      "role": "Examine, amend and normally agree the final text of a Bill before Royal Assent.",
+      "citations": [
+        "bill-stages"
+      ]
+    },
+    "public-bill-committees": {
+      "role": "Examine the detail of a Bill in the Commons when it is referred to them. They may invite written evidence.",
+      "citations": [
+        "have-your-say"
+      ]
+    },
+    "social-housing-regulator": {
+      "role": "Sets and inspects against social housing standards under the updated legal framework.",
+      "citations": [
+        "housing-act",
+        "housing-standards",
+        "housing-inspections"
+      ]
+    }
+  },
+  "visuals": {
+    "journey": {
+      "title": "The stages a government proposal can go through",
+      "steps": [
+        {
+          "id": "options",
+          "label": "Put options out for consultation",
+          "actors": [
+            "uk-government-departments"
+          ],
+          "text": "A department can publish a Green Paper to ask for views while it is working out policy. Check the consultation’s scope, closing date and response form. Departments can also run consultations under other titles.",
+          "citations": [
+            "green-paper",
+            "consultation-principles",
+            "open-consultations"
+          ]
+        },
+        {
+          "id": "proposals",
+          "label": "Set out the government’s proposals",
+          "actors": [
+            "uk-government-departments"
+          ],
+          "text": "A White Paper sets out what ministers propose to do. It may include a draft Bill or invite further views. A draft Bill can be published separately for parliamentary scrutiny and public evidence where invited.",
+          "citations": [
+            "white-paper",
+            "draft-bills"
+          ]
+        },
+        {
+          "id": "introduce",
+          "label": "Put a Bill before Parliament",
+          "actors": [
+            "uk-government-departments",
+            "uk-parliament-houses"
+          ],
+          "text": "For a government Bill, the department prepares the legal text and secures a place in the legislative programme. First reading introduces the Bill in one House. Second reading is a debate on its main principles. The Bill page shows its texts, starting House and current stage.",
+          "citations": [
+            "making-legislation",
+            "bill-stages",
+            "housing-bill"
+          ]
+        },
+        {
+          "id": "amend",
+          "label": "Scrutinise, amend and agree the wording",
+          "actors": [
+            "uk-parliament-houses",
+            "public-bill-committees",
+            "constituency-mps"
+          ],
+          "text": "Committee and report stages are opportunities to examine the wording and propose changes. Third reading is the final stage in each House before the Bill moves on. The Houses normally have to agree the same text. You can ask your MP to raise a specific concern or use a committee’s call for evidence if there is one.",
+          "citations": [
+            "bill-stages",
+            "have-your-say"
+          ]
+        },
+        {
+          "id": "start",
+          "label": "Bring the Act into effect",
+          "actors": [
+            "uk-parliament-houses",
+            "uk-government-departments"
+          ],
+          "text": "The Bill becomes an Act at Royal Assent. Check the commencement section. Different provisions can start on different dates, and ministers may use powers in the Act to set dates or fill in details through regulations.",
+          "citations": [
+            "bill-stages",
+            "secondary-legislation",
+            "housing-act"
+          ]
+        }
+      ]
+    }
+  },
+  "metrics": {
+    "inspection-coverage": {
+      "label": "Large social landlords with a published judgement following inspection",
+      "percentage": 45.2,
+      "population": "Large registered social landlords in England",
+      "period": "At 31 March 2026",
+      "type": "Regulator delivery measure",
+      "basis": "Cumulative four-year inspection programme. Coverage was 16.1% at 31 March 2025.",
+      "citations": [
+        "housing-inspections"
+      ]
+    }
+  },
+  "charts": {
+    "consultation-views": {
+      "title": "What respondents said about keeping the intervention threshold",
+      "type": "bars",
+      "data": "social-housing-green-paper-responses.json",
+      "description": "Question 31 asked whether the regulator’s “serious detriment” test was the right threshold for action. The test limited intervention under consumer standards to cases of serious harm to tenants or a significant risk of it. 491 people and organisations answered.",
+      "note": "Respondents chose to take part. The figures describe their answers.",
+      "citations": [
+        "housing-responses",
+        "housing-white"
+      ]
+    }
+  },
+  "issues": {
+    "consultation-trail": {
+      "step": {
+        "visual": "journey",
+        "id": "options"
+      },
+      "title": "The decisions can surface long after consultation closes",
+      "text": "England’s social housing consultation closed on 6 November 2018. Its summary of responses appeared on 17 November 2020, the same day as the White Paper. The government’s general guidance says it should publish a response within 12 weeks or explain why that is not possible. Here the published records show the question about the regulator’s powers, the range of answers and the policy the government settled on.",
+      "citations": [
+        "housing-green",
+        "housing-responses",
+        "housing-white",
+        "consultation-principles"
+      ],
+      "consequences": [
+        {
+          "text": "The White Paper proposed removing the serious detriment test, which had limited intervention on consumer standards to serious harm or the risk of it, and introducing routine inspections for large landlords. With the response and White Paper together, a reader can see how the final proposal relates to the questions people were asked.",
+          "citations": [
+            "housing-white",
+            "housing-responses"
+          ]
+        }
+      ],
+      "measure": "We’ll check whether future responses say what people raised and which parts of the subsequent proposals changed.",
+      "charts": [
+        "consultation-views"
+      ]
+    },
+    "parliament-route": {
+      "step": {
+        "visual": "journey",
+        "id": "amend"
+      },
+      "title": "The opportunity to submit evidence can be short and conditional",
+      "text": "Once a Bill is introduced, use the Parliament Bill page for the current text and stage. A Commons public bill committee may invite written evidence. You can contact your constituency MP without waiting for an invitation. Give the Bill title, clause if you know it, local effect and the change you want them to raise.",
+      "citations": [
+        "bill-stages",
+        "have-your-say",
+        "find-your-mp"
+      ],
+      "consequences": [
+        {
+          "text": "A constituent who waits until both Houses have agreed the text misses the ordinary committee and report stages for amending that Bill. At that point the remaining opportunities may concern implementation, such as a consultation on regulations.",
+          "citations": [
+            "bill-stages",
+            "have-your-say",
+            "secondary-legislation"
+          ]
+        }
+      ],
+      "measure": "We’ll check for evidence calls, amendments and successive versions of the text when we follow a named Bill.",
+      "evidenceGap": "The procedure tells readers where to contribute. The effect of a particular submission requires evidence such as a minister’s explanation or an amendment linked to that evidence."
+    },
+    "start-dates": {
+      "step": {
+        "visual": "journey",
+        "id": "start"
+      },
+      "title": "Royal Assent can come before the practical change",
+      "text": "The Social Housing (Regulation) Bill started in the Lords on 8 June 2022 and received Royal Assent on 20 July 2023. The Act removed the serious detriment test and required an inspection plan. The regulator’s expanded regime and updated consumer standards started in April 2024.",
+      "citations": [
+        "housing-bill",
+        "housing-act",
+        "housing-inspections",
+        "housing-standards"
+      ],
+      "consequences": [
+        {
+          "text": "From April 2024 the regulator began proactive inspections of large landlords under its new remit. It publishes consumer judgements that tenants can look up. An inspection or published judgement tells us about oversight activity.",
+          "citations": [
+            "housing-inspections",
+            "housing-standards"
+          ]
+        }
+      ],
+      "measure": "We’ll track inspection coverage and look for evidence of what landlords change after a judgement.",
+      "metrics": [
+        "inspection-coverage"
+      ]
+    }
+  },
+  "scrutiny": {
+    "consultation-quality": {
+      "step": {
+        "visual": "journey",
+        "id": "proposals"
+      },
+      "question": "How often does Parliament see the text before a Bill is introduced?",
+      "answer": "The Lords Constitution Committee called pre-legislative scrutiny an optional extra in its 2017 report and recommended that it become an integral part of the process. Parliament’s draft Bills page shows which draft texts are published and where a committee is asked to examine one.",
+      "record": "lords-scrutiny",
+      "citations": [
+        "lords-scrutiny",
+        "draft-bills"
+      ],
+      "watch": "We’ll check whether the next proposal we follow includes draft clauses, a committee inquiry or published reasons for the route chosen."
+    },
+    "charter-next": {
+      "step": {
+        "visual": "journey",
+        "id": "proposals"
+      },
+      "question": "What follows the BBC Charter consultation?",
+      "answer": "The consultation closed on 10 March 2026. The Green Paper says the government will publish the results and its response in 2026, set out policy changes in a White Paper that year and publish a draft Charter for debate in Parliament. The stated start date for the new Charter is 1 January 2028.",
+      "record": "bbc-charter",
+      "citations": [
+        "bbc-charter",
+        "bbc-publications"
+      ],
+      "watch": "We’ll check the official review collection for the response and White Paper and see how the department explains the choices it makes.",
+      "followUp": {
+        "title": "BBC Charter consultation response and White Paper",
+        "history": [
+          {
+            "date": "2025-12-16",
+            "status": "promised",
+            "text": "The Green Paper set out publication of the results, government response and White Paper in 2026.",
+            "citations": [
+              "bbc-charter"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sections": {
+    "at-a-glance": [
+      {
+        "takeaways": [
+          {
+            "label": "If it’s a Green Paper",
+            "text": "Find the open consultation and its deadline. Respond to the questions that affect you and explain what you want to change.",
+            "citations": [
+              "green-paper",
+              "open-consultations",
+              "consultation-principles"
+            ]
+          },
+          {
+            "label": "If it’s a White Paper",
+            "text": "Look for the government’s chosen proposals, any response to earlier feedback and any further invitation to comment.",
+            "citations": [
+              "white-paper",
+              "consultation-principles"
+            ]
+          },
+          {
+            "label": "If there’s a Bill",
+            "text": "Look up its latest text and stage. Your MP can raise a concern, and you can submit written evidence if its Commons public bill committee asks for it.",
+            "citations": [
+              "bill-stages",
+              "have-your-say",
+              "find-your-mp"
+            ]
+          }
+        ]
+      }
+    ],
+    "how-it-works": [
+      {
+        "visual": "journey"
+      },
+      {
+        "heading": "Some proposals take a different route",
+        "id": "which-route",
+        "text": "Government Bills can be introduced without a Green Paper or White Paper. Ministers can also act under an existing power or change guidance. A White Paper on the BBC Charter, for example, informs a draft Charter that the government says will be published and debated. Check the document for the next formal decision.",
+        "citations": [
+          "making-legislation",
+          "secondary-legislation",
+          "bbc-charter"
+        ]
+      },
+      {
+        "heading": "Find the right route to contribute",
+        "id": "have-a-say",
+        "text": "For a proposal still with the department, look in the GOV.UK list of open consultations. For a Bill, use the Parliament stages page and the postcode lookup to find your MP. The Parliament guide explains how to submit evidence when a Commons public bill committee issues a call. If you are following a devolved Bill, use the legislature responsible for that proposal.",
+        "citations": [
+          "open-consultations",
+          "bill-stages",
+          "find-your-mp",
+          "have-your-say"
+        ]
+      }
+    ],
+    "what-needs-fixing": [
+      {
+        "issues": [
+          "consultation-trail",
+          "parliament-route",
+          "start-dates"
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "heading": "What changed in social housing",
+        "id": "housing-outcome",
+        "text": "The consultation documents show the regulator’s intervention threshold under discussion, the White Paper commitment to remove it and the Act putting that change into law. The regulator reports that 45.2% of large landlords had a published judgement following an inspection by March 2026, compared with 16.1% a year earlier. Coverage measures the rollout. Judgements, follow-up work and changes in tenants’ experience are needed to assess what improved.",
+        "citations": [
+          "housing-responses",
+          "housing-white",
+          "housing-act",
+          "housing-inspections"
+        ]
+      },
+      {
+        "heading": "What the record says about influence",
+        "id": "influence",
+        "text": "The White Paper says the reforms were informed by a review of regulation and the call for evidence published alongside the Green Paper. That shows input was part of the process. The published record gives no weight for a particular submission or group. For a different proposal, compare the consultation question, the published response, the introduced Bill and any amendments before attributing a decision to a response.",
+        "citations": [
+          "housing-responses",
+          "housing-white",
+          "housing-bill",
+          "consultation-principles"
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "scrutiny": [
+          "charter-next",
+          "consultation-quality"
+        ]
+      }
+    ],
+    "sources": []
+  }
+}

@@ -88,9 +88,9 @@
     "streaming-report": {
       "title": "Netflix users to pay BBC licence fee as ministers seek to shore up broadcaster’s long-term finances",
       "publisher": "The Independent",
-      "url": "https://www.independent.co.uk/news/uk/politics/netflix-bbc-licence-fee-disney-b3093415.html",
-      "date": "2026-11-29",
-      "reference": "Reports on potential extension to on-demand streaming households and quotes the government party chair on the search for a sustainable funding model."
+      "url": "https://www.independent.co.uk/news/uk/politics/netflix-bbc-uk-licence-fee-disney-b3093675.html",
+      "date": "2026-11-30",
+      "reference": "Reports on a possible extension to viewers of selected on-demand services and quotes education secretary Lucy Powell on the search for a sustainable funding model."
     },
     "ofcom-media": {
       "title": "Media Nations 2026: UK report",
@@ -111,6 +111,32 @@
       "url": "https://hansard.parliament.uk/Commons/2025-06-26/debates/3C6192CC-2F95-4C0C-B204-D6ED5BEA46F1/BBCWorldServiceFunding",
       "date": "2025-06-26",
       "reference": "FCDO Minister Catherine West’s response, columns 394WH–396WH, on the grant, crisis information and the UK’s international influence."
+    },
+    "licence-offence": {
+      "title": "Communications Act 2003, section 363",
+      "publisher": "legislation.gov.uk",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/21/section/363",
+      "reference": "Offence of installing or using a television receiver without a licence where one is required."
+    },
+    "neil-shared-accounts": {
+      "title": "Andrew Neil on shared streaming accounts and the licence fee",
+      "publisher": "Andrew Neil on X, archived by TwStalker",
+      "url": "https://twstalker.com/afneil/status/2127064487152820626",
+      "date": "2026-11-29",
+      "reference": "Neil’s questions about liability where the account is in a family member’s name and how the proposed change would be enforced."
+    },
+    "lords-funding-models": {
+      "title": "Licence to change: BBC future funding",
+      "publisher": "House of Lords Communications and Digital Committee",
+      "url": "https://committees.parliament.uk/publications/23091/documents/169130/default/",
+      "reference": "Paragraphs 149–152 on publicly funded core services with an optional paid tier. Paragraph 150 summarises Neil’s evidence."
+    },
+    "charter-response-timing": {
+      "title": "Letter to the Culture, Media and Sport Committee on the BBC Charter Review",
+      "publisher": "Department for Culture, Media and Sport",
+      "url": "https://committees.parliament.uk/publications/55777/standard/pdf/",
+      "date": "2026-11-04",
+      "reference": "Ian Murray’s letter, published by the committee on 11 November 2026, on White Paper timing and the subsequent response to the committee."
     }
   },
   "actors": {
@@ -199,7 +225,7 @@
             "bbc",
             "ofcom"
           ],
-          "text": "The BBC allocates budgets across television, radio, online and other public services. Ofcom sets and monitors operating licence conditions. The World Service also has separate grant terms with the Foreign, Commonwealth and Development Office.",
+          "text": "The BBC allocates budgets across services including television, radio, iPlayer and the World Service. Ofcom sets and monitors operating licence conditions. The World Service also has separate grant terms with the Foreign, Commonwealth and Development Office.",
           "citations": [
             "charter",
             "bbc-accounts",
@@ -329,12 +355,13 @@
         "id": "check"
       },
       "question": "Who would pay under a wider TV licence?",
-      "answer": "In its October 2026 report the Commons Culture, Media and Sport Committee asked the government to set out steps in the White Paper to broaden the scope in time for the next Charter in January 2028. It recommended lowering the individual fee if the BBC could still fund its public purposes.",
+      "answer": "In October 2026 the Commons Culture, Media and Sport Committee asked the government to set out steps to broaden the licence in time for January 2028. It recommended lowering the individual fee if the BBC could still fund its public purposes. In November, minister Ian Murray said he expected a White Paper later in 2026, with a response to the committee afterwards.",
       "citations": [
-        "committee"
+        "committee",
+        "charter-response-timing"
       ],
       "record": "committee",
-      "watch": "We’ll check the White Paper and the response to Parliament for the payment trigger, exemptions, price, how collection would work and the expected effect on service budgets.",
+      "watch": "We’ll check the White Paper and the response to Parliament for what triggers payment, who would be liable when an account is shared, the price and exemptions, and who would check compliance.",
       "followUp": {
         "title": "White Paper on who would pay",
         "history": [
@@ -345,6 +372,12 @@
             "citations": [
               "committee"
             ]
+          },
+          {
+            "date": "2026-11-04",
+            "status": "promised",
+            "text": "The minister said he expected the White Paper later in 2026 and committed to a response to the committee’s recommendations after its publication.",
+            "citations": ["charter-response-timing"]
           }
         ]
       }
@@ -423,7 +456,7 @@
         "id": "viewing-trends"
       },
       {
-        "text": "The World Service’s estimated global weekly audience fell from 365 million in 2021/22 to 313 million in 2024/25. The BBC’s 2025/26 accounts report 355 million. The earlier audit found several causes for the decline and insufficient evidence on whether audiences migrated from broadcasts to digital. The latest total leaves that question open for particular services.",
+        "text": "The World Service’s estimated global weekly audience fell from 365 million in 2021/22 to 313 million in 2024/25. The BBC attributed most of the fall to output closures. The National Audit Office also noted lower demand for news after the pandemic and loss of access in countries such as Afghanistan and Myanmar. The BBC’s 2025/26 accounts report 355 million, but that total leaves open whether audiences for particular services moved from broadcasts to digital.",
         "citations": [
           "world-audit",
           "bbc-accounts"
@@ -481,14 +514,26 @@
     ],
     "whats-changing": [
       {
-        "text": "The current Charter runs to the end of 2027. The Green Paper considered changing the scope of the licence and said a White Paper would follow in 2026. On 29 November, The Independent reported that ministers were looking at extending the licence to users of on-demand streaming services. The Green Paper separately ruled out replacing the licence fee with a levy on streaming-company revenues. GOV.UK still sets out the existing live-TV and iPlayer rules.",
+        "text": "The current Charter runs to the end of 2027. On 30 November, The Independent reported that ministers were looking at extending the TV licence to people who watch selected on-demand streaming services. The Green Paper separately ruled out replacing the licence with a levy on streaming-company revenues. It asked about widening the licence so that more households might pay less each. The current £180 is the price under today’s rules. The Green Paper gives no price for a wider licence.",
         "citations": [
           "charter-review",
           "streaming-report",
-          "licence-rules"
+          "licence-price"
         ],
         "heading": "Which households could be brought in?",
         "id": "streaming-proposal"
+      },
+      {
+        "heading": "If someone else holds the streaming account, who would pay?",
+        "id": "shared-streaming-accounts",
+        "text": "Broadcaster Andrew Neil raised the example of a family whose streaming account is in their adult daughter’s name. If her parents already hold a TV licence, would that cover her viewing? If the household has no licence, would liability follow the account holder, the viewer or the address? Today the offence concerns installing or using a receiver without a licence where one is required. Watching only on-demand programmes outside iPlayer is exempt. The published review has yet to say how checks or penalties would work for a wider licence.",
+        "citations": ["neil-shared-accounts", "licence-offence", "licence-rules", "charter-review"]
+      },
+      {
+        "heading": "Could the BBC charge separately for some programmes?",
+        "id": "optional-bbc-subscription",
+        "text": "Neil told a Lords committee in 2022 that a publicly funded core could be available free at the point of use, with popular shows behind an optional subscription. The Charter Green Paper asks about a premium BBC service paid for alongside the licence fee. The funding choices would determine which programmes were open to everyone and which needed a separate payment.",
+        "citations": ["lords-funding-models", "charter-review"]
       },
       {
         "scrutiny": [

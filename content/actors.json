@@ -87,8 +87,13 @@
   "office-for-national-statistics": "Office for National Statistics",
   "local-auditors": "Independent local auditors",
   "local-electors": "Local electors",
+  "uk-government-departments": "UK government departments",
   "uk-parliament-houses": "House of Commons and House of Lords",
+  "public-bill-committees": "House of Commons public bill committees",
+  "constituency-mps": "Constituency MPs",
   "food-exporters": "Food exporters and hauliers",
   "eu-food-border-authorities": "EU border authorities",
-  "european-commission": "European Commission"
+  "european-commission": "European Commission",
+  "desnz": "Department for Energy Security and Net Zero",
+  "network-operators": "Energy network operators"
 }

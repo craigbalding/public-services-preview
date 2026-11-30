@@ -1,0 +1,489 @@
+{
+  "id": "household-energy-price-cap",
+  "template": "topic-v7",
+  "title": "What pushed the energy price cap up after the government took costs off bills?",
+  "category": "Energy",
+  "scope": "Great Britain · Households on capped tariffs",
+  "summary": "Ofgem’s cap rises from £1,723 to £2,166 a year at January 2027 rates for typical gas and electricity use on a Direct Debit tariff. Higher wholesale costs account for about £404 of the £443 increase. Ofgem’s allowance for social and environmental levies stays at around £96. Earlier in 2026 the government moved 75% of the household share of the Renewables Obligation, a subsidy scheme for accredited generators such as onshore wind farms, from domestic electricity bills to public funding.",
+  "listingSummary": "At January’s rates, a typical household on the energy price cap would pay £2,166 a year, up from £1,723. The allowance for social and environmental levies stays at £96. What drove the rise, and which costs are we now paying through taxes?",
+  "published": "2026-11-30T08:26:00Z",
+  "reviewed": "2026-11-30",
+  "citations": [
+    "cap-update",
+    "cap-model",
+    "exchequer-scheme",
+    "renewables-obligation"
+  ],
+  "searchTerms": [
+    "net zero",
+    "electricity bills",
+    "gas prices",
+    "energy levies",
+    "energy policy costs",
+    "renewables subsidies",
+    "standing charge",
+    "Ofgem"
+  ],
+  "related": [
+    "involuntary-energy-prepayment"
+  ],
+  "sources": {
+    "cap-update": {
+      "title": "Energy price cap update from 1 January 2027",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf",
+      "date": "2026-11-25",
+      "reference": "Pages 2–4, Direct Debit comparisons, wholesale drivers and Annex 1 cost split."
+    },
+    "cap-model": {
+      "title": "Final levelised cap rates model, November 2026",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/annex-9-levelisation-allowance-methodology-and-levelised-cap-levels.xlsx",
+      "reference": "Sheet 1b Historical level tables, Direct Debit at typical consumption, October–December 2026 and January–March 2027. Wholesale is DF plus CM as in the summary. PC is the policy allowance."
+    },
+    "cap-mechanics": {
+      "title": "Energy price cap and standing charges explained",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
+      "reference": "Who the cap protects, unit rates, standing charges and how allowances enter the cap."
+    },
+    "cap-rates": {
+      "title": "Energy price cap unit rates and standing charges",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
+      "reference": "2026 Q4 and 2027 Q1 national averages and payment method breakdowns."
+    },
+    "renewables-obligation": {
+      "title": "Renewables Obligation: guidance for generators",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/guidance/renewables-obligation-guidance-generators",
+      "reference": "Sections 1 and 4 on how generators earn and sell certificates, including the onshore wind example."
+    },
+    "exchequer-scheme": {
+      "title": "Renewables Obligation to Exchequer and ECO cost schemes: guidance for suppliers",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/publications/domestic-energy-tariff-reductions-2026-guidance-for-energy-suppliers/ro-to-exchequer-and-eco-costs-schemes-guidance-for-suppliers-html",
+      "reference": "Sections 1, 2, 4 and 6 on discounts, tariff pass-through, grant funding and reconciliation."
+    },
+    "renewables-grant-spending": {
+      "title": "Renewables Obligation to Exchequer scheme expenditure, July to September 2026",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/publications/the-renewables-obligation-to-exchequer-scheme-expenditure-1-july-to-30-september-2026/the-renewables-obligation-to-exchequer-scheme-expenditure-1-july-to-30-september-2026",
+      "date": "2026-10-22",
+      "reference": "Cumulative Great Britain expenditure to 30 September 2026, excluding administrative and running costs. Future costs gives the Autumn Budget 2025 forecast."
+    },
+    "renewables-grant-budget": {
+      "title": "Autumn Budget 2025",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/budget-2025-document/budget-2025-html",
+      "date": "2025-11-26",
+      "reference": "Policy decisions table, measure 1, and footnote 77 on the forecast cost and average saving across Great Britain households."
+    },
+    "domestic-electricity-meters": {
+      "title": "Smart meter statistics in Great Britain, September 2026",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/statistics/smart-meters-in-great-britain-quarterly-update-september-2026",
+      "date": "2026-11-26",
+      "reference": "Tables workbook, LargeSupplier_Operating for Q3 2026 and SmallSupplier_Operating for 2025. Sum of all operating modes and types for domestic electricity."
+    },
+    "household-income-sources": {
+      "title": "Family Resources Survey, financial year 2024 to 2025",
+      "publisher": "Department for Work and Pensions",
+      "url": "https://www.gov.uk/government/statistics/family-resources-survey-financial-year-2024-to-2025",
+      "date": "2026-03-26",
+      "reference": "Income and state support data tables 2.2a and 2.2b, Great Britain rows. Shares of aggregate gross household income."
+    },
+    "income-tax-payers": {
+      "title": "Income Tax liabilities statistics, summary statistics",
+      "publisher": "HM Revenue & Customs",
+      "url": "https://www.gov.uk/government/statistics/income-tax-liabilities-statistics-tax-year-2023-to-2024-to-tax-year-2026-to-2027/summary-statistics",
+      "date": "2026-07-15",
+      "reference": "Key findings, projected UK Income Tax payers in 2026/27."
+    },
+    "budget": {
+      "title": "Budget 2026",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+      "date": "2026-10-28",
+      "reference": "Household energy support and the planned energy cost control framework at the 2027 Spending Review."
+    },
+    "lords-costs": {
+      "title": "Impact of policy decisions on energy bills",
+      "publisher": "House of Lords Library",
+      "url": "https://lordslibrary.parliament.uk/impact-of-policy-decisions-on-energy-bills/",
+      "date": "2026-11-27",
+      "reference": "Sections 2 and 3. Breakdown of the £96, classifying the Capacity Market and Contracts for Difference, and other bill-funded schemes."
+    },
+    "committee-costs": {
+      "title": "The cost of energy",
+      "publisher": "House of Commons Energy Security and Net Zero Committee",
+      "url": "https://committees.parliament.uk/publications/55404/standard/pdf",
+      "date": "2026-10-21",
+      "reference": "Paragraphs 78–81 on levies, household distribution, and recommendations on moving costs."
+    },
+    "ifg-bills": {
+      "title": "Domestic energy bills: what is the government doing to lower them?",
+      "publisher": "Institute for Government",
+      "url": "https://www.instituteforgovernment.org.uk/explainer/domestic-energy-bills",
+      "reference": "The January increase, wholesale gas exposure, grid investment and the costs moved into general taxation."
+    },
+    "neil-energy": {
+      "title": "Andrew Neil on electricity bills and net zero costs",
+      "publisher": "Daily Mail",
+      "url": "https://www.dailymail.com/opinion/uk/article-16327945/Midst-Labour-crippling-Net-Zero-truth-hidden.html",
+      "date": "2026-11-28",
+      "reference": "Opinion column, particularly the paragraphs on Richard Lyon’s estimate for national electricity spending by households and businesses."
+    },
+    "nao-networks": {
+      "title": "Electricity networks",
+      "publisher": "National Audit Office",
+      "url": "https://www.nao.org.uk/reports/electricity-networks/",
+      "reference": "Summary on network investment, increased demand, low-carbon generation and how regulation affects consumer costs."
+    }
+  },
+  "actors": {
+    "energy-customers": {
+      "role": "Pay a unit rate for the energy they use and a standing charge under their tariff.",
+      "citations": [
+        "cap-mechanics",
+        "cap-rates"
+      ]
+    },
+    "energy-suppliers": {
+      "role": "Buy and sell energy, bill households, and apply tariff reductions required by the government.",
+      "citations": [
+        "cap-mechanics",
+        "exchequer-scheme"
+      ]
+    },
+    "network-operators": {
+      "role": "Operate and maintain the wires and pipes that deliver electricity and gas.",
+      "citations": [
+        "cap-mechanics",
+        "nao-networks"
+      ]
+    },
+    "ofgem": {
+      "role": "Updates the cap and monitors suppliers’ compliance with capped tariffs.",
+      "citations": [
+        "cap-update",
+        "exchequer-scheme"
+      ]
+    },
+    "desnz": {
+      "role": "Sets the terms of the Renewables Obligation discount and makes grants to suppliers.",
+      "citations": [
+        "exchequer-scheme"
+      ]
+    }
+  },
+  "visuals": {
+    "journey": {
+      "title": "How a cost reaches a household energy bill",
+      "steps": [
+        {
+          "id": "buy-energy",
+          "label": "Buy energy and pay for the network",
+          "actors": [
+            "energy-suppliers",
+            "network-operators"
+          ],
+          "text": "Suppliers buy energy in wholesale markets. Network charges pay for the wires, pipes and work needed to deliver energy. Changes in both costs can feed into the retail tariff.",
+          "citations": [
+            "cap-mechanics",
+            "cap-update",
+            "lords-costs"
+          ]
+        },
+        {
+          "id": "fund-schemes",
+          "label": "Collect charges for schemes",
+          "actors": [
+            "energy-suppliers",
+            "desnz"
+          ],
+          "text": "Electricity suppliers help fund accredited renewable generators under the Renewables Obligation. Since April 2026, government grants have covered 75% of the household share of that cost. Suppliers must pass the reduction on in domestic electricity tariffs.",
+          "citations": [
+            "exchequer-scheme",
+            "lords-costs"
+          ]
+        },
+        {
+          "id": "set-cap",
+          "label": "Set the maximum tariff rates",
+          "actors": [
+            "ofgem"
+          ],
+          "text": "Ofgem applies its cost model every three months. The cap limits unit rates and standing charges on standard variable tariffs. It varies by region, payment method and meter type.",
+          "citations": [
+            "cap-mechanics",
+            "cap-update",
+            "cap-rates"
+          ]
+        },
+        {
+          "id": "bill",
+          "label": "Apply the rates to household use",
+          "actors": [
+            "energy-suppliers",
+            "energy-customers"
+          ],
+          "text": "The supplier charges for the energy used and adds the standing charge. Ofgem illustrates rates using typical annual consumption. A household’s actual bill depends on its tariff, energy use and the length of the billing period.",
+          "citations": [
+            "cap-mechanics",
+            "cap-rates"
+          ]
+        }
+      ]
+    }
+  },
+  "charts": {
+    "cap-comparison": {
+      "title": "Wholesale costs account for most of the January rise",
+      "type": "bars",
+      "data": "household-energy-cap-costs.json",
+      "description": "Annual amounts at October 2026 and January 2027 rates for typical gas and electricity use on a Direct Debit tariff in Great Britain.",
+      "note": "The wholesale line includes the Capacity Market and Contracts for Difference, as in Ofgem’s summary. The total cap also includes network costs, supplier operating costs and VAT on gas. Values are rounded to the nearest pound.",
+      "citations": [
+        "cap-update",
+        "cap-model"
+      ]
+    }
+  },
+  "issues": {
+    "wholesale-shock": {
+      "step": {
+        "visual": "journey",
+        "id": "buy-energy"
+      },
+      "title": "A gas price shock reached electricity bills too",
+      "text": "Ofgem traced the January rise mainly to the wholesale market. It pointed to conflict in the Middle East and low gas storage in Europe. Electricity prices followed gas prices, with periods of low wind adding pressure when more gas-fired generation was needed. The wholesale allowance, including the Capacity Market, rose from about £812 to £1,216. The total cap rose by £443.",
+      "citations": [
+        "cap-update",
+        "cap-model",
+        "ifg-bills"
+      ],
+      "consequences": [
+        {
+          "text": "The average Direct Debit unit rate rose from 7.97p to 10.96p per kilowatt-hour for gas and from 26.32p to 32.69p for electricity. A household using more energy in the winter would pay the higher rate on more units.",
+          "citations": [
+            "cap-rates",
+            "cap-mechanics"
+          ]
+        }
+      ],
+      "evidenceGap": "The cap model compares the same annual usage at each set of rates. Actual bills need the units used and the rates in force when they were used.",
+      "measure": "We’ll compare Ofgem’s next allowances at the same consumption assumptions and check whether gas and electricity rates move together.",
+      "charts": [
+        "cap-comparison"
+      ]
+    },
+    "who-pays": {
+      "step": {
+        "visual": "journey",
+        "id": "fund-schemes"
+      },
+      "title": "The government moved 75% of the household renewables charge off bills",
+      "text": "Under the Renewables Obligation, accredited generators such as onshore wind farms earn certificates for the electricity they generate and can sell them to suppliers. Since April 2026, government grants have replaced 75% of the domestic share of the scheme’s cost. Suppliers must pass that reduction through in their tariffs. The grants are due to run to 31 March 2029.",
+      "citations": [
+        "renewables-obligation",
+        "exchequer-scheme"
+      ],
+      "consequences": [
+        {
+          "text": "The Treasury forecast an average £150 bill saving from the renewables change, the end of the Energy Company Obligation and related VAT savings. The Energy Company Obligation funded measures such as home insulation. The forecast compares with keeping the charges in place. For typical energy use, the annualised wholesale allowance rose by about £404 between the October and January caps.",
+          "citations": [
+            "renewables-grant-budget",
+            "exchequer-scheme",
+            "cap-update"
+          ]
+        }
+      ],
+      "evidenceGap": "The January price cap shows what remains in the tariff. Measuring the effect on household finances also requires evidence about usage, direct support and how the grants are funded.",
+      "measure": "We’ll check whether suppliers pass through the discounts and whether published grant payments match the costs shifted off bills."
+    },
+    "what-counts": {
+      "step": {
+        "visual": "journey",
+        "id": "set-cap"
+      },
+      "title": "The policy allowance is one line in the calculation",
+      "text": "Ofgem’s named policy allowance stays at about £96 across the two periods. The House of Lords Library breaks that down as £72 for electricity and £24 for gas. Its share of the dual-fuel cap falls from about 6% to 4% because the total rises. Ofgem counts two other schemes in the wholesale figure. Contracts for Difference stabilise prices for low-carbon generators. The Capacity Market pays for reliable supply to be available when needed.",
+      "citations": [
+        "cap-model",
+        "cap-update",
+        "lords-costs"
+      ],
+      "consequences": [
+        {
+          "text": "In the Daily Mail, Andrew Neil cited Richard Lyon’s estimate that British households and businesses spent £63 billion on electricity in 2025. Neil put nearly £25 billion of that in a category that included renewable subsidies, grid upgrades and payments to balance supply and demand. The column gives no working for the estimate and leaves open how much of that spending would also have been needed without renewable support. Ofgem’s £96 is an allowance within the annualised gas and electricity cap for a typical household.",
+          "citations": [
+            "neil-energy",
+            "lords-costs"
+          ]
+        }
+      ],
+      "evidenceGap": "To estimate the net cost of an energy policy, we’d need a credible comparison with how prices, infrastructure and public spending would have developed under a different policy.",
+      "measure": "We’ll track changes in the allowances by fuel and look for assessments that show which costs would still be incurred under alternative plans."
+    }
+  },
+  "scrutiny": {
+    "moving-levies": {
+      "step": {
+        "visual": "journey",
+        "id": "fund-schemes"
+      },
+      "question": "Would moving levies onto gas make electricity cheaper?",
+      "answer": "In October 2026 the Commons Energy Security and Net Zero Committee recommended moving remaining policy costs from electricity to gas. It also called for an assessment of funding support from general taxation for gas users least able to afford the shift. That would change who pays, particularly for households that depend on gas for heating.",
+      "record": "committee-costs",
+      "citations": [
+        "committee-costs"
+      ],
+      "watch": "We’ll check the government’s response and look for an assessment of the impact by fuel and household type.",
+      "followUp": {
+        "title": "Assessment of support for gas users",
+        "history": [
+          {
+            "date": "2026-10-21",
+            "status": "requested",
+            "text": "The committee asked the government to assess support through taxation for gas users who would struggle to pay higher gas levies.",
+            "citations": [
+              "committee-costs"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sections": {
+    "at-a-glance": [
+      {
+        "takeaways": [
+          {
+            "label": "What drove the rise",
+            "text": "The cap rises £443 at January rates for typical use. About £404 of the increase is in Ofgem’s wholesale allowance.",
+            "citations": [
+              "cap-update",
+              "cap-model"
+            ]
+          },
+          {
+            "label": "A cost moved off bills",
+            "text": "Public funding now covers 75% of the household share of the Renewables Obligation until March 2029 under the current scheme.",
+            "citations": [
+              "exchequer-scheme"
+            ]
+          },
+          {
+            "label": "What we’re checking",
+            "text": "Ofgem’s £96 policy allowance stays flat in January. We’re tracking costs that reach bills through other lines, and what public funding pays separately.",
+            "citations": [
+              "cap-model",
+              "lords-costs",
+              "budget"
+            ]
+          }
+        ]
+      }
+    ],
+    "how-it-works": [
+      {
+        "visual": "journey"
+      }
+    ],
+    "what-needs-fixing": [
+      {
+        "issues": [
+          "wholesale-shock",
+          "who-pays",
+          "what-counts"
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "heading": "What the January figure tells a household",
+        "id": "annualised-cap",
+        "text": "Ofgem estimates £2,166 by applying January’s rates to 2,500 kWh of electricity and 9,500 kWh of gas, plus standing charges. Both quarters in the comparison use the same annual assumptions. Actual winter bills reflect how much households use when it is cold. Fixed tariffs have their own rates.",
+        "citations": [
+          "cap-update",
+          "cap-mechanics",
+          "cap-rates"
+        ]
+      },
+      {
+        "heading": "How support reaches households",
+        "id": "household-support",
+        "text": "The October Budget announced a one-off £100 payment from January 2027 for households in Council Tax bands A to D in England, with separate funding for devolved governments. The payment is separate from Ofgem’s calculations. It affects what eligible households have available to pay, while suppliers continue to apply the tariff.",
+        "citations": [
+          "budget",
+          "cap-update"
+        ]
+      }
+    ],
+    "cost-and-funding": [
+      {
+        "heading": "The bill includes costs beyond the price of energy",
+        "id": "network-costs",
+        "text": "Ofgem’s network allowance was about £417 a year in both quarters on this measure. The National Audit Office has found that investment is needed for changing electricity demand and generation. Its 2020 study also found that weak regulatory targets had allowed network costs to be higher than necessary. The way investment is priced and regulated affects what households pay.",
+        "citations": [
+          "cap-model",
+          "nao-networks"
+        ]
+      },
+      {
+        "heading": "A renewables scheme inside the wholesale figure",
+        "id": "contracts-for-difference",
+        "text": "Contracts for Difference give eligible low-carbon generators a fixed price for the power they sell. The scheme makes up the gap when market prices are below that level. Generators pay the difference back when market prices rise above it. The Lords Library puts the scheme’s contribution to a typical electricity bill at £17 under the October cap and £14 under the January cap. That component fell while the wider wholesale allowance rose.",
+        "citations": ["lords-costs", "cap-update"]
+      },
+      {
+        "heading": "How much moved off bills?",
+        "id": "grant-route",
+        "text": "The Treasury forecast that shifting 75% of the domestic Renewables Obligation would cost £2.58 billion in 2026/27 and take an average of £88 off a Great Britain household’s electricity bill. That £88 is the renewables part of the wider £150 package. The energy department reported £1.05 billion of spending on the grant by 30 September 2026, excluding administration. Suppliers get grants for eligible electricity they supply at the reduced rates, with payments adjusted once actual volumes are known.",
+        "citations": [
+          "renewables-grant-budget",
+          "renewables-grant-spending",
+          "exchequer-scheme"
+        ]
+      },
+      {
+        "heading": "How many pay through bills and taxes?",
+        "id": "bill-and-tax-payers",
+        "text": "Great Britain had about 30 million domestic electricity meters, including 29.6 million operated by large suppliers in September 2026. The meter count gives the scale of the retail market. On the tax side, HMRC projects 40.8 million UK Income Tax payers in 2026/27, including Northern Ireland. The grant comes from general public funds, so there is no dedicated tax or fixed number of taxpayers covering it.",
+        "citations": [
+          "domestic-electricity-meters",
+          "income-tax-payers",
+          "renewables-grant-budget",
+          "ifg-bills"
+        ]
+      },
+      {
+        "heading": "How much of the bill comes from wages or benefits?",
+        "id": "household-income",
+        "text": "In 2024/25, wages and salaries made up 65% of gross household income in Great Britain, self-employment 7%, and state support including the State Pension 16%. The survey measures where household income comes from. It cannot tell which source paid a particular bill, and households can receive benefits and pay tax at the same time.",
+        "citations": [
+          "household-income-sources"
+        ]
+      }
+    ],
+    "whats-changing": [
+      {
+        "scrutiny": [
+          "moving-levies"
+        ],
+        "collapseExchanges": "Read the committee’s recommendation"
+      },
+      {
+        "heading": "What will the next cap and cost framework show?",
+        "id": "next-cap",
+        "text": "We’ll compare the April 2027 cap with January’s figures using the same consumption assumptions. The October Budget set out a cost control framework for the 2027 Spending Review. We’ll check which costs it covers, who is meant to pay and whether the cap model shows the change once it applies.",
+        "citations": [
+          "cap-update",
+          "budget"
+        ]
+      }
+    ],
+    "sources": []
+  }
+}

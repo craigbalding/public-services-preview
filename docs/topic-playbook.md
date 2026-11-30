@@ -30,6 +30,16 @@ For a measure that materially affects the guide’s answer, check the publisher�
 
 Look for credible evidence that tests the consequential claim. Start with relevant independent audits, regulators, research and first-hand evidence from affected groups or practitioners. For a sector estimate or counterclaim, identify whose evidence it is and check its method, coverage and any relevant interests. Include a challenge where it changes what a reader should conclude. Put it beside the claim it tests, with the publisher’s response where it adds context. Use the tracking section for questions Proper State is following up. Give competing explanations weight according to the evidence and keep any material limitation within reach of the headline figure.
 
+## Answer the reader’s next question
+
+Read each summary, finding, process step and caption for the questions it raises. Answer material questions where they arise.
+
+- **How much?** When a passage relies on an estimate or comparison, give the figure, period, scope and source. Use the original analysis where possible. If a secondary source reports an estimate, attribute what it says and explain any limit on verifying the calculation.
+- **Which ones?** When a broad category or phrases like “other costs” and “other requirements” carry part of the explanation, name the largest or most relevant components the evidence supports. One representative example will often do. Say what makes it representative if that matters to the claim.
+- **What does that mean in practice?** At first use, explain an unfamiliar scheme, rule or term by naming what it funds, requires or changes. Use an example that helps explain the mechanism or consequence.
+
+Where the detail matters and the evidence stops short, say exactly what is unknown. Cut vague wording that adds little. Keep the detail proportionate to what it changes for the reader.
+
 ## Track follow-up and delivery
 
 In “What we’re tracking”, start with what the evidence establishes and use a specific question or heading for each open point. Say what Proper State will check and what the result would tell readers. Give dates for confirmed releases or commitments at the precision of the source. Where evidence is missing or no release is scheduled, name the evidence we’ll look for. When new evidence arrives, lead with what it shows and say what’s still open.

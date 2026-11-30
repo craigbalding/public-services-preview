@@ -4,11 +4,12 @@
   "title": "How long is the wait for a driving test?",
   "category": "Driving",
   "scope": "Great Britain",
-  "summary": "Practical car tests are hard to book where demand outstrips examiner time. In October 2026 the Great Britain booking measure was 19.2 weeks. People who actually took a test that month had waited a median of 10.3 weeks from booking, a measure that starts once they have secured a slot.",
+  "summary": "Practical car tests are hard to book where demand outstrips examiner time. In October 2026, Great Britain’s booking measure was 19.2 weeks. It tracks how far ahead you have to look before at least 10% of a centre’s weekly appointments are still available. People who took a test that month waited a median of 10.3 weeks, measured from when they booked.",
   "listingSummary": "People who took a practical car test in October 2026 had waited a typical 10.3 weeks from booking, in provisional figures. At the start of that month, 116 centres were at DVSA’s 24-week booking ceiling. How can both be true?",
   "citations": [
     "audit",
-    "stats"
+    "stats",
+    "definitions"
   ],
   "searchTerms": [
     "DVSA",
@@ -163,7 +164,7 @@
             "learners",
             "dvsa"
           ],
-          "text": "The learner books through GOV.UK and manages changes themselves. The limits on changes and rules on moving centres are intended to restrict the resale of bookings and leave more slots available to learners.",
+          "text": "Only the learner can book or change a practical car test. They can change it twice and can normally move it only to one of the three nearest centres to the one currently booked. The rules are intended to restrict resale and leave more slots available to learners.",
           "citations": [
             "book",
             "rules",

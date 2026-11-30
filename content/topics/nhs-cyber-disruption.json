@@ -26,6 +26,12 @@
   "published": "2026-11-28T10:31:40Z",
   "reviewed": "2026-11-28",
   "sources": {
+    "synnovis-partners": {
+      "publisher": "SYNLAB UK & Ireland",
+      "title": "Synnovis",
+      "url": "https://synlab.co.uk/synnovis/",
+      "reference": "The three partners and the blood and diagnostic services they provide through Synnovis."
+    },
     "incident": {
       "publisher": "NHS England",
       "title": "Synnovis cyber incident",
@@ -172,10 +178,10 @@
           ],
           "note": {
             "heading": "Why disruption spreads",
-            "text": "Synnovis is a pathology partnership serving more than one trust and other organisations. Shared provision means a supplier outage can affect several clinical pathways at the same time.",
+            "text": "Synnovis is a partnership between SYNLAB, Guy’s and St Thomas’ and King’s College Hospital. Both trusts rely on it for services such as blood testing, so a disruption at one supplier can affect care at more than one hospital.",
             "citations": [
-              "incident",
-              "assurance"
+              "synnovis-partners",
+              "incident"
             ]
           }
         },

@@ -79,7 +79,7 @@
   },
   "actors": {
     "families": {
-      "role": "Request assessment, provide evidence and comment on the draft. Parents and young people can challenge certain decisions.",
+      "role": "Request an assessment, provide evidence and comment on the draft. Parents and young people can appeal decisions such as a refusal to assess or issue a plan.",
       "citations": [
         "guide",
         "rules"
@@ -143,7 +143,7 @@
             "local-councils",
             "schools"
           ],
-          "text": "The council gathers advice from the family, education, health and other professionals. If the council decides a plan is unnecessary after assessment, it must normally notify the family by week 16. A refusal to assess or issue can be appealed.",
+          "text": "The council seeks advice from the family, the school or college, a health professional, an educational psychologist and social care. If it decides a plan is unnecessary after assessment, it must normally notify the family by week 16. A refusal to assess or issue a plan can be appealed.",
           "citations": [
             "guide",
             "rules"

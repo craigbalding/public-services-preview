@@ -5,7 +5,8 @@
   "series": [
     {
       "label": "Beverages",
-      "value": 2890
+      "value": 2890,
+      "annotation": "Mixed coverage"
     },
     {
       "label": "Meat and preparations",

@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "id": "household-energy-price-cap",
+  "topic": "household-energy-price-cap",
+  "kind": "new",
+  "status": "complete",
+  "commissionedOn": "2026-11-30",
+  "checkedOn": "2026-11-30",
+  "title": "What pushed the energy price cap up after the government took costs off bills?",
+  "category": "Energy",
+  "scope": "Great Britain, standard variable tariffs subject to Ofgem’s cap, with typical dual-fuel Direct Debit figures",
+  "reader": "A household trying to reconcile rising tariffs with announcements about taking energy policy costs off bills.",
+  "primaryAngle": "Explain how the cap rose by £443 at the January rates while Ofgem’s policy allowance stayed about £96. Follow the wholesale movement through the cap.",
+  "secondaryAngle": "Trace the Renewables Obligation grant from public funding to suppliers and explain why broader estimates of net zero costs use different boundaries.",
+  "lastingValue": "The same comparisons can show whether a future change is driven by wholesale prices, network charges, levies, tax or consumption.",
+  "signals": [
+    {
+      "kind": "release",
+      "observedOn": "2026-11-25",
+      "detail": "Ofgem published the January cap and model, with comparably measured October and January values.",
+      "sources": [
+        "cap-update",
+        "cap-model"
+      ]
+    },
+    {
+      "kind": "policy",
+      "observedOn": "2026-10-28",
+      "detail": "Budget 2026 set out support and a planned cost control framework.",
+      "sources": [
+        "budget"
+      ]
+    },
+    {
+      "kind": "news",
+      "observedOn": "2026-11-28",
+      "detail": "A Daily Mail column raised questions about which costs should count towards renewables.",
+      "sources": [
+        "neil-energy"
+      ]
+    }
+  ],
+  "sources": {
+    "cap-update": {
+      "title": "Energy price cap update from 1 January 2027",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/summary-of-changes-to-energy-price-cap-1-January-to-31-March-2027.pdf",
+      "role": "delivery",
+      "locator": "Pages 2–4, Direct Debit comparisons, wholesale drivers and Annex 1 cost split.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "cap-model": {
+      "title": "Final levelised cap rates model, November 2026",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-11/annex-9-levelisation-allowance-methodology-and-levelised-cap-levels.xlsx",
+      "role": "delivery",
+      "locator": "Sheet 1b Historical level tables, Direct Debit at typical consumption, October–December 2026 and January–March 2027. Wholesale is DF plus CM as in the summary. PC is the policy allowance.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "cap-mechanics": {
+      "title": "Energy price cap and standing charges explained",
+      "publisher": "Ofgem",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-and-standing-charges-explained",
+      "role": "process",
+      "locator": "Who the cap protects, unit rates, standing charges and how allowances enter the cap.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "exchequer-scheme": {
+      "title": "Renewables Obligation to Exchequer and ECO cost schemes: guidance for suppliers",
+      "publisher": "Department for Energy Security and Net Zero",
+      "url": "https://www.gov.uk/government/publications/domestic-energy-tariff-reductions-2026-guidance-for-energy-suppliers/ro-to-exchequer-and-eco-costs-schemes-guidance-for-suppliers-html",
+      "role": "cost",
+      "locator": "Sections 1, 2, 4 and 6 on discounts, tariff pass-through, grant funding and reconciliation.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "budget": {
+      "title": "Budget 2026",
+      "publisher": "HM Treasury",
+      "url": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html",
+      "role": "calendar",
+      "locator": "Household energy support and the planned energy cost control framework at the 2027 Spending Review.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "lords-costs": {
+      "title": "Impact of policy decisions on energy bills",
+      "publisher": "House of Lords Library",
+      "url": "https://lordslibrary.parliament.uk/impact-of-policy-decisions-on-energy-bills/",
+      "role": "scrutiny",
+      "locator": "Sections 2 and 3. Breakdown of the £96, classifying the Capacity Market and Contracts for Difference, and other bill-funded schemes.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "ifg-bills": {
+      "title": "Domestic energy bills: what is the government doing to lower them?",
+      "publisher": "Institute for Government",
+      "url": "https://www.instituteforgovernment.org.uk/explainer/domestic-energy-bills",
+      "role": "scrutiny",
+      "locator": "The January increase, wholesale gas exposure, grid investment and the costs moved into general taxation.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    },
+    "neil-energy": {
+      "title": "Andrew Neil on electricity bills and net zero costs",
+      "publisher": "Daily Mail",
+      "url": "https://www.dailymail.com/opinion/uk/article-16327945/Midst-Labour-crippling-Net-Zero-truth-hidden.html",
+      "role": "signal",
+      "locator": "Opinion column, particularly the paragraphs on Richard Lyon’s estimate for national electricity spending by households and businesses.",
+      "access": "publisher",
+      "checkedOn": "2026-11-30"
+    }
+  },
+  "ratings": {
+    "usefulness": {
+      "level": "high",
+      "reason": "The announcement affects capped households heading into winter."
+    },
+    "urgency": {
+      "level": "high",
+      "reason": "The rise applies from January 2027."
+    },
+    "coverage": {
+      "level": "high",
+      "reason": "The scope is setting the price of energy. The existing guide addresses involuntary prepayment."
+    },
+    "evidence": {
+      "level": "high",
+      "reason": "Ofgem publishes comparable cost components and the government publishes the funding direction."
+    }
+  },
+  "evidenceGap": "The cap model does not estimate the net effect of a different energy system. The underlying calculation cited in the Daily Mail column could not be verified directly.",
+  "draftingChecks": [
+    "Recompute the quarter-to-quarter increase from Ofgem’s model at one set of consumption assumptions.",
+    "Separate Ofgem policy costs from the wider effects of energy policy and from taxpayer-funded costs.",
+    "Distinguish the annualised cap from actual quarterly spending and bill rebates."
+  ],
+  "nextCheck": {
+    "when": "2027-02-26",
+    "what": "Editorial check for Ofgem’s April–June 2027 release and its cost breakdown."
+  },
+  "decisionReason": "Published after checking the Ofgem cap and public funding figures, the scope of the reported spending estimate and the rendered guide."
+}

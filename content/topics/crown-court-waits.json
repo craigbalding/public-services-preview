@@ -156,7 +156,7 @@
             "judiciary",
             "hmcts"
           ],
-          "text": "Listing must match a courtroom, judge, lawyers, witnesses and other requirements such as an interpreter. A trial that fails to start as scheduled and needs another date is recorded as ineffective.",
+          "text": "Court staff must find a date when a courtroom, judge, lawyers and witnesses are available, along with anyone else the case needs, such as an interpreter. A trial that fails to start as scheduled and needs another date is recorded as ineffective.",
           "citations": [
             "statistics",
             "audit",
@@ -234,7 +234,7 @@
         "visual": "process",
         "id": "list"
       },
-      "text": "In April to June 2026, 25% of trials in the effectiveness measure needed another date. That was within the 23% to 26% range seen since early 2024 and still well above the rates in 2019. Overlisting accounted for 27% of the trials that needed another date. The defence or prosecution being unready accounted for 24%, and the defendant being absent for 12%.",
+      "text": "In April to June 2026, 25% of trials in the effectiveness measure needed another date. That was within the 23% to 26% range seen since early 2024 and still well above the rates in 2019. Overlisting, when more trials are scheduled than the court can hear, accounted for 27% of the trials that needed another date. The defence or prosecution being unready accounted for 24%, and the defendant being absent for 12%.",
       "citations": [
         "statistics",
         "definitions"
