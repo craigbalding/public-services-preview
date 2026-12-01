@@ -112,7 +112,7 @@ function renderGraph(state, preset) {
     <circle cx="${targetX}" cy="${y(point.open)}" r="5" class="court-scenario-dot"/>
     ${labels}
   </svg>
-  <div class="court-legend"><span><i class="court-key court-key--scenario"></i>Your assumptions</span><span><i class="court-key court-key--baseline"></i>Repeat ${escape(preset.label)}</span><span><i class="court-key court-key--target"></i>Your target</span></div>
+  <div class="court-legend"><span><i class="court-key court-key--scenario"></i>Your assumptions</span><span><i class="court-key court-key--baseline"></i>Repeat ${escape(preset.label)}</span><span><i class="court-key court-key--target"></i>Selected target</span></div>
   <p class="court-drag-hint">Drag the diamond to choose a target and date. You can also use the controls.</p>`;
 }
 
@@ -137,25 +137,25 @@ function renderResults(state, preset) {
   const required = Math.ceil(requiredCourtCompletions({ ...state, quarters: horizon }));
   return `<div class="explorer-result"><span>Arrivals minus completion capacity</span><strong>${signed(change)}</strong><span>cases each quarter</span></div>
     <div class="explorer-result"><span>Open after ${escape(yearLabel(state.years))}</span><strong>${integer(end)}</strong><span>${escape(futureDate(preset.end, horizon))} · ${signed(end - state.starting)} from the start</span></div>
-    <div class="explorer-result"><span>Completions needed for your target</span><strong>${integer(required)}</strong><span>each quarter to reach ${integer(state.target)}</span></div>`;
+    <div class="explorer-result"><span>Completions needed for the selected target</span><strong>${integer(required)}</strong><span>each quarter for ${integer(state.target)} open cases or fewer</span></div>`;
 }
 
 function insight(state) {
   const difference = state.completions - state.arrivals;
   const targetQuarters = quartersToCourtTarget(state);
-  if (difference === 0) return 'You are keeping up with new work. The existing caseload stays exactly where it started. To reduce it, completions must exceed arrivals.';
-  if (difference < 0) return `The queue grows by ${integer(-difference)} cases each quarter. Finishing many cases is not enough to shrink the caseload while more are arriving.`;
-  if (targetQuarters === 0) return 'Your starting caseload is already at or below your chosen target. Keep completions at least level with arrivals to avoid building it back up.';
+  if (difference === 0) return 'With these inputs, arrivals equal completions and the open caseload stays the same.';
+  if (difference < 0) return `With these inputs, the open caseload rises by ${integer(-difference)} cases each quarter.`;
+  if (targetQuarters === 0) return 'The starting caseload is at or below the selected target.';
   const available = state.starting + state.arrivals;
   if (state.completions > available) return 'Your completion capacity exceeds all the cases available in the first quarter. The arithmetic stops at zero; actual completions cannot exceed available cases. A real court always has work in progress.';
-  return `You have capacity for ${integer(difference)} more completions than arrivals each quarter. At that pace, your target is reached in ${integer(targetQuarters)} ${targetQuarters === 1 ? 'quarter' : 'quarters'} (${yearLabel(targetQuarters / 4)}). This assumes the same flows continue.`;
+  return `Completion capacity exceeds arrivals by ${integer(difference)} cases each quarter. At those rates, the caseload is at or below the selected target after ${integer(targetQuarters)} ${targetQuarters === 1 ? 'quarter' : 'quarters'} (${yearLabel(targetQuarters / 4)}).`;
 }
 
 export function renderCourtExplorer() {
   const preset = COURT_PRESETS[0];
   const state = defaultState(preset);
   return `<section class="explorer explorer--courts" id="explore-model" data-explorer="courts" aria-labelledby="explorer-title">
-  <header class="explorer-header"><p class="explorer-eyebrow">Try the machinery · England and Wales</p><h2 id="explorer-title">What would it take to shrink the court queue?</h2><p class="explorer-intro">Cases arrive. Cases finish. The difference changes how much work remains. Move a control and watch the caseload respond.</p></header>
+  <header class="explorer-header"><p class="explorer-eyebrow">Try the machinery · England and Wales</p><h2 id="explorer-title">Crown Court caseload model</h2><p class="explorer-intro">Cases arrive. Cases finish. The difference changes how much work remains. Move a control and watch the caseload respond.</p></header>
   <div class="explorer-toolbar"><label for="court-quarter">Start from a real quarter</label><select id="court-quarter" data-court-quarter>${COURT_PRESETS.map(item => `<option value="${item.id}">${item.label}</option>`).join('')}</select><span class="explorer-status" data-court-status>Historical starting point · conditional projection</span></div>
   <div class="explorer-grid"><div class="explorer-controls">
     ${renderRange({ key: 'starting', label: 'Cases open at the start', value: state.starting, min: 10000, max: 160000, unit: 'cases', help: 'The selected quarter’s closing caseload becomes your starting point.' })}
@@ -163,7 +163,7 @@ export function renderCourtExplorer() {
     ${renderRange({ key: 'completions', label: 'Cases that can be completed', value: state.completions, min: 0, max: 100000, unit: 'per quarter', help: 'Capacity measured as cases completed, including outcomes that do not need a trial.' })}
     <div class="explorer-actions court-experiments"><button type="button" class="explorer-preset" data-court-match>Match incoming work</button><button type="button" class="explorer-preset" data-court-more>10% more than this quarter</button></div>
     <fieldset class="court-target-controls"><legend>Set a target and work backwards</legend>
-      ${renderRange({ key: 'target', label: 'Your target caseload', value: state.target, min: 10000, max: 120000, unit: 'open cases' })}
+      ${renderRange({ key: 'target', label: 'Target caseload', value: state.target, min: 10000, max: 120000, unit: 'open cases', help: `The starting example uses ${integer(state.target)} open cases. You can set a different target.` })}
       ${renderRange({ key: 'years', label: 'Time to reach it', value: state.years, min: 1, max: 5, step: 0.25, unit: 'years' })}
       <button type="button" class="explorer-preset court-solve" data-court-solve>Apply the completions needed</button>
     </fieldset>

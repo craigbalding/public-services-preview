@@ -118,7 +118,7 @@ function insightMarkup(result) {
 export function renderPubRatesExplorer() {
   const result = calculatePubRates();
   return `<section class="explorer explorer--pub-rates" id="explore-model" data-explorer="pub-rates" aria-labelledby="explorer-title">
-    <header class="explorer-header"><p class="explorer-eyebrow">Try the machinery · England · 2026/27</p><h2 id="explorer-title">Pull apart a pub’s rates bill</h2><p class="explorer-intro">A 30% rise in valuation can still mean a lower bill. Change a value and watch each step respond.</p></header>
+    <header class="explorer-header"><p class="explorer-eyebrow">Try the machinery · England · 2026/27</p><h2 id="explorer-title">Pull apart a pub’s rates bill</h2><p class="explorer-intro">Change the valuation or reliefs and see how the bill is calculated.</p></header>
     <div class="explorer-toolbar"><label for="pub-rates-preset">Start with</label><select class="explorer-preset" id="pub-rates-preset" data-pub-preset><option value="official">Government worked example</option><option value="smaller">Smaller pub · illustrative</option><option value="threshold">Crossing £51,000 · illustrative</option><option value="custom">Your own values</option></select><span class="explorer-status" data-pub-status>Official worked example · 2025/26 → 2026/27</span></div>
     <p class="explorer-note pub-scope">For an occupied, eligible pub outside London, with 40% RHL relief in 2025/26 and no other reliefs. Values £15,000–£200,000. <a href="#pub-model-method">Check the assumptions</a>.</p>
     <div class="explorer-grid">

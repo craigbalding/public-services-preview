@@ -136,7 +136,7 @@ function renderIndex(topics, share) {
     share,
     body: `<div class="home-hero">
       <div class="wrap home-hero-inner">
-        <h1>How the UK state works in practice</h1>
+        <h1>How the UK works in practice</h1>
         <div>
           <p class="home-description">From care to courts, housing to hospitals, potholes to regulation.</p>
           ${shareControl(share, 'site')}
@@ -756,7 +756,7 @@ async function renderTopic(topic, topicsById, share) {
         ${relatedLinks.length ? `<nav class="article-section related-topics" aria-label="Related topics"><h2>Related topics</h2><ul>${relatedLinks.join('')}</ul></nav>` : ''}
       </article>
     </div>
-    <script type="module" src="../../assets/share.js?v=2"></script>${explorer ? '\n    <script type="module" src="../../assets/explorers/boot.mjs?v=1"></script>' : ''}`,
+    <script type="module" src="../../assets/share.js?v=2"></script>${explorer ? '\n    <script type="module" src="../../assets/explorers/boot.mjs?v=2"></script>' : ''}`,
   });
   requireCondition(!share.answerAt || html.includes(` id="${share.answerAt}"`),
     `${topic.id}: share card answer anchor #${share.answerAt} is missing`);

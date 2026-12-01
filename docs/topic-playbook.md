@@ -24,6 +24,10 @@ Write a topic card to give the reader a reason to open the guide. Lead with a sp
 - **Consequences and outcomes.** Describe what a documented case establishes and how far it generalises. A recorded incident may reflect detection as well as behaviour. Describe the population, comparison, outcome, follow-up period and limitations of any effect estimate. Explain the evidence gap when a finding lacks a figure or a reasonable comparison.
 - **Cost and funding.** Follow the costs through the same handoffs as delivery. Identify who pays for the direct service and who absorbs follow-up work. Label actual spending, funded plans, forecasts and unit costs by year and scope. Check whether figures overlap or use different populations, periods or cost bases before comparing or adding them. Say which costs the public record leaves out and connect spending to a useful result, such as the share of people who receive a working service on time. [Cost and funding references](cost-references.md)
 
+## Keep interactive model titles neutral
+
+Give models with adjustable numbers a politically neutral title that names what the reader can explore, such as “Crown Court caseload model”. Leave readers to decide whether an increase, a decrease or no change is desirable. Use neutral wording for the introduction, controls and results. Label preset scenarios and targets as examples or published figures, as applicable, and describe what changes under the selected assumptions. [Interactive model guidance](interactive-models.md#editorial-contract)
+
 ## Check consequential measures and claims
 
 For a measure that materially affects the guide’s answer, check the publisher’s methods and revisions. If the definition, coverage or policy target changed, say who changed it, when, what changed and the stated reason if recorded. A revision to a series and a decision to use a different existing measure for a target are distinct events. Where both measures can be compared on the same basis, show the effect of the choice.

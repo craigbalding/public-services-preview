@@ -1,7 +1,7 @@
 const root = document.querySelector('[data-explorer]');
 const modules = {
   energy: () => import('./energy.mjs').then(module => module.initEnergyExplorer),
-  courts: () => import('./courts.mjs').then(module => module.initCourtExplorer),
+  courts: () => import('./courts.mjs?v=2').then(module => module.initCourtExplorer),
   'pub-rates': () => import('./pub-rates.mjs').then(module => module.initPubRatesExplorer),
 };
 

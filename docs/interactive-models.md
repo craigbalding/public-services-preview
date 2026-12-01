@@ -5,8 +5,8 @@ Three topic pages contain small explorable models. They use the site's existing 
 | Topic | Model | Reader's experiment |
 | --- | --- | --- |
 | Household energy price cap | Ofgem cost allowances and household use | Change a cost or usage level and see which parts of the bill change. Move the Renewables Obligation funding share between bills and public funding. |
-| Crown Court waits | Open caseload, receipts and completions | Find the throughput needed to reach a lower caseload by a chosen date, or inspect the consequence of an assumed throughput. |
-| Pub business rates | Valuation, multiplier and ordered reliefs | Follow a higher valuation through the calculation and see why the net bill can fall. |
+| Crown Court waits | Open caseload, receipts and completions | Change arrivals or completions and see how the caseload responds. Choose a caseload target and date to calculate the completions needed. |
+| Pub business rates | Valuation, multiplier and ordered reliefs | Change the valuation or reliefs and see how the bill is calculated. |
 
 ## Integration
 
@@ -18,6 +18,7 @@ Controls are disabled in the generated example and enabled when its browser modu
 
 ## Editorial contract
 
+- Apply the playbook’s [neutral title rule](topic-playbook.md#keep-interactive-model-titles-neutral). Name the quantity or calculation and let readers decide which outcomes they consider desirable. Check the visible heading, accessible name, introduction, preset labels and feedback when inputs change.
 - Give the reader a meaningful starting example, a short experiment to try and a visible explanation of the result.
 - Update the visual mechanism and its consequences during input. Retain a baseline and display differences.
 - Label historical observations, announced future rates and hypothetical scenarios separately. A projection made by extending current flows is a conditional estimate.
@@ -33,7 +34,7 @@ The data come from Ofgem's dated levelised cap model and the DESNZ Renewables Ob
 
 ### Crown Court
 
-Historical presets use the same Ministry of Justice September 2026 publication. The scenario starts at the selected quarter end and applies assumed quarterly arrivals and completions. Historical stock revisions and reconciliation differences are described separately. The target is a chosen lower open caseload; the model does not estimate a minimum viable caseload or claim that every live case should disappear. The official government projection is a source for comparison, not presented as reproduced by this simple model.
+Historical presets use the same Ministry of Justice September 2026 publication. The scenario starts at the selected quarter end and applies assumed quarterly arrivals and completions. Historical stock revisions and reconciliation differences are described separately. The target is the maximum open caseload the reader selects for a given date. The starting example uses 60,000 open cases. The official government projection uses separate investment and reform assumptions.
 
 ### Pub business rates
 
